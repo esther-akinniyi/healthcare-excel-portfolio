@@ -1,0 +1,1081 @@
+Appointment ID,Booked date,Visit date,Clinic,Visit type,Visit status
+APT-00029,2025-12-28,2026-01-01,West Clinic,Follow-up,Completed
+APT-00045,2025-12-20,2026-01-01,North Clinic,New patient,Cancelled
+APT-00076,2025-12-21,2026-01-01,Central Clinic,New patient,Cancelled
+APT-00077,2025-12-26,2026-01-01,North Clinic,Follow-up,Completed
+APT-00078,2025-12-05,2026-01-01,North Clinic,New patient,Completed
+APT-00122,2025-12-17,2026-01-01,Central Clinic,Follow-up,Completed
+APT-00123,2026-01-01,2026-01-01,North Clinic,Preventive,Completed
+APT-00036,2025-12-12,2026-01-02,West Clinic,New patient,Completed
+APT-00046,2025-12-20,2026-01-02,North Clinic,New patient,Completed
+APT-00094,2025-12-08,2026-01-02,West Clinic,New patient,Cancelled
+APT-00105,2025-12-25,2026-01-02,West Clinic,New patient,Completed
+APT-00121,2025-12-17,2026-01-02,North Clinic,Follow-up,Completed
+APT-00126,2025-12-24,2026-01-02,West Clinic,Preventive,Completed
+APT-00143,2025-12-15,2026-01-02,Central Clinic,New patient,Cancelled
+APT-00064,2025-12-21,2026-01-03,Central Clinic,Preventive,Completed
+APT-00068,2025-12-30,2026-01-03,Central Clinic,Follow-up,Completed
+APT-00070,2025-12-23,2026-01-03,West Clinic,Preventive,Completed
+APT-00095,2025-12-13,2026-01-03,West Clinic,Follow-up,Completed
+APT-00096,2025-12-04,2026-01-03,Central Clinic,New patient,Completed
+APT-00128,2025-12-25,2026-01-03,West Clinic,Follow-up,Completed
+APT-00133,2025-12-26,2026-01-03,West Clinic,Follow-up,Completed
+APT-00153,2025-12-16,2026-01-03,West Clinic,Preventive,Completed
+APT-00167,2025-12-16,2026-01-03,West Clinic,Preventive,No-show
+APT-00039,2026-01-02,2026-01-04,North Clinic,Follow-up,Completed
+APT-00072,2025-12-17,2026-01-04,North Clinic,New patient,Completed
+APT-00081,2025-12-12,2026-01-04,North Clinic,Preventive,Completed
+APT-00124,2025-12-24,2026-01-04,Central Clinic,Preventive,Completed
+APT-00132,2025-12-25,2026-01-04,Central Clinic,Preventive,Completed
+APT-00139,2025-12-08,2026-01-04,Central Clinic,Follow-up,Completed
+APT-00157,2025-12-16,2026-01-04,Central Clinic,Follow-up,Completed
+APT-00172,2025-12-09,2026-01-04,North Clinic,New patient,Cancelled
+APT-00007,2025-12-25,2026-01-05,West Clinic,New patient,Completed
+APT-00118,2025-12-13,2026-01-05,Central Clinic,New patient,Completed
+APT-00127,2026-01-01,2026-01-05,Central Clinic,New patient,Completed
+APT-00150,2025-12-21,2026-01-05,West Clinic,New patient,Completed
+APT-00175,2025-12-16,2026-01-05,West Clinic,New patient,Completed
+APT-00015,2025-12-16,2026-01-06,Central Clinic,Follow-up,No-show
+APT-00048,2025-12-26,2026-01-06,Central Clinic,New patient,Cancelled
+APT-00065,2025-12-31,2026-01-06,North Clinic,Preventive,Completed
+APT-00080,2025-12-27,2026-01-06,North Clinic,Follow-up,Completed
+APT-00097,2025-12-16,2026-01-06,North Clinic,Preventive,No-show
+APT-00110,2025-12-16,2026-01-06,Central Clinic,New patient,Cancelled
+APT-00125,2025-12-10,2026-01-06,West Clinic,New patient,No-show
+APT-00142,2025-12-25,2026-01-06,West Clinic,Preventive,Completed
+APT-00162,2026-01-05,2026-01-06,Central Clinic,Follow-up,Cancelled
+APT-00171,2025-12-20,2026-01-06,North Clinic,Preventive,Completed
+APT-00012,2026-01-07,2026-01-07,Central Clinic,Preventive,Completed
+APT-00055,2026-01-01,2026-01-07,North Clinic,Preventive,No-show
+APT-00057,2025-12-11,2026-01-07,West Clinic,Preventive,No-show
+APT-00069,2025-12-18,2026-01-07,West Clinic,Preventive,Completed
+APT-00088,2025-12-16,2026-01-07,West Clinic,Preventive,Completed
+APT-00093,2025-12-18,2026-01-07,North Clinic,Preventive,No-show
+APT-00098,2025-12-26,2026-01-07,Central Clinic,Preventive,No-show
+APT-00155,2025-12-31,2026-01-07,West Clinic,Follow-up,Completed
+APT-00178,2025-12-20,2026-01-07,West Clinic,New patient,Completed
+APT-00180,2025-12-20,2026-01-07,North Clinic,Follow-up,Completed
+APT-00016,2025-12-31,2026-01-08,West Clinic,Preventive,No-show
+APT-00047,2025-12-15,2026-01-08,West Clinic,Preventive,Completed
+APT-00054,2025-12-24,2026-01-08,Central Clinic,Preventive,Cancelled
+APT-00113,2025-12-24,2026-01-08,North Clinic,Preventive,Completed
+APT-00141,2025-12-09,2026-01-08,North Clinic,Follow-up,No-show
+APT-00013,2025-12-10,2026-01-09,West Clinic,New patient,Completed
+APT-00019,2025-12-21,2026-01-09,Central Clinic,Follow-up,Completed
+APT-00073,2025-12-25,2026-01-09,West Clinic,New patient,Completed
+APT-00083,2025-12-12,2026-01-09,North Clinic,Preventive,Completed
+APT-00109,2025-12-19,2026-01-09,North Clinic,New patient,Completed
+APT-00156,2025-12-13,2026-01-09,West Clinic,New patient,Completed
+APT-00005,2025-12-28,2026-01-10,West Clinic,Preventive,Completed
+APT-00026,2026-01-04,2026-01-10,North Clinic,New patient,Completed
+APT-00031,2026-01-10,2026-01-10,North Clinic,Follow-up,Completed
+APT-00035,2025-12-17,2026-01-10,North Clinic,Follow-up,Completed
+APT-00040,2026-01-09,2026-01-10,Central Clinic,Follow-up,Completed
+APT-00042,2025-12-19,2026-01-10,West Clinic,New patient,Completed
+APT-00056,2025-12-30,2026-01-10,North Clinic,New patient,Completed
+APT-00099,2026-01-09,2026-01-10,West Clinic,Preventive,Completed
+APT-00114,2025-12-19,2026-01-10,North Clinic,Preventive,Completed
+APT-00163,2025-12-21,2026-01-10,North Clinic,New patient,Completed
+APT-00025,2025-12-22,2026-01-12,North Clinic,New patient,Completed
+APT-00086,2025-12-22,2026-01-12,Central Clinic,New patient,Completed
+APT-00053,2025-12-18,2026-01-13,North Clinic,New patient,Completed
+APT-00060,2026-01-03,2026-01-13,Central Clinic,New patient,Cancelled
+APT-00062,2025-12-26,2026-01-13,West Clinic,Follow-up,Cancelled
+APT-00079,2025-12-21,2026-01-13,West Clinic,Follow-up,Completed
+APT-00111,2026-01-08,2026-01-13,North Clinic,Follow-up,Completed
+APT-00131,2025-12-17,2026-01-13,West Clinic,New patient,Completed
+APT-00137,2026-01-05,2026-01-13,West Clinic,New patient,Completed
+APT-00177,2025-12-24,2026-01-13,North Clinic,Follow-up,No-show
+APT-00018,2025-12-22,2026-01-14,Central Clinic,New patient,Completed
+APT-00063,2026-01-12,2026-01-14,North Clinic,Follow-up,Completed
+APT-00089,2026-01-04,2026-01-14,North Clinic,New patient,Completed
+APT-00102,2025-12-31,2026-01-14,North Clinic,Preventive,No-show
+APT-00108,2026-01-05,2026-01-14,Central Clinic,Preventive,Completed
+APT-00160,2025-12-30,2026-01-14,West Clinic,New patient,Completed
+APT-00006,2026-01-04,2026-01-15,West Clinic,New patient,Completed
+APT-00044,2025-12-21,2026-01-15,Central Clinic,New patient,No-show
+APT-00049,2026-01-09,2026-01-15,West Clinic,Follow-up,Completed
+APT-00059,2026-01-05,2026-01-15,Central Clinic,Preventive,Completed
+APT-00092,2025-12-28,2026-01-15,Central Clinic,New patient,No-show
+APT-00130,2025-12-17,2026-01-15,Central Clinic,New patient,Completed
+APT-00010,2026-01-02,2026-01-16,Central Clinic,Follow-up,Completed
+APT-00117,2025-12-18,2026-01-16,Central Clinic,Follow-up,Cancelled
+APT-00038,2025-12-27,2026-01-17,West Clinic,Follow-up,Completed
+APT-00112,2026-01-08,2026-01-17,West Clinic,Preventive,Completed
+APT-00145,2026-01-12,2026-01-17,West Clinic,Follow-up,Completed
+APT-00147,2025-12-28,2026-01-17,West Clinic,New patient,Cancelled
+APT-00017,2026-01-11,2026-01-18,North Clinic,Preventive,Completed
+APT-00067,2026-01-11,2026-01-18,West Clinic,Follow-up,Completed
+APT-00140,2026-01-04,2026-01-18,Central Clinic,New patient,Completed
+APT-00008,2025-12-24,2026-01-19,West Clinic,New patient,Completed
+APT-00023,2026-01-10,2026-01-19,Central Clinic,New patient,Completed
+APT-00052,2026-01-09,2026-01-19,West Clinic,Follow-up,Cancelled
+APT-00084,2026-01-16,2026-01-19,North Clinic,Follow-up,No-show
+APT-00138,2026-01-07,2026-01-19,North Clinic,Preventive,Completed
+APT-00148,2026-01-05,2026-01-19,Central Clinic,New patient,Completed
+APT-00003,2026-01-09,2026-01-20,Central Clinic,Preventive,Completed
+APT-00022,2026-01-01,2026-01-20,North Clinic,Follow-up,Completed
+APT-00034,2026-01-01,2026-01-20,West Clinic,Preventive,Cancelled
+APT-00058,2026-01-02,2026-01-20,North Clinic,Follow-up,Cancelled
+APT-00082,2026-01-20,2026-01-20,North Clinic,Follow-up,Cancelled
+APT-00106,2026-01-01,2026-01-20,Central Clinic,Preventive,Completed
+APT-00164,2026-01-06,2026-01-20,Central Clinic,New patient,Completed
+APT-00009,2026-01-18,2026-01-21,North Clinic,Preventive,Completed
+APT-00043,2026-01-14,2026-01-21,West Clinic,New patient,Completed
+APT-00075,2025-12-26,2026-01-21,West Clinic,New patient,No-show
+APT-00101,2026-01-03,2026-01-21,West Clinic,Preventive,Completed
+APT-00146,2026-01-05,2026-01-21,Central Clinic,New patient,No-show
+APT-00149,2026-01-19,2026-01-21,Central Clinic,Follow-up,Completed
+APT-00152,2026-01-04,2026-01-21,Central Clinic,Preventive,No-show
+APT-00174,2026-01-10,2026-01-21,West Clinic,New patient,Completed
+APT-00020,2026-01-04,2026-01-22,North Clinic,New patient,Completed
+APT-00090,2026-01-19,2026-01-22,North Clinic,Follow-up,Completed
+APT-00159,2025-12-28,2026-01-22,West Clinic,Preventive,Cancelled
+APT-00004,2025-12-25,2026-01-23,North Clinic,Preventive,Completed
+APT-00011,2026-01-05,2026-01-23,Central Clinic,New patient,Completed
+APT-00021,2025-12-29,2026-01-23,Central Clinic,Preventive,No-show
+APT-00119,2026-01-14,2026-01-23,North Clinic,New patient,Completed
+APT-00135,2026-01-06,2026-01-23,West Clinic,Preventive,Cancelled
+APT-00154,2026-01-16,2026-01-23,Central Clinic,New patient,Completed
+APT-00173,2026-01-16,2026-01-23,West Clinic,Follow-up,Completed
+APT-00179,2026-01-18,2026-01-23,Central Clinic,Follow-up,Completed
+APT-00001,2026-01-08,2026-01-24,West Clinic,Follow-up,Completed
+APT-00027,2025-12-28,2026-01-24,West Clinic,Follow-up,Completed
+APT-00033,2026-01-22,2026-01-24,North Clinic,New patient,Cancelled
+APT-00061,2026-01-22,2026-01-24,North Clinic,Preventive,Completed
+APT-00087,2026-01-09,2026-01-24,West Clinic,Follow-up,Completed
+APT-00091,2025-12-29,2026-01-24,West Clinic,New patient,Completed
+APT-00104,2026-01-19,2026-01-24,Central Clinic,Follow-up,Completed
+APT-00116,2026-01-03,2026-01-24,North Clinic,Follow-up,Completed
+APT-00134,2026-01-12,2026-01-24,West Clinic,Follow-up,Completed
+APT-00158,2026-01-16,2026-01-24,West Clinic,Preventive,Completed
+APT-00024,2025-12-26,2026-01-25,West Clinic,New patient,Completed
+APT-00041,2025-12-28,2026-01-25,North Clinic,Follow-up,No-show
+APT-00103,2025-12-31,2026-01-25,Central Clinic,New patient,Completed
+APT-00107,2025-12-26,2026-01-25,West Clinic,New patient,Completed
+APT-00115,2026-01-09,2026-01-25,West Clinic,New patient,No-show
+APT-00129,2026-01-12,2026-01-25,West Clinic,Preventive,Completed
+APT-00144,2025-12-27,2026-01-25,North Clinic,New patient,Completed
+APT-00165,2025-12-30,2026-01-25,North Clinic,Preventive,Completed
+APT-00176,2026-01-16,2026-01-25,North Clinic,New patient,Completed
+APT-00002,2025-12-29,2026-01-26,West Clinic,Preventive,No-show
+APT-00014,2026-01-10,2026-01-26,West Clinic,Preventive,No-show
+APT-00032,2026-01-25,2026-01-26,West Clinic,Follow-up,Completed
+APT-00085,2026-01-08,2026-01-26,North Clinic,New patient,Completed
+APT-00166,2025-12-28,2026-01-26,Central Clinic,Preventive,Completed
+APT-00168,2026-01-12,2026-01-26,West Clinic,New patient,Cancelled
+APT-00169,2026-01-21,2026-01-26,Central Clinic,Preventive,Completed
+APT-00170,2026-01-03,2026-01-26,West Clinic,New patient,Completed
+APT-00050,2026-01-16,2026-01-27,North Clinic,New patient,Completed
+APT-00066,2026-01-10,2026-01-27,West Clinic,New patient,No-show
+APT-00071,2026-01-06,2026-01-27,North Clinic,New patient,Completed
+APT-00074,2026-01-27,2026-01-27,North Clinic,New patient,Completed
+APT-00100,2025-12-30,2026-01-27,West Clinic,Follow-up,Completed
+APT-00161,2026-01-09,2026-01-27,North Clinic,New patient,No-show
+APT-00028,2026-01-09,2026-01-28,North Clinic,Preventive,No-show
+APT-00030,2026-01-22,2026-01-28,Central Clinic,Preventive,Completed
+APT-00037,2026-01-05,2026-01-28,North Clinic,Follow-up,No-show
+APT-00051,2026-01-16,2026-01-28,North Clinic,Preventive,Completed
+APT-00120,2026-01-02,2026-01-28,Central Clinic,New patient,Completed
+APT-00136,2026-01-20,2026-01-28,Central Clinic,Preventive,No-show
+APT-00151,2026-01-20,2026-01-28,Central Clinic,Follow-up,Completed
+APT-00252,2026-01-20,2026-02-01,Central Clinic,Preventive,Completed
+APT-00260,2026-02-01,2026-02-01,West Clinic,Follow-up,Completed
+APT-00270,2026-01-21,2026-02-01,North Clinic,Preventive,Completed
+APT-00285,2026-01-10,2026-02-01,Central Clinic,New patient,No-show
+APT-00337,2026-01-17,2026-02-01,West Clinic,Preventive,Completed
+APT-00354,2026-01-29,2026-02-01,North Clinic,Preventive,Completed
+APT-00356,2026-01-04,2026-02-01,West Clinic,New patient,Completed
+APT-00194,2026-01-15,2026-02-02,North Clinic,Preventive,Completed
+APT-00211,2026-01-30,2026-02-02,West Clinic,Preventive,Completed
+APT-00238,2026-01-05,2026-02-02,West Clinic,Follow-up,Cancelled
+APT-00314,2026-01-19,2026-02-02,West Clinic,Follow-up,Completed
+APT-00338,2026-01-12,2026-02-02,Central Clinic,Preventive,Completed
+APT-00340,2026-01-04,2026-02-02,North Clinic,Preventive,Completed
+APT-00191,2026-01-04,2026-02-03,Central Clinic,Follow-up,No-show
+APT-00201,2026-01-27,2026-02-03,Central Clinic,Follow-up,No-show
+APT-00212,2026-01-05,2026-02-03,North Clinic,Preventive,Completed
+APT-00219,2026-01-24,2026-02-03,North Clinic,Follow-up,Completed
+APT-00222,2026-01-12,2026-02-03,West Clinic,Follow-up,Completed
+APT-00251,2026-01-07,2026-02-03,Central Clinic,Follow-up,Cancelled
+APT-00254,2026-01-09,2026-02-03,North Clinic,Preventive,Completed
+APT-00263,2026-01-13,2026-02-03,West Clinic,Preventive,Completed
+APT-00344,2026-01-18,2026-02-03,West Clinic,New patient,Completed
+APT-00346,2026-01-18,2026-02-03,Central Clinic,Follow-up,No-show
+APT-00358,2026-01-11,2026-02-03,Central Clinic,Preventive,Completed
+APT-00232,2026-01-05,2026-02-04,North Clinic,Follow-up,Completed
+APT-00235,2026-01-23,2026-02-04,West Clinic,New patient,Completed
+APT-00305,2026-01-17,2026-02-04,North Clinic,Preventive,Completed
+APT-00198,2026-02-01,2026-02-05,Central Clinic,Preventive,Completed
+APT-00250,2026-01-13,2026-02-05,Central Clinic,Preventive,No-show
+APT-00266,2026-01-25,2026-02-05,North Clinic,Preventive,Completed
+APT-00277,2026-01-13,2026-02-05,West Clinic,New patient,Completed
+APT-00289,2026-02-04,2026-02-05,North Clinic,New patient,Completed
+APT-00290,2026-01-23,2026-02-05,West Clinic,Preventive,Completed
+APT-00322,2026-01-17,2026-02-05,Central Clinic,Follow-up,No-show
+APT-00330,2026-01-08,2026-02-05,West Clinic,New patient,Cancelled
+APT-00359,2026-01-30,2026-02-05,West Clinic,Preventive,Cancelled
+APT-00220,2026-01-16,2026-02-06,North Clinic,Preventive,No-show
+APT-00278,2026-01-26,2026-02-06,North Clinic,Preventive,Completed
+APT-00288,2026-01-13,2026-02-06,Central Clinic,Follow-up,Completed
+APT-00299,2026-02-03,2026-02-06,North Clinic,Preventive,Cancelled
+APT-00336,2026-02-03,2026-02-06,North Clinic,Preventive,No-show
+APT-00345,2026-01-12,2026-02-06,North Clinic,Follow-up,Completed
+APT-00196,2026-02-06,2026-02-07,West Clinic,New patient,Cancelled
+APT-00205,2026-01-27,2026-02-07,West Clinic,Preventive,Completed
+APT-00226,2026-01-20,2026-02-07,Central Clinic,Preventive,Completed
+APT-00257,2026-01-09,2026-02-07,North Clinic,Preventive,Completed
+APT-00287,2026-01-23,2026-02-07,West Clinic,New patient,No-show
+APT-00324,2026-01-29,2026-02-07,Central Clinic,Preventive,Completed
+APT-00245,2026-01-28,2026-02-08,Central Clinic,Preventive,Completed
+APT-00280,2026-01-27,2026-02-08,West Clinic,Follow-up,Completed
+APT-00294,2026-01-26,2026-02-08,West Clinic,Follow-up,Completed
+APT-00307,2026-02-07,2026-02-08,Central Clinic,New patient,Completed
+APT-00323,2026-01-10,2026-02-08,West Clinic,New patient,Completed
+APT-00333,2026-01-30,2026-02-08,West Clinic,Preventive,Cancelled
+APT-00357,2026-01-21,2026-02-08,West Clinic,Preventive,Completed
+APT-00237,2026-02-02,2026-02-09,North Clinic,Preventive,Completed
+APT-00253,2026-02-02,2026-02-09,North Clinic,Follow-up,Completed
+APT-00258,2026-02-04,2026-02-09,North Clinic,Preventive,Cancelled
+APT-00259,2026-01-21,2026-02-09,Central Clinic,Preventive,Completed
+APT-00282,2026-02-05,2026-02-09,West Clinic,Follow-up,Completed
+APT-00296,2026-01-13,2026-02-09,West Clinic,Follow-up,Completed
+APT-00315,2026-02-01,2026-02-09,Central Clinic,New patient,No-show
+APT-00342,2026-02-06,2026-02-09,North Clinic,Preventive,Completed
+APT-00348,2026-02-03,2026-02-09,North Clinic,New patient,Completed
+APT-00187,2026-01-20,2026-02-10,North Clinic,Follow-up,Completed
+APT-00243,2026-01-17,2026-02-10,North Clinic,Follow-up,Completed
+APT-00247,2026-02-05,2026-02-10,Central Clinic,Follow-up,Completed
+APT-00248,2026-01-29,2026-02-10,Central Clinic,Preventive,Completed
+APT-00269,2026-01-23,2026-02-10,West Clinic,New patient,Completed
+APT-00310,2026-01-27,2026-02-10,West Clinic,New patient,Cancelled
+APT-00186,2026-02-05,2026-02-11,North Clinic,Follow-up,Completed
+APT-00202,2026-01-20,2026-02-11,Central Clinic,Preventive,Completed
+APT-00223,2026-02-09,2026-02-11,Central Clinic,Preventive,Cancelled
+APT-00231,2026-01-20,2026-02-11,North Clinic,New patient,Cancelled
+APT-00244,2026-02-10,2026-02-11,Central Clinic,New patient,Completed
+APT-00246,2026-02-11,2026-02-11,West Clinic,Follow-up,Completed
+APT-00265,2026-01-30,2026-02-11,Central Clinic,Follow-up,Cancelled
+APT-00293,2026-01-24,2026-02-11,North Clinic,New patient,Cancelled
+APT-00325,2026-02-11,2026-02-11,North Clinic,Preventive,Completed
+APT-00352,2026-01-27,2026-02-11,Central Clinic,Follow-up,Completed
+APT-00184,2026-01-25,2026-02-12,West Clinic,Follow-up,Completed
+APT-00215,2026-01-19,2026-02-12,Central Clinic,Preventive,Completed
+APT-00284,2026-01-26,2026-02-12,Central Clinic,New patient,Completed
+APT-00327,2026-01-14,2026-02-12,North Clinic,Preventive,Completed
+APT-00335,2026-01-19,2026-02-12,West Clinic,Follow-up,Completed
+APT-00236,2026-01-29,2026-02-13,West Clinic,Preventive,Completed
+APT-00339,2026-01-26,2026-02-13,Central Clinic,Follow-up,Completed
+APT-00256,2026-02-12,2026-02-14,West Clinic,Follow-up,Completed
+APT-00271,2026-01-27,2026-02-14,North Clinic,Preventive,Completed
+APT-00306,2026-01-24,2026-02-14,North Clinic,New patient,Completed
+APT-00316,2026-02-03,2026-02-14,North Clinic,New patient,Completed
+APT-00320,2026-01-25,2026-02-14,West Clinic,Follow-up,Completed
+APT-00241,2026-02-04,2026-02-15,North Clinic,New patient,Completed
+APT-00272,2026-02-09,2026-02-15,Central Clinic,New patient,No-show
+APT-00274,2026-01-23,2026-02-15,West Clinic,Preventive,Completed
+APT-00291,2026-01-29,2026-02-15,North Clinic,Preventive,Completed
+APT-00317,2026-01-31,2026-02-15,North Clinic,Follow-up,Cancelled
+APT-00224,2026-02-12,2026-02-16,West Clinic,Preventive,Completed
+APT-00311,2026-01-22,2026-02-16,North Clinic,New patient,Completed
+APT-00353,2026-01-29,2026-02-16,West Clinic,Preventive,Completed
+APT-00360,2026-01-26,2026-02-16,Central Clinic,Preventive,No-show
+APT-00210,2026-02-14,2026-02-17,Central Clinic,New patient,Completed
+APT-00227,2026-01-19,2026-02-17,West Clinic,Follow-up,Cancelled
+APT-00230,2026-02-04,2026-02-17,West Clinic,Follow-up,Completed
+APT-00267,2026-02-04,2026-02-17,Central Clinic,New patient,Completed
+APT-00312,2026-02-09,2026-02-17,North Clinic,Preventive,Completed
+APT-00321,2026-01-19,2026-02-17,Central Clinic,New patient,Completed
+APT-00328,2026-01-27,2026-02-17,West Clinic,Follow-up,No-show
+APT-00350,2026-02-06,2026-02-17,West Clinic,New patient,Cancelled
+APT-00221,2026-01-28,2026-02-18,West Clinic,Follow-up,Completed
+APT-00225,2026-01-21,2026-02-18,Central Clinic,Preventive,Completed
+APT-00276,2026-02-14,2026-02-18,North Clinic,Follow-up,Completed
+APT-00300,2026-01-31,2026-02-18,North Clinic,New patient,Cancelled
+APT-00309,2026-01-23,2026-02-18,West Clinic,Preventive,Completed
+APT-00329,2026-02-17,2026-02-18,Central Clinic,New patient,Completed
+APT-00197,2026-01-21,2026-02-19,Central Clinic,Preventive,Completed
+APT-00200,2026-02-12,2026-02-19,Central Clinic,New patient,Completed
+APT-00295,2026-01-29,2026-02-19,Central Clinic,Preventive,Cancelled
+APT-00318,2026-02-09,2026-02-19,Central Clinic,Preventive,Completed
+APT-00319,2026-02-01,2026-02-19,North Clinic,New patient,Completed
+APT-00206,2026-01-25,2026-02-20,West Clinic,Follow-up,Completed
+APT-00341,2026-02-10,2026-02-20,West Clinic,Follow-up,Completed
+APT-00195,2026-02-05,2026-02-21,Central Clinic,New patient,No-show
+APT-00199,2026-02-18,2026-02-21,Central Clinic,Follow-up,Completed
+APT-00203,2026-01-25,2026-02-21,North Clinic,Preventive,Completed
+APT-00208,2026-01-24,2026-02-21,Central Clinic,New patient,No-show
+APT-00240,2026-01-30,2026-02-21,Central Clinic,Follow-up,Cancelled
+APT-00298,2026-01-23,2026-02-21,Central Clinic,New patient,Cancelled
+APT-00181,2026-02-02,2026-02-22,West Clinic,Preventive,Completed
+APT-00207,2026-01-25,2026-02-22,Central Clinic,Preventive,No-show
+APT-00268,2026-01-27,2026-02-22,North Clinic,Preventive,Completed
+APT-00283,2026-01-29,2026-02-22,Central Clinic,Follow-up,Completed
+APT-00297,2026-02-13,2026-02-22,Central Clinic,Preventive,Completed
+APT-00347,2026-02-11,2026-02-22,North Clinic,Follow-up,Completed
+APT-00182,2026-02-21,2026-02-23,Central Clinic,Preventive,Completed
+APT-00189,2026-02-02,2026-02-23,Central Clinic,Preventive,No-show
+APT-00193,2026-02-15,2026-02-23,North Clinic,New patient,Completed
+APT-00216,2026-02-03,2026-02-23,West Clinic,Follow-up,Completed
+APT-00218,2026-02-23,2026-02-23,Central Clinic,Follow-up,Completed
+APT-00228,2026-02-08,2026-02-23,North Clinic,Follow-up,Completed
+APT-00239,2026-02-23,2026-02-23,Central Clinic,Preventive,Cancelled
+APT-00279,2026-02-09,2026-02-23,West Clinic,Follow-up,Completed
+APT-00332,2026-01-31,2026-02-23,Central Clinic,Preventive,Cancelled
+APT-00351,2026-02-16,2026-02-23,West Clinic,Follow-up,Completed
+APT-00183,2026-02-08,2026-02-24,West Clinic,Preventive,Completed
+APT-00204,2026-02-02,2026-02-24,West Clinic,Follow-up,Completed
+APT-00209,2026-02-24,2026-02-24,West Clinic,Follow-up,Completed
+APT-00242,2026-02-13,2026-02-24,North Clinic,New patient,Completed
+APT-00262,2026-02-09,2026-02-24,West Clinic,New patient,No-show
+APT-00302,2026-01-26,2026-02-24,Central Clinic,Preventive,Completed
+APT-00326,2026-02-05,2026-02-24,West Clinic,New patient,Cancelled
+APT-00349,2026-01-31,2026-02-24,North Clinic,Preventive,No-show
+APT-00185,2026-02-19,2026-02-25,Central Clinic,New patient,Completed
+APT-00213,2026-02-07,2026-02-25,West Clinic,Preventive,Completed
+APT-00229,2026-02-10,2026-02-25,Central Clinic,New patient,Completed
+APT-00264,2026-02-23,2026-02-25,Central Clinic,Follow-up,Completed
+APT-00275,2026-01-31,2026-02-25,Central Clinic,Preventive,Completed
+APT-00313,2026-02-02,2026-02-25,North Clinic,Follow-up,Completed
+APT-00331,2026-02-17,2026-02-25,North Clinic,Follow-up,Completed
+APT-00355,2026-02-15,2026-02-25,Central Clinic,Follow-up,Completed
+APT-00217,2026-02-01,2026-02-26,North Clinic,New patient,Completed
+APT-00233,2026-02-13,2026-02-26,West Clinic,Preventive,Completed
+APT-00234,2026-01-30,2026-02-26,North Clinic,Preventive,No-show
+APT-00273,2026-02-24,2026-02-26,Central Clinic,Follow-up,Completed
+APT-00281,2026-02-08,2026-02-26,North Clinic,Follow-up,Completed
+APT-00286,2026-02-09,2026-02-26,West Clinic,Preventive,Completed
+APT-00303,2026-02-17,2026-02-26,Central Clinic,Preventive,Completed
+APT-00190,2026-02-03,2026-02-27,Central Clinic,New patient,Completed
+APT-00249,2026-02-16,2026-02-27,North Clinic,Follow-up,Completed
+APT-00255,2026-02-14,2026-02-27,Central Clinic,Follow-up,Completed
+APT-00292,2026-02-14,2026-02-27,West Clinic,New patient,Completed
+APT-00301,2026-02-24,2026-02-27,Central Clinic,New patient,Completed
+APT-00304,2026-02-20,2026-02-27,West Clinic,Follow-up,Completed
+APT-00334,2026-02-21,2026-02-27,West Clinic,Follow-up,Completed
+APT-00343,2026-02-27,2026-02-27,North Clinic,Follow-up,Completed
+APT-00188,2026-02-14,2026-02-28,Central Clinic,New patient,Completed
+APT-00192,2026-02-25,2026-02-28,West Clinic,Preventive,Completed
+APT-00214,2026-01-29,2026-02-28,North Clinic,New patient,No-show
+APT-00261,2026-02-04,2026-02-28,Central Clinic,New patient,No-show
+APT-00308,2026-02-21,2026-02-28,North Clinic,Follow-up,No-show
+APT-00378,2026-02-03,2026-03-01,North Clinic,Follow-up,Completed
+APT-00387,2026-02-15,2026-03-01,North Clinic,Follow-up,No-show
+APT-00397,2026-02-22,2026-03-01,Central Clinic,Follow-up,Completed
+APT-00483,2026-02-28,2026-03-01,Central Clinic,New patient,Completed
+APT-00506,2026-02-26,2026-03-01,Central Clinic,Follow-up,Completed
+APT-00372,2026-02-10,2026-03-02,West Clinic,Follow-up,Completed
+APT-00399,2026-02-03,2026-03-02,Central Clinic,Follow-up,Completed
+APT-00474,2026-03-01,2026-03-02,Central Clinic,Preventive,Completed
+APT-00476,2026-02-28,2026-03-02,Central Clinic,Preventive,Completed
+APT-00379,2026-02-06,2026-03-03,West Clinic,Preventive,Cancelled
+APT-00406,2026-02-01,2026-03-03,West Clinic,Preventive,Completed
+APT-00451,2026-02-19,2026-03-03,West Clinic,Follow-up,No-show
+APT-00463,2026-02-14,2026-03-03,West Clinic,Follow-up,Cancelled
+APT-00504,2026-02-09,2026-03-03,West Clinic,Preventive,Completed
+APT-00538,2026-02-24,2026-03-03,North Clinic,New patient,Completed
+APT-00364,2026-02-12,2026-03-04,Central Clinic,Preventive,No-show
+APT-00369,2026-02-17,2026-03-04,North Clinic,New patient,Cancelled
+APT-00382,2026-02-12,2026-03-04,Central Clinic,Follow-up,Cancelled
+APT-00431,2026-02-04,2026-03-04,Central Clinic,Preventive,No-show
+APT-00502,2026-02-05,2026-03-04,West Clinic,Follow-up,Completed
+APT-00518,2026-02-05,2026-03-04,North Clinic,New patient,Completed
+APT-00534,2026-03-01,2026-03-04,North Clinic,Follow-up,Completed
+APT-00384,2026-02-16,2026-03-05,West Clinic,Follow-up,Completed
+APT-00395,2026-02-22,2026-03-05,West Clinic,Preventive,Completed
+APT-00417,2026-02-19,2026-03-05,Central Clinic,New patient,Completed
+APT-00438,2026-02-20,2026-03-05,West Clinic,Follow-up,Cancelled
+APT-00446,2026-02-26,2026-03-05,North Clinic,New patient,Completed
+APT-00459,2026-03-03,2026-03-05,North Clinic,Follow-up,Completed
+APT-00478,2026-02-11,2026-03-05,Central Clinic,Preventive,Completed
+APT-00418,2026-02-21,2026-03-06,West Clinic,New patient,Completed
+APT-00420,2026-02-08,2026-03-06,North Clinic,Preventive,Completed
+APT-00424,2026-03-04,2026-03-06,Central Clinic,New patient,No-show
+APT-00432,2026-02-27,2026-03-06,Central Clinic,Preventive,Completed
+APT-00442,2026-02-13,2026-03-06,Central Clinic,New patient,No-show
+APT-00444,2026-03-06,2026-03-06,North Clinic,New patient,Completed
+APT-00496,2026-02-27,2026-03-06,Central Clinic,Preventive,Cancelled
+APT-00528,2026-02-08,2026-03-06,North Clinic,Follow-up,No-show
+APT-00439,2026-02-18,2026-03-07,Central Clinic,New patient,Cancelled
+APT-00458,2026-02-22,2026-03-07,West Clinic,Preventive,Cancelled
+APT-00469,2026-02-23,2026-03-07,Central Clinic,Preventive,Completed
+APT-00472,2026-02-16,2026-03-07,West Clinic,Preventive,Completed
+APT-00492,2026-03-03,2026-03-07,Central Clinic,Follow-up,Cancelled
+APT-00508,2026-03-01,2026-03-07,North Clinic,Preventive,Completed
+APT-00509,2026-03-02,2026-03-07,North Clinic,New patient,Completed
+APT-00511,2026-02-07,2026-03-07,Central Clinic,Follow-up,Completed
+APT-00529,2026-02-05,2026-03-07,West Clinic,Preventive,Completed
+APT-00374,2026-02-22,2026-03-08,West Clinic,Preventive,Completed
+APT-00383,2026-02-12,2026-03-08,North Clinic,Follow-up,Completed
+APT-00409,2026-02-19,2026-03-08,North Clinic,New patient,No-show
+APT-00410,2026-02-25,2026-03-08,West Clinic,New patient,Completed
+APT-00447,2026-02-17,2026-03-08,Central Clinic,Preventive,Completed
+APT-00449,2026-03-01,2026-03-08,North Clinic,Follow-up,Completed
+APT-00466,2026-02-08,2026-03-08,Central Clinic,New patient,Completed
+APT-00482,2026-02-21,2026-03-08,West Clinic,Follow-up,Completed
+APT-00497,2026-02-24,2026-03-08,North Clinic,New patient,Completed
+APT-00519,2026-02-16,2026-03-08,North Clinic,New patient,Completed
+APT-00530,2026-02-07,2026-03-08,North Clinic,Preventive,Completed
+APT-00423,2026-02-28,2026-03-09,Central Clinic,Follow-up,Completed
+APT-00455,2026-03-04,2026-03-09,Central Clinic,New patient,Cancelled
+APT-00471,2026-02-17,2026-03-09,Central Clinic,Follow-up,Completed
+APT-00485,2026-03-08,2026-03-09,West Clinic,Follow-up,Completed
+APT-00363,2026-02-21,2026-03-10,Central Clinic,New patient,Completed
+APT-00367,2026-02-15,2026-03-10,Central Clinic,Preventive,No-show
+APT-00376,2026-02-21,2026-03-10,Central Clinic,Follow-up,Completed
+APT-00389,2026-03-05,2026-03-10,West Clinic,Follow-up,Completed
+APT-00390,2026-02-10,2026-03-10,North Clinic,Follow-up,No-show
+APT-00475,2026-02-25,2026-03-11,Central Clinic,New patient,Cancelled
+APT-00490,2026-02-26,2026-03-11,North Clinic,Follow-up,Completed
+APT-00515,2026-03-05,2026-03-11,North Clinic,New patient,Completed
+APT-00539,2026-02-11,2026-03-11,Central Clinic,Preventive,Completed
+APT-00377,2026-03-02,2026-03-12,Central Clinic,New patient,Completed
+APT-00403,2026-02-26,2026-03-12,North Clinic,Follow-up,Completed
+APT-00416,2026-02-22,2026-03-12,Central Clinic,Follow-up,Completed
+APT-00422,2026-02-27,2026-03-12,West Clinic,New patient,Cancelled
+APT-00430,2026-02-20,2026-03-12,Central Clinic,Follow-up,Completed
+APT-00464,2026-03-11,2026-03-12,Central Clinic,Follow-up,Cancelled
+APT-00479,2026-02-14,2026-03-12,Central Clinic,Preventive,No-show
+APT-00503,2026-03-12,2026-03-12,North Clinic,Preventive,Completed
+APT-00516,2026-03-10,2026-03-12,West Clinic,New patient,Completed
+APT-00524,2026-03-02,2026-03-12,North Clinic,Preventive,Completed
+APT-00391,2026-02-19,2026-03-13,Central Clinic,Follow-up,Completed
+APT-00393,2026-02-18,2026-03-13,Central Clinic,Follow-up,Completed
+APT-00398,2026-02-12,2026-03-13,West Clinic,Follow-up,No-show
+APT-00425,2026-02-22,2026-03-13,North Clinic,Preventive,No-show
+APT-00531,2026-02-14,2026-03-13,West Clinic,Preventive,No-show
+APT-00535,2026-03-01,2026-03-13,North Clinic,Preventive,Completed
+APT-00373,2026-03-12,2026-03-14,Central Clinic,New patient,Completed
+APT-00396,2026-02-22,2026-03-14,North Clinic,Follow-up,Completed
+APT-00452,2026-03-08,2026-03-14,West Clinic,Follow-up,Cancelled
+APT-00456,2026-02-20,2026-03-14,North Clinic,Follow-up,Completed
+APT-00512,2026-03-04,2026-03-14,West Clinic,New patient,Completed
+APT-00527,2026-02-21,2026-03-14,North Clinic,Follow-up,Completed
+APT-00468,2026-02-17,2026-03-15,Central Clinic,Preventive,Completed
+APT-00507,2026-03-04,2026-03-15,West Clinic,Preventive,Cancelled
+APT-00517,2026-02-24,2026-03-15,Central Clinic,Follow-up,Cancelled
+APT-00526,2026-02-22,2026-03-15,West Clinic,Preventive,No-show
+APT-00532,2026-02-16,2026-03-15,North Clinic,Preventive,Completed
+APT-00361,2026-03-12,2026-03-16,Central Clinic,Follow-up,Completed
+APT-00412,2026-02-25,2026-03-16,Central Clinic,Preventive,No-show
+APT-00498,2026-02-14,2026-03-16,West Clinic,Preventive,No-show
+APT-00404,2026-03-05,2026-03-17,North Clinic,Preventive,Completed
+APT-00408,2026-02-19,2026-03-17,West Clinic,New patient,Cancelled
+APT-00470,2026-02-17,2026-03-17,West Clinic,Preventive,Completed
+APT-00368,2026-02-25,2026-03-18,West Clinic,New patient,Cancelled
+APT-00371,2026-02-20,2026-03-18,Central Clinic,Preventive,Completed
+APT-00381,2026-02-25,2026-03-18,North Clinic,Preventive,Completed
+APT-00385,2026-03-17,2026-03-18,Central Clinic,Preventive,Cancelled
+APT-00460,2026-02-17,2026-03-18,North Clinic,Follow-up,Completed
+APT-00481,2026-02-22,2026-03-18,North Clinic,New patient,Completed
+APT-00491,2026-03-01,2026-03-18,West Clinic,New patient,No-show
+APT-00495,2026-03-01,2026-03-18,Central Clinic,New patient,Cancelled
+APT-00537,2026-03-12,2026-03-18,West Clinic,Follow-up,No-show
+APT-00419,2026-03-08,2026-03-19,North Clinic,Preventive,No-show
+APT-00441,2026-03-09,2026-03-19,Central Clinic,New patient,Completed
+APT-00521,2026-02-28,2026-03-19,West Clinic,Preventive,Cancelled
+APT-00427,2026-02-20,2026-03-20,Central Clinic,Preventive,Completed
+APT-00428,2026-03-05,2026-03-20,West Clinic,Preventive,Completed
+APT-00435,2026-03-10,2026-03-20,North Clinic,New patient,Cancelled
+APT-00467,2026-02-26,2026-03-20,West Clinic,New patient,Cancelled
+APT-00487,2026-03-14,2026-03-20,West Clinic,Follow-up,Completed
+APT-00510,2026-02-22,2026-03-20,North Clinic,Follow-up,Cancelled
+APT-00513,2026-02-24,2026-03-20,West Clinic,Follow-up,Completed
+APT-00533,2026-02-22,2026-03-20,North Clinic,Preventive,No-show
+APT-00401,2026-03-06,2026-03-21,North Clinic,Follow-up,Completed
+APT-00414,2026-03-20,2026-03-21,North Clinic,Follow-up,Completed
+APT-00426,2026-03-18,2026-03-21,Central Clinic,Follow-up,Completed
+APT-00433,2026-03-05,2026-03-21,Central Clinic,New patient,No-show
+APT-00453,2026-03-20,2026-03-21,West Clinic,Follow-up,Completed
+APT-00494,2026-02-20,2026-03-21,Central Clinic,New patient,Completed
+APT-00457,2026-03-15,2026-03-22,West Clinic,Preventive,Completed
+APT-00461,2026-03-08,2026-03-22,West Clinic,Preventive,Completed
+APT-00473,2026-03-18,2026-03-22,Central Clinic,Follow-up,Completed
+APT-00362,2026-03-18,2026-03-23,Central Clinic,New patient,Completed
+APT-00421,2026-03-20,2026-03-23,Central Clinic,Follow-up,Completed
+APT-00462,2026-03-10,2026-03-23,Central Clinic,New patient,Completed
+APT-00465,2026-02-28,2026-03-23,West Clinic,New patient,Completed
+APT-00488,2026-03-21,2026-03-23,Central Clinic,Follow-up,Completed
+APT-00370,2026-03-11,2026-03-24,West Clinic,Follow-up,Completed
+APT-00413,2026-03-17,2026-03-24,West Clinic,Follow-up,Completed
+APT-00415,2026-02-28,2026-03-24,Central Clinic,New patient,Completed
+APT-00434,2026-03-02,2026-03-24,North Clinic,New patient,Completed
+APT-00436,2026-02-22,2026-03-24,West Clinic,Follow-up,Completed
+APT-00437,2026-03-19,2026-03-24,West Clinic,New patient,Completed
+APT-00480,2026-03-05,2026-03-24,North Clinic,New patient,Completed
+APT-00486,2026-03-02,2026-03-24,North Clinic,Preventive,Completed
+APT-00493,2026-03-21,2026-03-24,North Clinic,Follow-up,Cancelled
+APT-00500,2026-03-18,2026-03-24,West Clinic,Follow-up,Completed
+APT-00520,2026-03-19,2026-03-24,North Clinic,Preventive,Completed
+APT-00536,2026-03-17,2026-03-24,West Clinic,Preventive,Completed
+APT-00386,2026-03-19,2026-03-25,North Clinic,Follow-up,Completed
+APT-00405,2026-03-12,2026-03-25,North Clinic,New patient,Completed
+APT-00454,2026-03-24,2026-03-25,West Clinic,Follow-up,Completed
+APT-00366,2026-03-11,2026-03-26,West Clinic,Follow-up,Cancelled
+APT-00375,2026-03-19,2026-03-26,North Clinic,Follow-up,Completed
+APT-00450,2026-03-16,2026-03-26,Central Clinic,New patient,Completed
+APT-00505,2026-03-21,2026-03-26,Central Clinic,New patient,Completed
+APT-00523,2026-03-01,2026-03-26,North Clinic,Follow-up,Completed
+APT-00380,2026-03-06,2026-03-27,West Clinic,Follow-up,Completed
+APT-00388,2026-03-21,2026-03-27,Central Clinic,Follow-up,Completed
+APT-00392,2026-03-24,2026-03-27,North Clinic,Follow-up,Completed
+APT-00394,2026-03-20,2026-03-27,Central Clinic,Follow-up,Completed
+APT-00440,2026-03-03,2026-03-27,Central Clinic,New patient,No-show
+APT-00443,2026-03-06,2026-03-27,North Clinic,Preventive,Completed
+APT-00448,2026-03-05,2026-03-27,North Clinic,Preventive,Completed
+APT-00489,2026-03-07,2026-03-27,Central Clinic,Follow-up,Completed
+APT-00501,2026-03-07,2026-03-27,West Clinic,Preventive,Cancelled
+APT-00514,2026-03-06,2026-03-27,Central Clinic,Preventive,Completed
+APT-00540,2026-03-27,2026-03-27,West Clinic,Follow-up,Completed
+APT-00365,2026-03-11,2026-03-28,West Clinic,Preventive,No-show
+APT-00400,2026-03-24,2026-03-28,West Clinic,Follow-up,Completed
+APT-00402,2026-03-13,2026-03-28,West Clinic,New patient,Cancelled
+APT-00407,2026-03-18,2026-03-28,North Clinic,New patient,No-show
+APT-00411,2026-03-24,2026-03-28,West Clinic,Preventive,Completed
+APT-00429,2026-03-13,2026-03-28,North Clinic,New patient,Completed
+APT-00445,2026-03-18,2026-03-28,West Clinic,Preventive,Completed
+APT-00477,2026-03-05,2026-03-28,North Clinic,Follow-up,Completed
+APT-00484,2026-03-18,2026-03-28,Central Clinic,New patient,Cancelled
+APT-00499,2026-02-26,2026-03-28,Central Clinic,New patient,Completed
+APT-00522,2026-03-01,2026-03-28,North Clinic,Follow-up,Completed
+APT-00525,2026-03-19,2026-03-28,Central Clinic,New patient,No-show
+APT-00617,2026-03-23,2026-04-01,West Clinic,Preventive,Completed
+APT-00546,2026-03-13,2026-04-02,West Clinic,New patient,Completed
+APT-00556,2026-03-03,2026-04-02,Central Clinic,New patient,No-show
+APT-00581,2026-03-28,2026-04-02,West Clinic,Preventive,Completed
+APT-00582,2026-03-13,2026-04-02,North Clinic,Preventive,Completed
+APT-00595,2026-03-08,2026-04-02,North Clinic,Follow-up,Completed
+APT-00601,2026-03-15,2026-04-02,Central Clinic,Follow-up,Completed
+APT-00636,2026-03-07,2026-04-02,Central Clinic,Preventive,Completed
+APT-00663,2026-03-30,2026-04-02,West Clinic,New patient,Completed
+APT-00664,2026-03-08,2026-04-02,North Clinic,Follow-up,No-show
+APT-00695,2026-03-26,2026-04-02,Central Clinic,Follow-up,Cancelled
+APT-00706,2026-03-29,2026-04-02,West Clinic,Follow-up,Completed
+APT-00575,2026-03-10,2026-04-03,Central Clinic,Follow-up,Completed
+APT-00602,2026-03-06,2026-04-03,North Clinic,New patient,Completed
+APT-00643,2026-03-11,2026-04-03,Central Clinic,New patient,Completed
+APT-00588,2026-03-13,2026-04-04,Central Clinic,New patient,Completed
+APT-00605,2026-03-17,2026-04-04,West Clinic,Follow-up,No-show
+APT-00626,2026-03-28,2026-04-04,West Clinic,New patient,Completed
+APT-00648,2026-04-02,2026-04-04,North Clinic,New patient,Cancelled
+APT-00650,2026-03-30,2026-04-04,West Clinic,Follow-up,Cancelled
+APT-00671,2026-04-02,2026-04-04,North Clinic,New patient,Completed
+APT-00700,2026-03-25,2026-04-04,Central Clinic,New patient,Completed
+APT-00550,2026-03-30,2026-04-05,North Clinic,Preventive,Completed
+APT-00552,2026-03-08,2026-04-05,Central Clinic,New patient,Completed
+APT-00570,2026-03-26,2026-04-05,Central Clinic,Follow-up,Completed
+APT-00625,2026-03-16,2026-04-05,West Clinic,New patient,Completed
+APT-00666,2026-03-31,2026-04-05,West Clinic,Preventive,Cancelled
+APT-00679,2026-04-04,2026-04-05,West Clinic,New patient,Completed
+APT-00685,2026-03-24,2026-04-05,West Clinic,Follow-up,Completed
+APT-00704,2026-03-19,2026-04-05,North Clinic,New patient,Completed
+APT-00598,2026-04-04,2026-04-06,North Clinic,Follow-up,Cancelled
+APT-00612,2026-03-07,2026-04-06,Central Clinic,Follow-up,No-show
+APT-00613,2026-04-04,2026-04-06,West Clinic,Follow-up,Completed
+APT-00624,2026-03-23,2026-04-06,Central Clinic,New patient,Completed
+APT-00641,2026-04-01,2026-04-06,West Clinic,Preventive,Completed
+APT-00642,2026-03-29,2026-04-06,North Clinic,Preventive,No-show
+APT-00686,2026-03-23,2026-04-06,Central Clinic,Preventive,Completed
+APT-00630,2026-03-08,2026-04-07,Central Clinic,New patient,Completed
+APT-00659,2026-03-23,2026-04-07,Central Clinic,Follow-up,Completed
+APT-00710,2026-03-16,2026-04-07,North Clinic,Follow-up,Completed
+APT-00715,2026-03-26,2026-04-07,North Clinic,New patient,Completed
+APT-00563,2026-03-26,2026-04-08,West Clinic,Preventive,Completed
+APT-00565,2026-04-01,2026-04-08,West Clinic,New patient,Completed
+APT-00606,2026-03-14,2026-04-08,Central Clinic,Preventive,Completed
+APT-00637,2026-03-20,2026-04-08,North Clinic,New patient,Completed
+APT-00654,2026-04-07,2026-04-08,West Clinic,New patient,Completed
+APT-00703,2026-03-14,2026-04-08,West Clinic,Follow-up,Completed
+APT-00573,2026-04-03,2026-04-09,West Clinic,New patient,Completed
+APT-00589,2026-04-01,2026-04-09,West Clinic,New patient,Completed
+APT-00592,2026-03-17,2026-04-09,Central Clinic,Preventive,Cancelled
+APT-00597,2026-03-23,2026-04-09,North Clinic,New patient,Completed
+APT-00678,2026-03-10,2026-04-09,North Clinic,Preventive,Completed
+APT-00683,2026-03-16,2026-04-09,Central Clinic,New patient,Completed
+APT-00699,2026-03-28,2026-04-09,Central Clinic,New patient,Cancelled
+APT-00551,2026-03-29,2026-04-10,West Clinic,Follow-up,Cancelled
+APT-00572,2026-03-30,2026-04-10,North Clinic,Follow-up,Completed
+APT-00590,2026-04-09,2026-04-10,North Clinic,New patient,Completed
+APT-00599,2026-04-03,2026-04-10,West Clinic,Preventive,Completed
+APT-00600,2026-03-31,2026-04-10,West Clinic,New patient,Completed
+APT-00608,2026-04-09,2026-04-10,West Clinic,New patient,Completed
+APT-00615,2026-03-20,2026-04-10,Central Clinic,Preventive,Completed
+APT-00623,2026-03-20,2026-04-10,North Clinic,Preventive,Completed
+APT-00652,2026-03-31,2026-04-10,North Clinic,Preventive,Cancelled
+APT-00655,2026-04-02,2026-04-10,Central Clinic,New patient,Completed
+APT-00669,2026-03-29,2026-04-10,North Clinic,Follow-up,Completed
+APT-00674,2026-03-18,2026-04-10,Central Clinic,Preventive,Completed
+APT-00691,2026-03-22,2026-04-10,Central Clinic,Preventive,Completed
+APT-00593,2026-04-01,2026-04-11,Central Clinic,New patient,Completed
+APT-00616,2026-04-11,2026-04-11,North Clinic,New patient,Completed
+APT-00638,2026-03-30,2026-04-11,West Clinic,Follow-up,Completed
+APT-00717,2026-04-08,2026-04-11,North Clinic,New patient,Completed
+APT-00591,2026-03-29,2026-04-12,Central Clinic,Follow-up,Completed
+APT-00607,2026-03-23,2026-04-12,West Clinic,New patient,Completed
+APT-00697,2026-03-25,2026-04-12,Central Clinic,Follow-up,Completed
+APT-00698,2026-03-20,2026-04-12,West Clinic,Follow-up,Completed
+APT-00711,2026-03-19,2026-04-12,North Clinic,New patient,No-show
+APT-00547,2026-03-14,2026-04-13,North Clinic,Preventive,Cancelled
+APT-00549,2026-03-26,2026-04-13,West Clinic,Follow-up,Completed
+APT-00559,2026-03-22,2026-04-13,West Clinic,Preventive,Completed
+APT-00561,2026-04-12,2026-04-13,West Clinic,Preventive,Completed
+APT-00562,2026-03-18,2026-04-13,North Clinic,Preventive,No-show
+APT-00577,2026-04-08,2026-04-13,West Clinic,Preventive,Completed
+APT-00586,2026-04-08,2026-04-13,Central Clinic,Preventive,Completed
+APT-00594,2026-03-17,2026-04-13,West Clinic,New patient,Completed
+APT-00596,2026-04-03,2026-04-13,Central Clinic,Follow-up,Completed
+APT-00603,2026-04-04,2026-04-13,West Clinic,Follow-up,Completed
+APT-00618,2026-03-30,2026-04-13,West Clinic,Preventive,Completed
+APT-00621,2026-04-05,2026-04-13,Central Clinic,New patient,Completed
+APT-00660,2026-04-04,2026-04-13,West Clinic,Preventive,Completed
+APT-00661,2026-03-25,2026-04-13,North Clinic,Follow-up,Completed
+APT-00665,2026-04-01,2026-04-13,West Clinic,Follow-up,Completed
+APT-00667,2026-03-22,2026-04-13,West Clinic,Preventive,Completed
+APT-00673,2026-03-30,2026-04-13,Central Clinic,Preventive,Cancelled
+APT-00684,2026-03-28,2026-04-13,North Clinic,Preventive,Completed
+APT-00544,2026-04-02,2026-04-14,North Clinic,Follow-up,Completed
+APT-00560,2026-04-03,2026-04-14,Central Clinic,New patient,Completed
+APT-00585,2026-04-11,2026-04-14,West Clinic,Follow-up,Completed
+APT-00687,2026-03-15,2026-04-14,North Clinic,New patient,Completed
+APT-00690,2026-04-07,2026-04-14,Central Clinic,Follow-up,Cancelled
+APT-00707,2026-03-25,2026-04-14,North Clinic,Follow-up,Cancelled
+APT-00558,2026-04-15,2026-04-15,West Clinic,Preventive,Completed
+APT-00580,2026-03-20,2026-04-15,Central Clinic,New patient,Completed
+APT-00629,2026-03-20,2026-04-15,Central Clinic,Preventive,Completed
+APT-00689,2026-03-26,2026-04-15,Central Clinic,New patient,Completed
+APT-00701,2026-03-17,2026-04-15,West Clinic,Preventive,Cancelled
+APT-00557,2026-03-23,2026-04-16,North Clinic,New patient,Completed
+APT-00609,2026-03-31,2026-04-16,Central Clinic,New patient,No-show
+APT-00614,2026-03-29,2026-04-16,North Clinic,Preventive,Completed
+APT-00620,2026-04-01,2026-04-16,West Clinic,New patient,Completed
+APT-00634,2026-03-17,2026-04-16,West Clinic,New patient,No-show
+APT-00541,2026-04-12,2026-04-17,North Clinic,Follow-up,Completed
+APT-00566,2026-03-27,2026-04-17,North Clinic,New patient,Completed
+APT-00658,2026-04-11,2026-04-17,North Clinic,Follow-up,Cancelled
+APT-00718,2026-04-01,2026-04-17,North Clinic,New patient,Completed
+APT-00568,2026-04-06,2026-04-18,West Clinic,Preventive,Completed
+APT-00587,2026-04-06,2026-04-18,Central Clinic,Follow-up,Completed
+APT-00604,2026-04-11,2026-04-18,Central Clinic,Follow-up,Completed
+APT-00610,2026-04-04,2026-04-18,West Clinic,Follow-up,Completed
+APT-00622,2026-03-25,2026-04-18,West Clinic,Preventive,No-show
+APT-00627,2026-03-31,2026-04-18,Central Clinic,Follow-up,Cancelled
+APT-00662,2026-04-02,2026-04-18,Central Clinic,Follow-up,Completed
+APT-00702,2026-04-16,2026-04-18,Central Clinic,New patient,Completed
+APT-00709,2026-03-31,2026-04-18,West Clinic,New patient,Completed
+APT-00657,2026-04-18,2026-04-19,Central Clinic,Preventive,Completed
+APT-00720,2026-04-09,2026-04-19,West Clinic,Follow-up,Completed
+APT-00545,2026-03-22,2026-04-20,West Clinic,Follow-up,Completed
+APT-00569,2026-03-31,2026-04-20,North Clinic,New patient,Completed
+APT-00576,2026-03-26,2026-04-20,North Clinic,Follow-up,Completed
+APT-00611,2026-03-21,2026-04-20,West Clinic,Follow-up,Completed
+APT-00632,2026-04-16,2026-04-20,Central Clinic,Follow-up,Completed
+APT-00653,2026-04-14,2026-04-20,North Clinic,New patient,Completed
+APT-00675,2026-04-15,2026-04-20,West Clinic,Preventive,Completed
+APT-00677,2026-04-16,2026-04-20,North Clinic,Follow-up,Completed
+APT-00688,2026-03-30,2026-04-20,North Clinic,Preventive,No-show
+APT-00693,2026-03-29,2026-04-20,Central Clinic,Preventive,Completed
+APT-00696,2026-04-07,2026-04-20,Central Clinic,Preventive,Completed
+APT-00712,2026-03-21,2026-04-20,West Clinic,Preventive,Cancelled
+APT-00555,2026-04-18,2026-04-21,Central Clinic,Follow-up,Completed
+APT-00628,2026-04-10,2026-04-21,West Clinic,New patient,Completed
+APT-00631,2026-03-24,2026-04-21,Central Clinic,New patient,Completed
+APT-00672,2026-03-27,2026-04-21,West Clinic,Follow-up,Completed
+APT-00713,2026-03-23,2026-04-21,Central Clinic,Preventive,Completed
+APT-00543,2026-04-10,2026-04-22,West Clinic,Preventive,Completed
+APT-00567,2026-04-17,2026-04-22,North Clinic,New patient,Cancelled
+APT-00571,2026-04-06,2026-04-22,West Clinic,Follow-up,Completed
+APT-00680,2026-04-18,2026-04-22,Central Clinic,Preventive,Completed
+APT-00708,2026-04-07,2026-04-22,Central Clinic,Follow-up,Completed
+APT-00714,2026-04-22,2026-04-22,Central Clinic,Preventive,Completed
+APT-00553,2026-04-10,2026-04-23,North Clinic,Follow-up,Completed
+APT-00554,2026-04-19,2026-04-23,Central Clinic,Preventive,No-show
+APT-00564,2026-04-08,2026-04-23,North Clinic,Follow-up,Completed
+APT-00640,2026-03-26,2026-04-23,Central Clinic,Follow-up,Completed
+APT-00645,2026-04-16,2026-04-23,North Clinic,Follow-up,Cancelled
+APT-00651,2026-03-28,2026-04-23,West Clinic,New patient,No-show
+APT-00668,2026-04-02,2026-04-23,Central Clinic,New patient,Completed
+APT-00676,2026-04-03,2026-04-23,West Clinic,Preventive,Cancelled
+APT-00583,2026-03-31,2026-04-24,Central Clinic,Preventive,No-show
+APT-00633,2026-04-02,2026-04-24,West Clinic,Follow-up,Completed
+APT-00681,2026-03-25,2026-04-24,Central Clinic,Follow-up,Completed
+APT-00542,2026-04-02,2026-04-25,North Clinic,Preventive,Completed
+APT-00635,2026-04-21,2026-04-25,North Clinic,Follow-up,Completed
+APT-00644,2026-03-31,2026-04-25,North Clinic,Preventive,No-show
+APT-00647,2026-04-11,2026-04-25,Central Clinic,New patient,Completed
+APT-00649,2026-04-16,2026-04-25,North Clinic,Preventive,Cancelled
+APT-00670,2026-04-03,2026-04-25,Central Clinic,Follow-up,Completed
+APT-00682,2026-03-27,2026-04-25,North Clinic,New patient,Completed
+APT-00692,2026-04-09,2026-04-25,Central Clinic,New patient,No-show
+APT-00579,2026-04-05,2026-04-26,North Clinic,Follow-up,Completed
+APT-00619,2026-04-12,2026-04-26,North Clinic,New patient,Completed
+APT-00705,2026-04-01,2026-04-26,Central Clinic,New patient,Cancelled
+APT-00716,2026-04-10,2026-04-26,North Clinic,Preventive,No-show
+APT-00574,2026-04-13,2026-04-27,North Clinic,New patient,Completed
+APT-00646,2026-04-05,2026-04-27,Central Clinic,Preventive,Completed
+APT-00694,2026-04-25,2026-04-27,Central Clinic,Preventive,Completed
+APT-00548,2026-04-02,2026-04-28,West Clinic,Follow-up,No-show
+APT-00578,2026-04-20,2026-04-28,North Clinic,Follow-up,Completed
+APT-00584,2026-04-21,2026-04-28,West Clinic,Preventive,Cancelled
+APT-00639,2026-04-11,2026-04-28,North Clinic,Preventive,No-show
+APT-00656,2026-04-18,2026-04-28,North Clinic,New patient,Completed
+APT-00719,2026-04-06,2026-04-28,West Clinic,Preventive,Completed
+APT-00737,2026-04-05,2026-05-01,Central Clinic,Preventive,No-show
+APT-00742,2026-04-12,2026-05-01,West Clinic,New patient,Completed
+APT-00757,2026-04-23,2026-05-01,Central Clinic,New patient,Cancelled
+APT-00787,2026-04-12,2026-05-01,Central Clinic,Follow-up,Completed
+APT-00820,2026-04-09,2026-05-01,West Clinic,Preventive,Completed
+APT-00827,2026-04-02,2026-05-01,Central Clinic,Preventive,Completed
+APT-00858,2026-04-24,2026-05-01,Central Clinic,Preventive,Completed
+APT-00869,2026-04-22,2026-05-01,Central Clinic,Follow-up,Completed
+APT-00873,2026-04-28,2026-05-01,Central Clinic,Preventive,Completed
+APT-00799,2026-04-15,2026-05-02,North Clinic,Follow-up,Completed
+APT-00804,2026-04-18,2026-05-02,Central Clinic,Follow-up,Completed
+APT-00863,2026-04-08,2026-05-02,Central Clinic,New patient,Completed
+APT-00872,2026-04-10,2026-05-02,West Clinic,Follow-up,Completed
+APT-00762,2026-04-09,2026-05-03,Central Clinic,Follow-up,Cancelled
+APT-00786,2026-04-20,2026-05-03,West Clinic,Follow-up,Completed
+APT-00801,2026-05-01,2026-05-03,West Clinic,New patient,Completed
+APT-00817,2026-04-05,2026-05-03,North Clinic,New patient,No-show
+APT-00819,2026-04-23,2026-05-03,Central Clinic,Preventive,Completed
+APT-00842,2026-04-07,2026-05-03,North Clinic,Follow-up,Completed
+APT-00870,2026-05-02,2026-05-03,North Clinic,Preventive,Completed
+APT-00880,2026-04-26,2026-05-03,West Clinic,Follow-up,Completed
+APT-00894,2026-04-15,2026-05-03,North Clinic,New patient,Completed
+APT-00751,2026-04-23,2026-05-04,North Clinic,New patient,Completed
+APT-00777,2026-05-02,2026-05-04,North Clinic,Preventive,Completed
+APT-00818,2026-04-05,2026-05-04,North Clinic,Follow-up,Cancelled
+APT-00838,2026-04-18,2026-05-04,North Clinic,New patient,Completed
+APT-00855,2026-05-04,2026-05-04,Central Clinic,Follow-up,Completed
+APT-00740,2026-05-05,2026-05-05,North Clinic,Preventive,No-show
+APT-00784,2026-04-13,2026-05-05,West Clinic,Preventive,Completed
+APT-00793,2026-04-09,2026-05-05,West Clinic,Follow-up,Completed
+APT-00803,2026-04-09,2026-05-05,Central Clinic,New patient,No-show
+APT-00807,2026-05-02,2026-05-05,North Clinic,New patient,Completed
+APT-00785,2026-04-29,2026-05-06,Central Clinic,Follow-up,Completed
+APT-00840,2026-04-10,2026-05-06,West Clinic,New patient,Completed
+APT-00736,2026-04-26,2026-05-07,Central Clinic,New patient,Completed
+APT-00760,2026-05-03,2026-05-07,Central Clinic,Follow-up,Completed
+APT-00770,2026-04-20,2026-05-07,Central Clinic,Follow-up,Completed
+APT-00797,2026-04-12,2026-05-07,Central Clinic,New patient,Completed
+APT-00850,2026-04-19,2026-05-07,West Clinic,Preventive,Completed
+APT-00851,2026-04-24,2026-05-07,Central Clinic,Follow-up,Cancelled
+APT-00885,2026-04-18,2026-05-07,West Clinic,Preventive,Completed
+APT-00892,2026-04-24,2026-05-07,West Clinic,Follow-up,Completed
+APT-00897,2026-05-01,2026-05-07,West Clinic,Follow-up,Completed
+APT-00747,2026-04-24,2026-05-08,North Clinic,Follow-up,Completed
+APT-00783,2026-04-13,2026-05-08,Central Clinic,Preventive,Completed
+APT-00798,2026-04-10,2026-05-08,North Clinic,Preventive,Completed
+APT-00824,2026-04-30,2026-05-08,North Clinic,New patient,Completed
+APT-00825,2026-04-11,2026-05-08,West Clinic,New patient,Cancelled
+APT-00733,2026-05-04,2026-05-09,North Clinic,New patient,No-show
+APT-00788,2026-04-28,2026-05-09,North Clinic,New patient,Completed
+APT-00826,2026-04-29,2026-05-09,Central Clinic,Follow-up,Completed
+APT-00853,2026-04-21,2026-05-09,North Clinic,Follow-up,Cancelled
+APT-00866,2026-04-21,2026-05-09,Central Clinic,New patient,Completed
+APT-00887,2026-05-06,2026-05-09,West Clinic,New patient,Completed
+APT-00895,2026-05-01,2026-05-09,Central Clinic,Follow-up,Completed
+APT-00732,2026-04-21,2026-05-10,West Clinic,Preventive,Completed
+APT-00741,2026-04-17,2026-05-10,North Clinic,New patient,Completed
+APT-00778,2026-05-10,2026-05-10,North Clinic,Preventive,Completed
+APT-00833,2026-05-04,2026-05-10,North Clinic,Preventive,Completed
+APT-00839,2026-05-07,2026-05-10,Central Clinic,Follow-up,Completed
+APT-00860,2026-05-04,2026-05-10,West Clinic,New patient,Completed
+APT-00868,2026-04-20,2026-05-10,North Clinic,Preventive,Completed
+APT-00877,2026-05-09,2026-05-10,North Clinic,New patient,Completed
+APT-00886,2026-04-29,2026-05-10,North Clinic,Preventive,Completed
+APT-00776,2026-04-22,2026-05-11,North Clinic,Preventive,Completed
+APT-00796,2026-04-24,2026-05-11,North Clinic,New patient,No-show
+APT-00848,2026-04-16,2026-05-11,Central Clinic,Follow-up,Completed
+APT-00726,2026-04-30,2026-05-12,West Clinic,Follow-up,Completed
+APT-00731,2026-04-28,2026-05-12,North Clinic,Follow-up,Completed
+APT-00792,2026-04-12,2026-05-12,North Clinic,Preventive,Completed
+APT-00811,2026-05-10,2026-05-12,West Clinic,Follow-up,Completed
+APT-00813,2026-04-19,2026-05-12,North Clinic,Follow-up,Cancelled
+APT-00862,2026-05-07,2026-05-12,North Clinic,Preventive,Completed
+APT-00882,2026-05-06,2026-05-12,Central Clinic,Preventive,Completed
+APT-00743,2026-04-23,2026-05-13,West Clinic,Preventive,Completed
+APT-00749,2026-04-30,2026-05-13,North Clinic,Follow-up,Completed
+APT-00768,2026-04-15,2026-05-13,West Clinic,Preventive,No-show
+APT-00822,2026-05-04,2026-05-13,North Clinic,New patient,Completed
+APT-00841,2026-05-13,2026-05-13,North Clinic,Follow-up,Completed
+APT-00847,2026-04-25,2026-05-13,Central Clinic,Follow-up,Completed
+APT-00871,2026-05-10,2026-05-13,Central Clinic,Follow-up,Completed
+APT-00891,2026-04-17,2026-05-13,North Clinic,New patient,Completed
+APT-00728,2026-04-16,2026-05-14,North Clinic,Follow-up,No-show
+APT-00809,2026-04-26,2026-05-14,West Clinic,Preventive,Completed
+APT-00854,2026-04-25,2026-05-14,West Clinic,Preventive,Completed
+APT-00729,2026-04-16,2026-05-15,West Clinic,New patient,Completed
+APT-00734,2026-04-26,2026-05-15,West Clinic,New patient,Cancelled
+APT-00773,2026-05-08,2026-05-15,North Clinic,New patient,Cancelled
+APT-00814,2026-04-27,2026-05-15,West Clinic,New patient,Completed
+APT-00752,2026-05-03,2026-05-16,West Clinic,New patient,Completed
+APT-00846,2026-05-03,2026-05-16,Central Clinic,Preventive,Completed
+APT-00876,2026-05-04,2026-05-16,Central Clinic,Preventive,Cancelled
+APT-00879,2026-04-20,2026-05-16,West Clinic,New patient,Completed
+APT-00800,2026-05-04,2026-05-17,North Clinic,Follow-up,Completed
+APT-00806,2026-05-16,2026-05-17,West Clinic,New patient,Completed
+APT-00835,2026-05-10,2026-05-17,North Clinic,Preventive,Completed
+APT-00857,2026-04-17,2026-05-17,West Clinic,Follow-up,No-show
+APT-00730,2026-05-02,2026-05-18,North Clinic,Preventive,Completed
+APT-00750,2026-05-02,2026-05-18,West Clinic,Follow-up,Cancelled
+APT-00764,2026-04-29,2026-05-18,West Clinic,New patient,No-show
+APT-00767,2026-05-05,2026-05-18,West Clinic,Follow-up,Completed
+APT-00774,2026-04-29,2026-05-18,Central Clinic,Follow-up,Completed
+APT-00812,2026-05-02,2026-05-18,Central Clinic,Follow-up,Completed
+APT-00816,2026-05-08,2026-05-18,West Clinic,New patient,Cancelled
+APT-00832,2026-05-03,2026-05-18,North Clinic,New patient,No-show
+APT-00845,2026-05-05,2026-05-18,West Clinic,New patient,Completed
+APT-00861,2026-05-05,2026-05-18,Central Clinic,Preventive,Completed
+APT-00875,2026-04-30,2026-05-18,Central Clinic,Follow-up,Completed
+APT-00754,2026-05-11,2026-05-19,West Clinic,New patient,Completed
+APT-00766,2026-05-10,2026-05-19,North Clinic,New patient,Completed
+APT-00808,2026-04-29,2026-05-19,North Clinic,Preventive,Completed
+APT-00830,2026-05-18,2026-05-19,Central Clinic,Preventive,Completed
+APT-00739,2026-04-21,2026-05-20,North Clinic,Follow-up,Cancelled
+APT-00761,2026-04-28,2026-05-20,West Clinic,Follow-up,Completed
+APT-00763,2026-04-26,2026-05-20,West Clinic,Follow-up,No-show
+APT-00775,2026-05-16,2026-05-20,West Clinic,Follow-up,Completed
+APT-00795,2026-05-17,2026-05-20,North Clinic,New patient,Completed
+APT-00802,2026-05-09,2026-05-20,Central Clinic,Follow-up,Completed
+APT-00849,2026-05-02,2026-05-20,West Clinic,New patient,No-show
+APT-00852,2026-04-23,2026-05-20,Central Clinic,Preventive,No-show
+APT-00893,2026-04-20,2026-05-20,North Clinic,New patient,Completed
+APT-00900,2026-04-27,2026-05-20,Central Clinic,New patient,No-show
+APT-00722,2026-04-29,2026-05-21,North Clinic,Follow-up,No-show
+APT-00725,2026-05-09,2026-05-21,North Clinic,Preventive,Completed
+APT-00738,2026-05-02,2026-05-21,North Clinic,Follow-up,Completed
+APT-00745,2026-05-10,2026-05-21,Central Clinic,Follow-up,Cancelled
+APT-00748,2026-05-18,2026-05-21,North Clinic,Preventive,Completed
+APT-00756,2026-04-23,2026-05-21,North Clinic,Follow-up,Completed
+APT-00759,2026-05-07,2026-05-21,Central Clinic,Preventive,Completed
+APT-00765,2026-04-23,2026-05-21,West Clinic,Preventive,Completed
+APT-00791,2026-04-22,2026-05-21,Central Clinic,Preventive,Completed
+APT-00829,2026-05-05,2026-05-21,West Clinic,Follow-up,No-show
+APT-00834,2026-05-05,2026-05-21,West Clinic,Preventive,No-show
+APT-00878,2026-05-01,2026-05-21,Central Clinic,Follow-up,Completed
+APT-00899,2026-05-04,2026-05-21,West Clinic,Follow-up,Completed
+APT-00782,2026-05-05,2026-05-22,Central Clinic,Follow-up,Completed
+APT-00836,2026-05-13,2026-05-22,West Clinic,Follow-up,Completed
+APT-00865,2026-04-28,2026-05-22,North Clinic,Preventive,Completed
+APT-00884,2026-05-08,2026-05-22,Central Clinic,New patient,Completed
+APT-00898,2026-05-16,2026-05-22,Central Clinic,Follow-up,Completed
+APT-00723,2026-05-15,2026-05-23,North Clinic,Preventive,Completed
+APT-00769,2026-05-14,2026-05-23,Central Clinic,Preventive,Completed
+APT-00772,2026-05-03,2026-05-23,Central Clinic,New patient,Cancelled
+APT-00781,2026-05-13,2026-05-23,West Clinic,New patient,Completed
+APT-00805,2026-05-23,2026-05-23,West Clinic,Follow-up,No-show
+APT-00810,2026-05-12,2026-05-23,Central Clinic,New patient,Completed
+APT-00837,2026-05-09,2026-05-23,West Clinic,New patient,Completed
+APT-00844,2026-04-28,2026-05-23,West Clinic,Follow-up,Completed
+APT-00856,2026-05-01,2026-05-23,Central Clinic,New patient,No-show
+APT-00867,2026-04-29,2026-05-23,North Clinic,Preventive,Completed
+APT-00896,2026-04-25,2026-05-23,Central Clinic,Follow-up,Completed
+APT-00790,2026-04-25,2026-05-24,North Clinic,New patient,No-show
+APT-00828,2026-04-27,2026-05-24,North Clinic,New patient,Completed
+APT-00864,2026-05-20,2026-05-24,North Clinic,Preventive,Completed
+APT-00874,2026-05-06,2026-05-24,North Clinic,Preventive,Completed
+APT-00881,2026-05-16,2026-05-24,Central Clinic,Follow-up,Completed
+APT-00888,2026-05-22,2026-05-24,West Clinic,Follow-up,Completed
+APT-00724,2026-05-22,2026-05-25,West Clinic,New patient,Completed
+APT-00755,2026-04-25,2026-05-25,North Clinic,Follow-up,Completed
+APT-00758,2026-05-08,2026-05-25,Central Clinic,New patient,Completed
+APT-00779,2026-05-08,2026-05-25,West Clinic,New patient,Completed
+APT-00815,2026-04-27,2026-05-25,Central Clinic,Follow-up,Completed
+APT-00859,2026-05-10,2026-05-25,West Clinic,New patient,Cancelled
+APT-00735,2026-05-14,2026-05-26,West Clinic,New patient,Completed
+APT-00889,2026-04-26,2026-05-26,West Clinic,New patient,No-show
+APT-00721,2026-05-04,2026-05-27,West Clinic,New patient,Completed
+APT-00744,2026-05-19,2026-05-27,Central Clinic,New patient,Completed
+APT-00746,2026-05-20,2026-05-27,Central Clinic,Preventive,Completed
+APT-00753,2026-05-04,2026-05-27,West Clinic,Preventive,Completed
+APT-00771,2026-04-29,2026-05-27,Central Clinic,Preventive,Completed
+APT-00780,2026-05-25,2026-05-27,Central Clinic,Preventive,Cancelled
+APT-00789,2026-05-14,2026-05-27,West Clinic,Preventive,Completed
+APT-00821,2026-05-19,2026-05-27,West Clinic,New patient,Completed
+APT-00831,2026-05-13,2026-05-27,West Clinic,Follow-up,Completed
+APT-00883,2026-05-10,2026-05-27,Central Clinic,Preventive,Completed
+APT-00727,2026-05-22,2026-05-28,Central Clinic,Preventive,Completed
+APT-00794,2026-05-11,2026-05-28,West Clinic,Preventive,No-show
+APT-00823,2026-05-24,2026-05-28,North Clinic,Preventive,Completed
+APT-00843,2026-05-24,2026-05-28,North Clinic,New patient,Completed
+APT-00890,2026-04-28,2026-05-28,North Clinic,Preventive,Cancelled
+APT-00908,2026-06-01,2026-06-01,Central Clinic,New patient,Completed
+APT-00913,2026-05-29,2026-06-01,North Clinic,Follow-up,Cancelled
+APT-00957,2026-05-07,2026-06-01,Central Clinic,New patient,Cancelled
+APT-01006,2026-05-11,2026-06-01,Central Clinic,Preventive,Completed
+APT-01020,2026-05-25,2026-06-01,North Clinic,Preventive,Completed
+APT-01038,2026-05-31,2026-06-01,North Clinic,Follow-up,Completed
+APT-00917,2026-05-04,2026-06-02,Central Clinic,New patient,Completed
+APT-00939,2026-05-31,2026-06-02,North Clinic,Preventive,Cancelled
+APT-01003,2026-05-04,2026-06-02,Central Clinic,New patient,Cancelled
+APT-01013,2026-05-17,2026-06-02,North Clinic,New patient,No-show
+APT-01028,2026-05-23,2026-06-02,North Clinic,New patient,Completed
+APT-01070,2026-05-08,2026-06-02,Central Clinic,Follow-up,Completed
+APT-00907,2026-06-01,2026-06-03,Central Clinic,New patient,Completed
+APT-00915,2026-05-14,2026-06-03,West Clinic,Follow-up,Completed
+APT-00918,2026-05-29,2026-06-03,North Clinic,Follow-up,Completed
+APT-00967,2026-05-11,2026-06-03,West Clinic,Preventive,Completed
+APT-00968,2026-05-16,2026-06-03,North Clinic,Preventive,No-show
+APT-01009,2026-05-11,2026-06-03,Central Clinic,Preventive,Cancelled
+APT-01049,2026-05-09,2026-06-03,Central Clinic,New patient,Completed
+APT-01069,2026-05-26,2026-06-03,West Clinic,Follow-up,Completed
+APT-00903,2026-05-17,2026-06-04,Central Clinic,Preventive,Completed
+APT-00916,2026-05-12,2026-06-04,North Clinic,Follow-up,Completed
+APT-00933,2026-05-26,2026-06-04,Central Clinic,Preventive,Cancelled
+APT-00989,2026-05-27,2026-06-04,Central Clinic,New patient,Completed
+APT-01011,2026-05-16,2026-06-04,North Clinic,Follow-up,Completed
+APT-01025,2026-05-08,2026-06-04,West Clinic,Follow-up,Completed
+APT-01055,2026-05-11,2026-06-04,North Clinic,New patient,No-show
+APT-01066,2026-05-13,2026-06-04,West Clinic,Preventive,Completed
+APT-01027,2026-05-19,2026-06-05,Central Clinic,Follow-up,Completed
+APT-01068,2026-05-10,2026-06-05,North Clinic,New patient,No-show
+APT-01078,2026-05-28,2026-06-05,West Clinic,New patient,Completed
+APT-00944,2026-05-28,2026-06-06,West Clinic,Follow-up,Completed
+APT-00948,2026-05-12,2026-06-06,West Clinic,Preventive,Completed
+APT-00959,2026-05-25,2026-06-06,Central Clinic,Preventive,Completed
+APT-00978,2026-05-18,2026-06-06,North Clinic,New patient,Cancelled
+APT-01023,2026-05-13,2026-06-06,West Clinic,Follow-up,Cancelled
+APT-01024,2026-05-23,2026-06-06,Central Clinic,Follow-up,Completed
+APT-01040,2026-05-23,2026-06-06,West Clinic,Preventive,Completed
+APT-00921,2026-05-26,2026-06-07,West Clinic,Follow-up,Cancelled
+APT-00996,2026-06-04,2026-06-07,Central Clinic,Preventive,Completed
+APT-01036,2026-05-20,2026-06-07,Central Clinic,Preventive,Completed
+APT-01063,2026-05-20,2026-06-07,North Clinic,New patient,No-show
+APT-01072,2026-05-17,2026-06-07,Central Clinic,Preventive,No-show
+APT-01079,2026-05-24,2026-06-07,Central Clinic,Follow-up,Completed
+APT-00904,2026-05-18,2026-06-08,North Clinic,Preventive,Completed
+APT-00925,2026-05-27,2026-06-08,North Clinic,Follow-up,Completed
+APT-00932,2026-05-24,2026-06-08,Central Clinic,Follow-up,Completed
+APT-00940,2026-05-24,2026-06-08,Central Clinic,Follow-up,Completed
+APT-00943,2026-05-17,2026-06-08,West Clinic,Preventive,Completed
+APT-00987,2026-06-06,2026-06-08,West Clinic,Follow-up,Completed
+APT-01021,2026-05-17,2026-06-08,Central Clinic,Follow-up,No-show
+APT-01022,2026-06-01,2026-06-08,Central Clinic,Follow-up,Completed
+APT-01042,2026-05-31,2026-06-08,Central Clinic,New patient,Cancelled
+APT-01067,2026-05-13,2026-06-08,North Clinic,New patient,Completed
+APT-01077,2026-05-31,2026-06-08,North Clinic,Preventive,Completed
+APT-00905,2026-06-01,2026-06-09,West Clinic,New patient,No-show
+APT-00919,2026-05-29,2026-06-09,West Clinic,Follow-up,Completed
+APT-00928,2026-05-16,2026-06-09,West Clinic,Follow-up,Cancelled
+APT-00954,2026-05-26,2026-06-09,North Clinic,Preventive,Completed
+APT-00974,2026-06-02,2026-06-09,West Clinic,New patient,No-show
+APT-00976,2026-05-31,2026-06-09,North Clinic,Follow-up,Completed
+APT-01007,2026-05-31,2026-06-09,Central Clinic,New patient,Completed
+APT-01041,2026-06-04,2026-06-09,North Clinic,New patient,Completed
+APT-01050,2026-06-04,2026-06-09,North Clinic,New patient,Completed
+APT-01054,2026-06-08,2026-06-09,West Clinic,Preventive,Completed
+APT-01056,2026-05-26,2026-06-09,West Clinic,Preventive,No-show
+APT-01071,2026-05-21,2026-06-09,Central Clinic,Preventive,Completed
+APT-01080,2026-05-26,2026-06-09,North Clinic,New patient,No-show
+APT-00929,2026-05-15,2026-06-10,North Clinic,Follow-up,Cancelled
+APT-00970,2026-05-25,2026-06-10,West Clinic,Follow-up,Completed
+APT-01015,2026-05-31,2026-06-10,West Clinic,Preventive,Completed
+APT-01032,2026-06-08,2026-06-10,Central Clinic,New patient,Completed
+APT-00945,2026-06-01,2026-06-11,Central Clinic,Follow-up,Cancelled
+APT-00984,2026-06-09,2026-06-11,North Clinic,Follow-up,Completed
+APT-01000,2026-06-08,2026-06-11,Central Clinic,New patient,Completed
+APT-01037,2026-06-10,2026-06-11,West Clinic,New patient,Completed
+APT-01065,2026-06-08,2026-06-11,North Clinic,Preventive,Cancelled
+APT-01076,2026-05-28,2026-06-11,North Clinic,New patient,Completed
+APT-00950,2026-06-09,2026-06-12,North Clinic,Preventive,Completed
+APT-00951,2026-05-31,2026-06-12,Central Clinic,New patient,Completed
+APT-00955,2026-05-22,2026-06-12,Central Clinic,Preventive,Completed
+APT-00961,2026-06-02,2026-06-12,West Clinic,New patient,Completed
+APT-00975,2026-06-03,2026-06-12,West Clinic,New patient,Completed
+APT-01026,2026-05-18,2026-06-12,North Clinic,Preventive,Cancelled
+APT-01033,2026-06-08,2026-06-12,Central Clinic,Preventive,Completed
+APT-00936,2026-06-07,2026-06-13,Central Clinic,Follow-up,Completed
+APT-00942,2026-05-17,2026-06-13,Central Clinic,Preventive,Completed
+APT-00952,2026-06-09,2026-06-13,North Clinic,Preventive,Completed
+APT-00960,2026-06-08,2026-06-13,West Clinic,Follow-up,Completed
+APT-00993,2026-06-01,2026-06-13,North Clinic,Follow-up,Completed
+APT-01058,2026-05-26,2026-06-13,North Clinic,Follow-up,Cancelled
+APT-00946,2026-06-09,2026-06-14,Central Clinic,Preventive,Cancelled
+APT-00972,2026-06-13,2026-06-14,West Clinic,New patient,Completed
+APT-00990,2026-05-30,2026-06-14,West Clinic,Follow-up,Completed
+APT-01010,2026-06-07,2026-06-14,Central Clinic,New patient,Completed
+APT-00906,2026-06-06,2026-06-15,Central Clinic,New patient,Completed
+APT-00979,2026-05-27,2026-06-15,West Clinic,New patient,Completed
+APT-00992,2026-05-17,2026-06-15,Central Clinic,New patient,Completed
+APT-00998,2026-06-11,2026-06-15,Central Clinic,New patient,Completed
+APT-01029,2026-05-17,2026-06-15,North Clinic,Follow-up,Completed
+APT-01031,2026-05-19,2026-06-15,North Clinic,New patient,Completed
+APT-01035,2026-05-31,2026-06-15,West Clinic,Follow-up,Completed
+APT-01045,2026-05-21,2026-06-15,Central Clinic,Preventive,Completed
+APT-01052,2026-05-24,2026-06-15,North Clinic,New patient,Cancelled
+APT-01053,2026-05-16,2026-06-15,North Clinic,Preventive,Cancelled
+APT-00926,2026-06-06,2026-06-16,Central Clinic,Follow-up,Completed
+APT-00997,2026-05-20,2026-06-16,West Clinic,New patient,Completed
+APT-00931,2026-05-22,2026-06-17,West Clinic,New patient,No-show
+APT-00938,2026-06-07,2026-06-17,West Clinic,New patient,Completed
+APT-00966,2026-06-08,2026-06-17,Central Clinic,Preventive,Completed
+APT-00969,2026-05-29,2026-06-17,West Clinic,New patient,Completed
+APT-00973,2026-05-30,2026-06-17,Central Clinic,Preventive,No-show
+APT-00983,2026-06-11,2026-06-17,West Clinic,Preventive,Completed
+APT-01034,2026-05-20,2026-06-17,Central Clinic,Preventive,Cancelled
+APT-01073,2026-06-03,2026-06-17,West Clinic,Preventive,Completed
+APT-00912,2026-06-16,2026-06-18,Central Clinic,New patient,Cancelled
+APT-00956,2026-05-20,2026-06-18,West Clinic,Preventive,No-show
+APT-01008,2026-05-21,2026-06-18,Central Clinic,Preventive,No-show
+APT-01016,2026-06-10,2026-06-18,West Clinic,New patient,Completed
+APT-01046,2026-05-20,2026-06-18,West Clinic,Preventive,Completed
+APT-00937,2026-06-02,2026-06-19,Central Clinic,New patient,Completed
+APT-00958,2026-06-07,2026-06-19,West Clinic,Preventive,Completed
+APT-00999,2026-05-20,2026-06-19,Central Clinic,Preventive,Completed
+APT-01018,2026-05-23,2026-06-19,West Clinic,Follow-up,Completed
+APT-01019,2026-05-21,2026-06-19,West Clinic,Follow-up,Completed
+APT-01047,2026-05-23,2026-06-19,Central Clinic,New patient,Cancelled
+APT-00923,2026-05-29,2026-06-20,Central Clinic,Follow-up,Completed
+APT-00927,2026-06-03,2026-06-20,West Clinic,New patient,Completed
+APT-00935,2026-06-01,2026-06-20,Central Clinic,Preventive,Completed
+APT-00953,2026-06-11,2026-06-20,West Clinic,Follow-up,Completed
+APT-00982,2026-06-04,2026-06-20,North Clinic,Follow-up,Completed
+APT-01043,2026-05-24,2026-06-20,Central Clinic,New patient,No-show
+APT-01064,2026-05-31,2026-06-20,West Clinic,Follow-up,Completed
+APT-00962,2026-06-19,2026-06-21,North Clinic,Follow-up,Completed
+APT-00985,2026-06-06,2026-06-21,West Clinic,New patient,Completed
+APT-00995,2026-06-09,2026-06-21,North Clinic,Preventive,Completed
+APT-01004,2026-05-25,2026-06-21,Central Clinic,New patient,No-show
+APT-01005,2026-06-06,2026-06-21,West Clinic,New patient,No-show
+APT-01030,2026-05-29,2026-06-21,Central Clinic,Preventive,Cancelled
+APT-01059,2026-06-21,2026-06-21,Central Clinic,New patient,Completed
+APT-01075,2026-06-04,2026-06-21,Central Clinic,New patient,No-show
+APT-00986,2026-06-07,2026-06-22,North Clinic,Follow-up,Completed
+APT-00947,2026-05-28,2026-06-23,North Clinic,Follow-up,Completed
+APT-01012,2026-06-01,2026-06-23,Central Clinic,Preventive,Completed
+APT-01044,2026-06-18,2026-06-23,Central Clinic,New patient,Completed
+APT-01048,2026-06-16,2026-06-23,West Clinic,New patient,Completed
+APT-01074,2026-06-23,2026-06-23,North Clinic,New patient,Completed
+APT-00909,2026-06-19,2026-06-24,Central Clinic,Follow-up,No-show
+APT-00941,2026-06-17,2026-06-24,West Clinic,New patient,Completed
+APT-00981,2026-05-29,2026-06-24,West Clinic,Preventive,No-show
+APT-00922,2026-06-02,2026-06-25,Central Clinic,Preventive,No-show
+APT-00924,2026-06-07,2026-06-25,Central Clinic,Follow-up,Completed
+APT-00930,2026-06-22,2026-06-25,Central Clinic,Preventive,Completed
+APT-00934,2026-06-05,2026-06-25,West Clinic,Preventive,No-show
+APT-00949,2026-06-08,2026-06-25,West Clinic,Preventive,Completed
+APT-00965,2026-05-28,2026-06-25,North Clinic,Follow-up,Completed
+APT-00977,2026-06-14,2026-06-25,Central Clinic,Preventive,Completed
+APT-00988,2026-05-27,2026-06-25,North Clinic,Preventive,No-show
+APT-01001,2026-05-31,2026-06-25,West Clinic,Follow-up,No-show
+APT-01051,2026-06-21,2026-06-25,North Clinic,Follow-up,Cancelled
+APT-01057,2026-06-01,2026-06-25,North Clinic,Preventive,No-show
+APT-01062,2026-06-24,2026-06-25,North Clinic,Preventive,Cancelled
+APT-00911,2026-06-09,2026-06-26,Central Clinic,Preventive,No-show
+APT-01014,2026-06-22,2026-06-26,West Clinic,New patient,Completed
+APT-01039,2026-06-03,2026-06-26,Central Clinic,Preventive,Completed
+APT-01060,2026-05-30,2026-06-26,West Clinic,New patient,Completed
+APT-00902,2026-05-31,2026-06-27,West Clinic,Preventive,Completed
+APT-00914,2026-06-05,2026-06-27,West Clinic,Preventive,No-show
+APT-00920,2026-06-27,2026-06-27,Central Clinic,Follow-up,Completed
+APT-00963,2026-06-22,2026-06-27,West Clinic,Preventive,Completed
+APT-00964,2026-06-12,2026-06-27,Central Clinic,Preventive,No-show
+APT-00971,2026-06-06,2026-06-27,West Clinic,Preventive,Completed
+APT-00980,2026-06-17,2026-06-27,Central Clinic,New patient,Completed
+APT-00991,2026-06-10,2026-06-27,Central Clinic,Follow-up,Completed
+APT-00994,2026-05-28,2026-06-27,West Clinic,Follow-up,Completed
+APT-01017,2026-06-18,2026-06-27,West Clinic,New patient,Completed
+APT-00901,2026-06-05,2026-06-28,West Clinic,Preventive,Completed
+APT-00910,2026-06-06,2026-06-28,North Clinic,Follow-up,Completed
+APT-01002,2026-06-16,2026-06-28,West Clinic,Follow-up,Cancelled
+APT-01061,2026-06-22,2026-06-28,West Clinic,Preventive,Completed
