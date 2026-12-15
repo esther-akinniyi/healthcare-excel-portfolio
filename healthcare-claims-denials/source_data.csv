@@ -1,0 +1,1441 @@
+Claim ID,Service date,Clinic,Payer,Service category,Claim status,Denial reason,Billed amount,Paid amount
+CLM-00057,2026-01-01,West Clinic,Payer B,Primary care,Paid,,1042,712
+CLM-00118,2026-01-01,Central Clinic,Payer A,Primary care,Paid,,844,605
+CLM-00165,2026-01-01,West Clinic,Payer B,Specialty care,Paid,,1566,959
+CLM-00194,2026-01-01,Central Clinic,Payer B,Primary care,Paid,,1469,736
+CLM-00204,2026-01-01,West Clinic,Payer A,Specialty care,Paid,,836,513
+CLM-00227,2026-01-01,Central Clinic,Payer B,Imaging,Paid,,583,405
+CLM-00018,2026-01-02,Central Clinic,Payer A,Imaging,Paid,,718,448
+CLM-00037,2026-01-02,Central Clinic,Payer A,Lab services,Paid,,234,142
+CLM-00050,2026-01-02,West Clinic,Payer A,Lab services,Paid,,1133,563
+CLM-00078,2026-01-02,North Clinic,Payer A,Specialty care,Paid,,1144,682
+CLM-00123,2026-01-02,North Clinic,Payer C,Imaging,Paid,,569,297
+CLM-00007,2026-01-03,North Clinic,Payer B,Specialty care,Paid,,1070,610
+CLM-00022,2026-01-03,West Clinic,Payer C,Lab services,Paid,,1356,927
+CLM-00063,2026-01-03,North Clinic,Payer A,Specialty care,Paid,,507,305
+CLM-00071,2026-01-03,West Clinic,Payer A,Primary care,Paid,,781,490
+CLM-00142,2026-01-03,Central Clinic,Payer B,Specialty care,Paid,,950,584
+CLM-00190,2026-01-03,Central Clinic,Payer A,Primary care,Paid,,395,254
+CLM-00197,2026-01-03,West Clinic,Payer C,Imaging,Denied,Authorization,1236,0
+CLM-00225,2026-01-03,North Clinic,Payer B,Lab services,Paid,,674,427
+CLM-00032,2026-01-04,North Clinic,Payer A,Specialty care,Paid,,621,476
+CLM-00051,2026-01-04,West Clinic,Payer B,Primary care,Paid,,1338,819
+CLM-00073,2026-01-04,West Clinic,Payer A,Specialty care,Paid,,281,208
+CLM-00107,2026-01-04,Central Clinic,Payer A,Lab services,Paid,,676,305
+CLM-00117,2026-01-04,Central Clinic,Payer B,Lab services,Paid,,620,351
+CLM-00119,2026-01-04,North Clinic,Payer B,Primary care,Paid,,1518,788
+CLM-00222,2026-01-04,North Clinic,Payer C,Specialty care,Paid,,759,375
+CLM-00226,2026-01-04,Central Clinic,Payer A,Primary care,Paid,,797,446
+CLM-00240,2026-01-04,Central Clinic,Payer B,Lab services,Denied,Coding mismatch,1542,0
+CLM-00011,2026-01-05,North Clinic,Payer C,Lab services,Paid,,409,263
+CLM-00019,2026-01-05,Central Clinic,Payer A,Specialty care,Paid,,584,385
+CLM-00028,2026-01-05,West Clinic,Payer C,Imaging,Paid,,503,376
+CLM-00029,2026-01-05,West Clinic,Payer B,Lab services,Paid,,767,411
+CLM-00061,2026-01-05,North Clinic,Payer B,Imaging,Pending,,1454,0
+CLM-00111,2026-01-05,West Clinic,Payer A,Specialty care,Pending,,240,0
+CLM-00175,2026-01-05,West Clinic,Payer C,Imaging,Denied,Timely filing,194,0
+CLM-00192,2026-01-05,Central Clinic,Payer B,Specialty care,Paid,,428,272
+CLM-00212,2026-01-05,Central Clinic,Payer B,Primary care,Paid,,1111,503
+CLM-00004,2026-01-06,West Clinic,Payer A,Primary care,Paid,,187,121
+CLM-00038,2026-01-06,North Clinic,Payer A,Imaging,Paid,,270,183
+CLM-00055,2026-01-06,North Clinic,Payer A,Imaging,Paid,,1560,703
+CLM-00097,2026-01-06,Central Clinic,Payer C,Primary care,Paid,,1314,674
+CLM-00098,2026-01-06,Central Clinic,Payer A,Primary care,Paid,,836,547
+CLM-00152,2026-01-06,Central Clinic,Payer A,Primary care,Paid,,723,452
+CLM-00170,2026-01-06,West Clinic,Payer B,Lab services,Paid,,193,126
+CLM-00178,2026-01-06,North Clinic,Payer B,Specialty care,Denied,Coding mismatch,850,0
+CLM-00187,2026-01-06,North Clinic,Payer B,Imaging,Paid,,1340,921
+CLM-00214,2026-01-06,North Clinic,Payer A,Imaging,Denied,Timely filing,366,0
+CLM-00217,2026-01-06,Central Clinic,Payer C,Specialty care,Denied,Timely filing,462,0
+CLM-00026,2026-01-07,Central Clinic,Payer B,Imaging,Paid,,944,463
+CLM-00033,2026-01-07,Central Clinic,Payer B,Primary care,Pending,,771,0
+CLM-00045,2026-01-07,Central Clinic,Payer C,Lab services,Denied,Coding mismatch,1275,0
+CLM-00046,2026-01-07,Central Clinic,Payer A,Lab services,Paid,,1213,663
+CLM-00052,2026-01-07,North Clinic,Payer B,Primary care,Paid,,1362,698
+CLM-00059,2026-01-07,West Clinic,Payer A,Lab services,Paid,,1091,743
+CLM-00065,2026-01-07,Central Clinic,Payer A,Primary care,Paid,,161,73
+CLM-00081,2026-01-07,North Clinic,Payer B,Primary care,Paid,,1230,752
+CLM-00141,2026-01-07,North Clinic,Payer C,Imaging,Paid,,1324,698
+CLM-00156,2026-01-07,North Clinic,Payer B,Lab services,Paid,,1265,740
+CLM-00186,2026-01-07,Central Clinic,Payer A,Imaging,Pending,,948,0
+CLM-00210,2026-01-07,North Clinic,Payer C,Specialty care,Paid,,562,409
+CLM-00012,2026-01-08,Central Clinic,Payer B,Lab services,Paid,,157,99
+CLM-00025,2026-01-08,West Clinic,Payer B,Lab services,Paid,,1142,657
+CLM-00086,2026-01-08,West Clinic,Payer B,Imaging,Paid,,330,245
+CLM-00116,2026-01-08,North Clinic,Payer C,Primary care,Paid,,849,575
+CLM-00139,2026-01-08,North Clinic,Payer C,Imaging,Paid,,1009,769
+CLM-00185,2026-01-08,Central Clinic,Payer B,Lab services,Paid,,301,182
+CLM-00193,2026-01-08,North Clinic,Payer B,Lab services,Paid,,665,337
+CLM-00202,2026-01-08,North Clinic,Payer B,Specialty care,Paid,,1491,1042
+CLM-00233,2026-01-08,North Clinic,Payer A,Primary care,Paid,,1358,739
+CLM-00015,2026-01-09,North Clinic,Payer A,Lab services,Pending,,291,0
+CLM-00035,2026-01-09,North Clinic,Payer B,Primary care,Paid,,1257,894
+CLM-00040,2026-01-09,North Clinic,Payer C,Specialty care,Paid,,1418,788
+CLM-00048,2026-01-09,North Clinic,Payer C,Primary care,Paid,,542,274
+CLM-00074,2026-01-09,Central Clinic,Payer B,Specialty care,Paid,,562,270
+CLM-00076,2026-01-09,North Clinic,Payer B,Specialty care,Paid,,614,380
+CLM-00087,2026-01-09,North Clinic,Payer A,Primary care,Paid,,145,75
+CLM-00109,2026-01-09,North Clinic,Payer C,Lab services,Paid,,735,531
+CLM-00120,2026-01-09,West Clinic,Payer A,Specialty care,Denied,Eligibility,1444,0
+CLM-00173,2026-01-09,West Clinic,Payer C,Specialty care,Pending,,1044,0
+CLM-00216,2026-01-09,North Clinic,Payer C,Specialty care,Paid,,1025,522
+CLM-00220,2026-01-09,West Clinic,Payer C,Lab services,Paid,,552,267
+CLM-00036,2026-01-10,Central Clinic,Payer C,Primary care,Paid,,872,451
+CLM-00069,2026-01-10,Central Clinic,Payer A,Lab services,Paid,,942,538
+CLM-00137,2026-01-10,North Clinic,Payer C,Lab services,Paid,,1089,625
+CLM-00147,2026-01-10,West Clinic,Payer A,Primary care,Paid,,1484,673
+CLM-00155,2026-01-10,West Clinic,Payer A,Specialty care,Paid,,1327,613
+CLM-00200,2026-01-10,North Clinic,Payer C,Specialty care,Paid,,782,497
+CLM-00213,2026-01-10,West Clinic,Payer C,Primary care,Paid,,710,340
+CLM-00090,2026-01-11,Central Clinic,Payer B,Specialty care,Paid,,233,154
+CLM-00183,2026-01-11,North Clinic,Payer C,Specialty care,Paid,,875,517
+CLM-00205,2026-01-11,West Clinic,Payer A,Specialty care,Paid,,860,629
+CLM-00211,2026-01-11,North Clinic,Payer B,Lab services,Paid,,565,408
+CLM-00002,2026-01-12,West Clinic,Payer C,Imaging,Paid,,1387,790
+CLM-00030,2026-01-12,West Clinic,Payer C,Lab services,Paid,,615,299
+CLM-00031,2026-01-12,North Clinic,Payer C,Primary care,Paid,,164,82
+CLM-00084,2026-01-12,West Clinic,Payer C,Lab services,Paid,,415,294
+CLM-00100,2026-01-12,Central Clinic,Payer B,Specialty care,Paid,,1244,623
+CLM-00112,2026-01-12,West Clinic,Payer A,Primary care,Paid,,315,204
+CLM-00127,2026-01-12,West Clinic,Payer A,Primary care,Paid,,953,491
+CLM-00206,2026-01-12,North Clinic,Payer B,Lab services,Paid,,763,554
+CLM-00208,2026-01-12,West Clinic,Payer A,Imaging,Paid,,472,222
+CLM-00221,2026-01-12,West Clinic,Payer A,Imaging,Denied,Timely filing,625,0
+CLM-00021,2026-01-13,West Clinic,Payer B,Specialty care,Paid,,596,361
+CLM-00023,2026-01-13,West Clinic,Payer B,Primary care,Denied,Eligibility,795,0
+CLM-00058,2026-01-13,North Clinic,Payer B,Primary care,Pending,,1218,0
+CLM-00064,2026-01-13,West Clinic,Payer C,Imaging,Denied,Authorization,999,0
+CLM-00085,2026-01-13,West Clinic,Payer A,Specialty care,Paid,,1095,552
+CLM-00089,2026-01-13,West Clinic,Payer B,Lab services,Paid,,1458,836
+CLM-00114,2026-01-13,North Clinic,Payer A,Lab services,Paid,,1207,855
+CLM-00163,2026-01-13,North Clinic,Payer B,Specialty care,Paid,,1116,769
+CLM-00201,2026-01-13,Central Clinic,Payer B,Lab services,Paid,,541,300
+CLM-00231,2026-01-13,West Clinic,Payer B,Imaging,Paid,,636,425
+CLM-00006,2026-01-14,Central Clinic,Payer C,Lab services,Paid,,1555,731
+CLM-00043,2026-01-14,North Clinic,Payer C,Specialty care,Paid,,1399,674
+CLM-00056,2026-01-14,Central Clinic,Payer B,Specialty care,Paid,,495,335
+CLM-00077,2026-01-14,West Clinic,Payer C,Imaging,Paid,,829,382
+CLM-00083,2026-01-14,Central Clinic,Payer A,Imaging,Denied,Timely filing,202,0
+CLM-00095,2026-01-14,West Clinic,Payer C,Primary care,Paid,,1351,901
+CLM-00106,2026-01-14,Central Clinic,Payer B,Imaging,Paid,,197,128
+CLM-00115,2026-01-14,North Clinic,Payer C,Primary care,Denied,Authorization,389,0
+CLM-00168,2026-01-14,West Clinic,Payer B,Imaging,Paid,,1380,861
+CLM-00184,2026-01-14,North Clinic,Payer A,Primary care,Paid,,1218,877
+CLM-00195,2026-01-14,Central Clinic,Payer A,Imaging,Denied,Authorization,895,0
+CLM-00199,2026-01-14,North Clinic,Payer B,Primary care,Paid,,1034,592
+CLM-00215,2026-01-14,West Clinic,Payer A,Specialty care,Paid,,610,278
+CLM-00219,2026-01-14,North Clinic,Payer C,Primary care,Paid,,417,230
+CLM-00239,2026-01-14,North Clinic,Payer C,Lab services,Paid,,1115,718
+CLM-00034,2026-01-15,Central Clinic,Payer A,Primary care,Paid,,1352,709
+CLM-00041,2026-01-15,Central Clinic,Payer A,Imaging,Paid,,698,413
+CLM-00080,2026-01-15,West Clinic,Payer C,Imaging,Paid,,280,165
+CLM-00094,2026-01-15,West Clinic,Payer B,Specialty care,Paid,,563,396
+CLM-00113,2026-01-15,North Clinic,Payer C,Specialty care,Paid,,214,116
+CLM-00151,2026-01-15,North Clinic,Payer C,Lab services,Paid,,1449,843
+CLM-00209,2026-01-15,West Clinic,Payer C,Primary care,Paid,,1551,1010
+CLM-00230,2026-01-15,West Clinic,Payer C,Primary care,Denied,Coding mismatch,514,0
+CLM-00237,2026-01-15,Central Clinic,Payer B,Primary care,Paid,,217,159
+CLM-00001,2026-01-16,Central Clinic,Payer A,Specialty care,Paid,,1286,770
+CLM-00013,2026-01-16,Central Clinic,Payer A,Imaging,Paid,,464,331
+CLM-00082,2026-01-16,North Clinic,Payer B,Primary care,Paid,,1036,610
+CLM-00104,2026-01-16,Central Clinic,Payer A,Primary care,Paid,,1043,530
+CLM-00134,2026-01-16,West Clinic,Payer A,Imaging,Pending,,1544,0
+CLM-00161,2026-01-16,West Clinic,Payer B,Primary care,Denied,Eligibility,1454,0
+CLM-00196,2026-01-16,North Clinic,Payer A,Lab services,Denied,Authorization,1268,0
+CLM-00014,2026-01-17,North Clinic,Payer A,Specialty care,Paid,,511,248
+CLM-00016,2026-01-17,West Clinic,Payer C,Imaging,Paid,,1457,838
+CLM-00042,2026-01-17,North Clinic,Payer A,Imaging,Paid,,548,420
+CLM-00099,2026-01-17,Central Clinic,Payer A,Primary care,Denied,Eligibility,1247,0
+CLM-00133,2026-01-17,North Clinic,Payer C,Primary care,Paid,,566,256
+CLM-00150,2026-01-17,Central Clinic,Payer C,Specialty care,Paid,,957,511
+CLM-00154,2026-01-17,West Clinic,Payer B,Specialty care,Paid,,1128,771
+CLM-00179,2026-01-17,North Clinic,Payer B,Imaging,Paid,,350,253
+CLM-00181,2026-01-17,Central Clinic,Payer C,Lab services,Denied,Coding mismatch,562,0
+CLM-00235,2026-01-17,Central Clinic,Payer A,Lab services,Paid,,1173,752
+CLM-00005,2026-01-18,West Clinic,Payer B,Specialty care,Paid,,985,724
+CLM-00017,2026-01-18,North Clinic,Payer A,Lab services,Paid,,643,478
+CLM-00062,2026-01-18,Central Clinic,Payer A,Primary care,Paid,,531,382
+CLM-00072,2026-01-18,North Clinic,Payer A,Specialty care,Paid,,574,373
+CLM-00092,2026-01-18,North Clinic,Payer C,Specialty care,Paid,,372,214
+CLM-00102,2026-01-18,West Clinic,Payer C,Lab services,Paid,,1001,617
+CLM-00158,2026-01-18,North Clinic,Payer C,Imaging,Denied,Authorization,469,0
+CLM-00067,2026-01-19,North Clinic,Payer C,Primary care,Paid,,599,320
+CLM-00096,2026-01-19,West Clinic,Payer C,Lab services,Pending,,435,0
+CLM-00124,2026-01-19,North Clinic,Payer C,Lab services,Paid,,1324,776
+CLM-00131,2026-01-19,West Clinic,Payer C,Specialty care,Paid,,289,172
+CLM-00148,2026-01-19,West Clinic,Payer A,Primary care,Paid,,194,105
+CLM-00169,2026-01-19,Central Clinic,Payer A,Imaging,Paid,,347,244
+CLM-00174,2026-01-19,West Clinic,Payer B,Lab services,Paid,,262,172
+CLM-00198,2026-01-19,Central Clinic,Payer A,Lab services,Paid,,1520,742
+CLM-00229,2026-01-19,Central Clinic,Payer B,Primary care,Paid,,1270,679
+CLM-00234,2026-01-19,North Clinic,Payer B,Specialty care,Paid,,889,449
+CLM-00008,2026-01-20,West Clinic,Payer C,Primary care,Paid,,1137,649
+CLM-00024,2026-01-20,Central Clinic,Payer A,Primary care,Paid,,1120,730
+CLM-00075,2026-01-20,Central Clinic,Payer B,Lab services,Pending,,790,0
+CLM-00121,2026-01-20,West Clinic,Payer B,Lab services,Paid,,717,417
+CLM-00135,2026-01-20,West Clinic,Payer C,Imaging,Paid,,298,138
+CLM-00136,2026-01-20,West Clinic,Payer C,Specialty care,Denied,Authorization,528,0
+CLM-00138,2026-01-20,North Clinic,Payer A,Imaging,Paid,,1424,942
+CLM-00145,2026-01-20,Central Clinic,Payer B,Specialty care,Paid,,1276,823
+CLM-00166,2026-01-20,West Clinic,Payer A,Imaging,Paid,,953,691
+CLM-00060,2026-01-21,North Clinic,Payer C,Primary care,Denied,Timely filing,356,0
+CLM-00068,2026-01-21,Central Clinic,Payer C,Primary care,Pending,,776,0
+CLM-00101,2026-01-21,North Clinic,Payer B,Specialty care,Paid,,1528,818
+CLM-00108,2026-01-21,Central Clinic,Payer B,Lab services,Paid,,1161,841
+CLM-00125,2026-01-21,Central Clinic,Payer B,Specialty care,Paid,,1430,705
+CLM-00128,2026-01-21,West Clinic,Payer C,Primary care,Paid,,1569,1017
+CLM-00132,2026-01-21,West Clinic,Payer B,Specialty care,Paid,,1001,452
+CLM-00140,2026-01-21,North Clinic,Payer C,Specialty care,Paid,,199,142
+CLM-00164,2026-01-21,North Clinic,Payer A,Specialty care,Paid,,598,288
+CLM-00049,2026-01-22,North Clinic,Payer B,Lab services,Paid,,331,238
+CLM-00053,2026-01-22,Central Clinic,Payer A,Primary care,Paid,,364,203
+CLM-00054,2026-01-22,Central Clinic,Payer A,Primary care,Paid,,1383,833
+CLM-00079,2026-01-22,North Clinic,Payer C,Specialty care,Paid,,1300,713
+CLM-00122,2026-01-22,West Clinic,Payer A,Primary care,Paid,,1341,815
+CLM-00143,2026-01-22,North Clinic,Payer B,Specialty care,Paid,,189,125
+CLM-00232,2026-01-22,North Clinic,Payer A,Imaging,Denied,Timely filing,349,0
+CLM-00047,2026-01-23,West Clinic,Payer B,Primary care,Paid,,1348,607
+CLM-00223,2026-01-23,Central Clinic,Payer B,Primary care,Paid,,180,84
+CLM-00224,2026-01-23,North Clinic,Payer B,Primary care,Paid,,713,355
+CLM-00039,2026-01-24,North Clinic,Payer A,Specialty care,Paid,,769,576
+CLM-00110,2026-01-24,North Clinic,Payer A,Imaging,Paid,,132,81
+CLM-00126,2026-01-24,Central Clinic,Payer A,Lab services,Paid,,151,75
+CLM-00130,2026-01-24,West Clinic,Payer B,Primary care,Paid,,1224,675
+CLM-00144,2026-01-24,West Clinic,Payer C,Specialty care,Denied,Timely filing,746,0
+CLM-00153,2026-01-24,Central Clinic,Payer A,Specialty care,Paid,,188,87
+CLM-00167,2026-01-24,Central Clinic,Payer B,Imaging,Paid,,843,638
+CLM-00172,2026-01-24,North Clinic,Payer C,Specialty care,Denied,Timely filing,253,0
+CLM-00218,2026-01-24,North Clinic,Payer A,Lab services,Paid,,1343,743
+CLM-00009,2026-01-25,Central Clinic,Payer C,Imaging,Paid,,1377,1015
+CLM-00010,2026-01-25,North Clinic,Payer C,Primary care,Paid,,451,226
+CLM-00044,2026-01-25,West Clinic,Payer C,Specialty care,Pending,,1067,0
+CLM-00066,2026-01-25,North Clinic,Payer C,Specialty care,Paid,,348,215
+CLM-00103,2026-01-25,North Clinic,Payer A,Specialty care,Paid,,179,125
+CLM-00105,2026-01-25,West Clinic,Payer C,Imaging,Paid,,1042,579
+CLM-00149,2026-01-25,North Clinic,Payer B,Primary care,Paid,,1147,870
+CLM-00157,2026-01-25,Central Clinic,Payer A,Lab services,Paid,,1379,1041
+CLM-00189,2026-01-25,Central Clinic,Payer B,Specialty care,Paid,,1045,530
+CLM-00203,2026-01-25,North Clinic,Payer C,Primary care,Paid,,815,370
+CLM-00207,2026-01-25,West Clinic,Payer B,Lab services,Paid,,1335,953
+CLM-00093,2026-01-26,Central Clinic,Payer A,Specialty care,Paid,,1012,730
+CLM-00129,2026-01-26,West Clinic,Payer B,Primary care,Paid,,1291,766
+CLM-00159,2026-01-26,North Clinic,Payer B,Specialty care,Paid,,424,213
+CLM-00160,2026-01-26,North Clinic,Payer C,Lab services,Paid,,745,570
+CLM-00162,2026-01-26,West Clinic,Payer A,Primary care,Paid,,706,417
+CLM-00180,2026-01-26,West Clinic,Payer C,Primary care,Paid,,556,408
+CLM-00191,2026-01-26,West Clinic,Payer C,Specialty care,Paid,,656,488
+CLM-00228,2026-01-26,North Clinic,Payer C,Specialty care,Paid,,1460,922
+CLM-00236,2026-01-26,North Clinic,Payer B,Imaging,Paid,,1497,1009
+CLM-00020,2026-01-27,West Clinic,Payer B,Specialty care,Paid,,773,586
+CLM-00091,2026-01-27,North Clinic,Payer B,Lab services,Paid,,1036,636
+CLM-00146,2026-01-27,North Clinic,Payer B,Imaging,Paid,,913,624
+CLM-00176,2026-01-27,West Clinic,Payer A,Lab services,Paid,,1337,670
+CLM-00182,2026-01-27,North Clinic,Payer C,Lab services,Paid,,1083,620
+CLM-00238,2026-01-27,Central Clinic,Payer B,Lab services,Paid,,1119,816
+CLM-00003,2026-01-28,Central Clinic,Payer B,Primary care,Paid,,1557,768
+CLM-00027,2026-01-28,West Clinic,Payer B,Primary care,Paid,,772,504
+CLM-00070,2026-01-28,North Clinic,Payer A,Lab services,Paid,,1191,846
+CLM-00088,2026-01-28,West Clinic,Payer B,Specialty care,Paid,,484,253
+CLM-00171,2026-01-28,West Clinic,Payer C,Lab services,Paid,,405,266
+CLM-00177,2026-01-28,North Clinic,Payer B,Primary care,Paid,,455,278
+CLM-00188,2026-01-28,North Clinic,Payer C,Imaging,Denied,Coding mismatch,1512,0
+CLM-00250,2026-02-01,West Clinic,Payer A,Primary care,Paid,,317,239
+CLM-00258,2026-02-01,Central Clinic,Payer B,Specialty care,Paid,,775,413
+CLM-00299,2026-02-01,Central Clinic,Payer C,Lab services,Paid,,750,442
+CLM-00303,2026-02-01,Central Clinic,Payer C,Specialty care,Paid,,640,305
+CLM-00377,2026-02-01,Central Clinic,Payer C,Imaging,Denied,Timely filing,1039,0
+CLM-00392,2026-02-01,West Clinic,Payer C,Primary care,Paid,,1168,739
+CLM-00401,2026-02-01,North Clinic,Payer A,Specialty care,Paid,,342,223
+CLM-00407,2026-02-01,Central Clinic,Payer B,Specialty care,Paid,,128,64
+CLM-00409,2026-02-01,North Clinic,Payer B,Primary care,Pending,,512,0
+CLM-00443,2026-02-01,North Clinic,Payer A,Lab services,Paid,,401,206
+CLM-00457,2026-02-01,Central Clinic,Payer B,Lab services,Paid,,246,134
+CLM-00248,2026-02-02,West Clinic,Payer A,Primary care,Denied,Timely filing,345,0
+CLM-00266,2026-02-02,West Clinic,Payer C,Specialty care,Pending,,1140,0
+CLM-00284,2026-02-02,Central Clinic,Payer A,Specialty care,Paid,,842,537
+CLM-00337,2026-02-02,Central Clinic,Payer A,Imaging,Denied,Eligibility,1048,0
+CLM-00379,2026-02-02,Central Clinic,Payer C,Specialty care,Pending,,1368,0
+CLM-00436,2026-02-02,Central Clinic,Payer B,Imaging,Paid,,1368,1003
+CLM-00467,2026-02-02,West Clinic,Payer B,Lab services,Paid,,328,252
+CLM-00274,2026-02-03,Central Clinic,Payer C,Primary care,Pending,,1313,0
+CLM-00307,2026-02-03,North Clinic,Payer A,Lab services,Paid,,131,73
+CLM-00422,2026-02-03,North Clinic,Payer B,Lab services,Paid,,308,144
+CLM-00452,2026-02-03,West Clinic,Payer C,Specialty care,Paid,,1235,611
+CLM-00465,2026-02-03,West Clinic,Payer A,Lab services,Paid,,980,582
+CLM-00244,2026-02-04,West Clinic,Payer A,Primary care,Paid,,873,455
+CLM-00263,2026-02-04,West Clinic,Payer C,Specialty care,Paid,,1541,1008
+CLM-00312,2026-02-04,West Clinic,Payer B,Lab services,Paid,,992,655
+CLM-00322,2026-02-04,North Clinic,Payer C,Lab services,Denied,Eligibility,838,0
+CLM-00331,2026-02-04,West Clinic,Payer C,Specialty care,Paid,,810,497
+CLM-00361,2026-02-04,Central Clinic,Payer C,Primary care,Paid,,243,186
+CLM-00389,2026-02-04,North Clinic,Payer A,Lab services,Paid,,777,588
+CLM-00398,2026-02-04,Central Clinic,Payer B,Imaging,Paid,,1470,823
+CLM-00399,2026-02-04,Central Clinic,Payer B,Primary care,Paid,,907,686
+CLM-00404,2026-02-04,North Clinic,Payer A,Primary care,Paid,,762,477
+CLM-00255,2026-02-05,West Clinic,Payer B,Primary care,Paid,,1458,894
+CLM-00277,2026-02-05,Central Clinic,Payer A,Primary care,Paid,,438,301
+CLM-00293,2026-02-05,West Clinic,Payer B,Imaging,Paid,,753,444
+CLM-00301,2026-02-05,West Clinic,Payer C,Imaging,Paid,,320,229
+CLM-00351,2026-02-05,Central Clinic,Payer A,Imaging,Paid,,207,157
+CLM-00359,2026-02-05,Central Clinic,Payer A,Lab services,Paid,,294,174
+CLM-00363,2026-02-05,North Clinic,Payer C,Imaging,Paid,,1357,786
+CLM-00390,2026-02-05,Central Clinic,Payer C,Primary care,Paid,,774,448
+CLM-00395,2026-02-05,West Clinic,Payer B,Lab services,Paid,,340,255
+CLM-00400,2026-02-05,West Clinic,Payer A,Primary care,Paid,,1064,734
+CLM-00406,2026-02-05,North Clinic,Payer A,Imaging,Paid,,1230,587
+CLM-00434,2026-02-05,North Clinic,Payer B,Imaging,Paid,,1475,906
+CLM-00289,2026-02-06,West Clinic,Payer C,Specialty care,Paid,,194,118
+CLM-00305,2026-02-06,Central Clinic,Payer C,Specialty care,Paid,,1034,465
+CLM-00315,2026-02-06,North Clinic,Payer A,Primary care,Paid,,866,590
+CLM-00327,2026-02-06,North Clinic,Payer A,Primary care,Paid,,324,210
+CLM-00335,2026-02-06,West Clinic,Payer B,Specialty care,Paid,,1395,647
+CLM-00339,2026-02-06,North Clinic,Payer A,Lab services,Paid,,683,464
+CLM-00340,2026-02-06,North Clinic,Payer A,Specialty care,Paid,,268,175
+CLM-00341,2026-02-06,North Clinic,Payer A,Specialty care,Pending,,1345,0
+CLM-00370,2026-02-06,Central Clinic,Payer A,Primary care,Paid,,726,365
+CLM-00405,2026-02-06,North Clinic,Payer B,Specialty care,Paid,,134,96
+CLM-00308,2026-02-07,Central Clinic,Payer C,Imaging,Pending,,810,0
+CLM-00310,2026-02-07,Central Clinic,Payer B,Primary care,Paid,,214,149
+CLM-00334,2026-02-07,West Clinic,Payer C,Specialty care,Paid,,984,496
+CLM-00348,2026-02-07,North Clinic,Payer B,Specialty care,Pending,,655,0
+CLM-00352,2026-02-07,North Clinic,Payer B,Specialty care,Paid,,1042,715
+CLM-00358,2026-02-07,West Clinic,Payer B,Primary care,Paid,,1284,755
+CLM-00385,2026-02-07,West Clinic,Payer B,Primary care,Paid,,997,584
+CLM-00271,2026-02-08,West Clinic,Payer B,Lab services,Paid,,800,589
+CLM-00304,2026-02-08,West Clinic,Payer C,Specialty care,Paid,,1513,942
+CLM-00357,2026-02-08,West Clinic,Payer A,Specialty care,Paid,,846,620
+CLM-00376,2026-02-08,Central Clinic,Payer B,Imaging,Paid,,317,192
+CLM-00424,2026-02-08,North Clinic,Payer A,Imaging,Paid,,310,170
+CLM-00425,2026-02-08,Central Clinic,Payer A,Lab services,Paid,,1390,866
+CLM-00456,2026-02-08,North Clinic,Payer A,Primary care,Paid,,279,146
+CLM-00256,2026-02-09,Central Clinic,Payer B,Imaging,Paid,,921,465
+CLM-00298,2026-02-09,West Clinic,Payer A,Lab services,Paid,,451,285
+CLM-00317,2026-02-09,North Clinic,Payer A,Lab services,Paid,,686,354
+CLM-00345,2026-02-09,North Clinic,Payer C,Lab services,Pending,,697,0
+CLM-00354,2026-02-09,West Clinic,Payer B,Primary care,Paid,,660,462
+CLM-00356,2026-02-09,North Clinic,Payer C,Primary care,Pending,,558,0
+CLM-00362,2026-02-09,West Clinic,Payer C,Specialty care,Paid,,865,561
+CLM-00410,2026-02-09,North Clinic,Payer C,Imaging,Paid,,265,152
+CLM-00414,2026-02-09,West Clinic,Payer A,Specialty care,Paid,,1438,993
+CLM-00416,2026-02-09,West Clinic,Payer B,Primary care,Paid,,453,309
+CLM-00419,2026-02-09,North Clinic,Payer B,Imaging,Paid,,371,264
+CLM-00420,2026-02-09,North Clinic,Payer A,Imaging,Paid,,248,144
+CLM-00429,2026-02-09,North Clinic,Payer B,Specialty care,Paid,,1096,672
+CLM-00439,2026-02-09,North Clinic,Payer C,Lab services,Paid,,637,320
+CLM-00479,2026-02-09,North Clinic,Payer A,Specialty care,Paid,,173,98
+CLM-00260,2026-02-10,Central Clinic,Payer B,Imaging,Paid,,259,131
+CLM-00309,2026-02-10,West Clinic,Payer C,Primary care,Paid,,1148,621
+CLM-00408,2026-02-10,West Clinic,Payer A,Primary care,Paid,,729,349
+CLM-00428,2026-02-10,North Clinic,Payer A,Specialty care,Paid,,1238,584
+CLM-00252,2026-02-11,West Clinic,Payer A,Primary care,Paid,,563,293
+CLM-00279,2026-02-11,North Clinic,Payer A,Lab services,Paid,,205,144
+CLM-00282,2026-02-11,North Clinic,Payer C,Primary care,Paid,,910,449
+CLM-00323,2026-02-11,West Clinic,Payer C,Imaging,Paid,,261,168
+CLM-00394,2026-02-11,West Clinic,Payer A,Primary care,Paid,,1568,882
+CLM-00403,2026-02-11,Central Clinic,Payer B,Primary care,Paid,,684,472
+CLM-00412,2026-02-11,West Clinic,Payer A,Imaging,Paid,,620,452
+CLM-00264,2026-02-12,Central Clinic,Payer C,Imaging,Denied,Authorization,1397,0
+CLM-00367,2026-02-12,North Clinic,Payer C,Specialty care,Paid,,476,346
+CLM-00381,2026-02-12,Central Clinic,Payer A,Imaging,Paid,,1275,644
+CLM-00417,2026-02-12,North Clinic,Payer C,Lab services,Denied,Authorization,935,0
+CLM-00423,2026-02-12,Central Clinic,Payer C,Primary care,Paid,,767,403
+CLM-00447,2026-02-12,North Clinic,Payer B,Primary care,Denied,Authorization,144,0
+CLM-00468,2026-02-12,North Clinic,Payer B,Primary care,Paid,,965,497
+CLM-00473,2026-02-12,North Clinic,Payer B,Imaging,Paid,,1100,522
+CLM-00280,2026-02-13,North Clinic,Payer C,Lab services,Paid,,1048,482
+CLM-00296,2026-02-13,Central Clinic,Payer B,Specialty care,Paid,,803,503
+CLM-00318,2026-02-13,Central Clinic,Payer A,Imaging,Denied,Eligibility,1443,0
+CLM-00344,2026-02-13,Central Clinic,Payer B,Primary care,Paid,,1131,631
+CLM-00360,2026-02-13,West Clinic,Payer B,Specialty care,Paid,,389,251
+CLM-00432,2026-02-13,North Clinic,Payer A,Lab services,Paid,,1461,838
+CLM-00472,2026-02-13,North Clinic,Payer C,Primary care,Paid,,801,536
+CLM-00251,2026-02-14,West Clinic,Payer B,Imaging,Denied,Timely filing,251,0
+CLM-00257,2026-02-14,Central Clinic,Payer A,Primary care,Paid,,624,336
+CLM-00272,2026-02-14,Central Clinic,Payer A,Imaging,Paid,,1079,528
+CLM-00368,2026-02-14,Central Clinic,Payer B,Lab services,Paid,,211,146
+CLM-00386,2026-02-14,West Clinic,Payer C,Imaging,Paid,,1215,699
+CLM-00451,2026-02-14,West Clinic,Payer C,Lab services,Paid,,669,387
+CLM-00454,2026-02-14,Central Clinic,Payer B,Primary care,Paid,,1195,785
+CLM-00455,2026-02-14,North Clinic,Payer B,Imaging,Paid,,1497,1143
+CLM-00462,2026-02-14,Central Clinic,Payer B,Imaging,Paid,,797,532
+CLM-00474,2026-02-14,Central Clinic,Payer B,Imaging,Paid,,262,154
+CLM-00478,2026-02-14,Central Clinic,Payer A,Primary care,Paid,,164,97
+CLM-00297,2026-02-15,West Clinic,Payer A,Lab services,Paid,,755,429
+CLM-00319,2026-02-15,North Clinic,Payer C,Specialty care,Pending,,635,0
+CLM-00326,2026-02-15,West Clinic,Payer B,Primary care,Paid,,218,148
+CLM-00328,2026-02-15,West Clinic,Payer C,Specialty care,Paid,,1200,612
+CLM-00330,2026-02-15,Central Clinic,Payer C,Specialty care,Denied,Authorization,1253,0
+CLM-00349,2026-02-15,North Clinic,Payer A,Lab services,Paid,,1122,667
+CLM-00427,2026-02-15,North Clinic,Payer C,Lab services,Paid,,1278,666
+CLM-00430,2026-02-15,West Clinic,Payer C,Primary care,Paid,,457,276
+CLM-00246,2026-02-16,Central Clinic,Payer C,Imaging,Paid,,595,390
+CLM-00247,2026-02-16,North Clinic,Payer A,Imaging,Paid,,837,490
+CLM-00382,2026-02-16,North Clinic,Payer A,Lab services,Paid,,1471,1006
+CLM-00397,2026-02-16,North Clinic,Payer C,Imaging,Paid,,307,162
+CLM-00448,2026-02-16,North Clinic,Payer A,Specialty care,Paid,,844,605
+CLM-00461,2026-02-16,Central Clinic,Payer A,Specialty care,Paid,,747,516
+CLM-00259,2026-02-17,North Clinic,Payer C,Lab services,Denied,Authorization,714,0
+CLM-00262,2026-02-17,West Clinic,Payer A,Primary care,Paid,,1042,551
+CLM-00276,2026-02-17,West Clinic,Payer C,Primary care,Paid,,403,258
+CLM-00295,2026-02-17,West Clinic,Payer C,Primary care,Denied,Eligibility,1339,0
+CLM-00374,2026-02-17,Central Clinic,Payer B,Primary care,Paid,,1444,831
+CLM-00393,2026-02-17,North Clinic,Payer B,Specialty care,Paid,,918,574
+CLM-00418,2026-02-17,Central Clinic,Payer A,Primary care,Pending,,911,0
+CLM-00466,2026-02-17,North Clinic,Payer B,Specialty care,Paid,,578,426
+CLM-00249,2026-02-18,North Clinic,Payer A,Lab services,Paid,,762,366
+CLM-00287,2026-02-18,Central Clinic,Payer A,Specialty care,Paid,,1021,658
+CLM-00290,2026-02-18,West Clinic,Payer B,Primary care,Paid,,465,326
+CLM-00365,2026-02-18,West Clinic,Payer B,Primary care,Paid,,1346,903
+CLM-00383,2026-02-18,North Clinic,Payer B,Specialty care,Paid,,507,231
+CLM-00253,2026-02-19,North Clinic,Payer C,Lab services,Paid,,1483,990
+CLM-00254,2026-02-19,West Clinic,Payer C,Specialty care,Paid,,617,317
+CLM-00285,2026-02-19,Central Clinic,Payer A,Imaging,Paid,,221,102
+CLM-00314,2026-02-19,West Clinic,Payer A,Primary care,Paid,,1145,643
+CLM-00324,2026-02-19,West Clinic,Payer A,Specialty care,Paid,,1342,638
+CLM-00336,2026-02-19,North Clinic,Payer B,Primary care,Paid,,1067,506
+CLM-00353,2026-02-19,Central Clinic,Payer B,Specialty care,Paid,,260,163
+CLM-00372,2026-02-19,Central Clinic,Payer B,Imaging,Paid,,479,324
+CLM-00378,2026-02-19,West Clinic,Payer C,Specialty care,Pending,,211,0
+CLM-00415,2026-02-19,West Clinic,Payer A,Primary care,Paid,,1139,567
+CLM-00421,2026-02-19,West Clinic,Payer B,Imaging,Paid,,828,456
+CLM-00458,2026-02-19,West Clinic,Payer B,Imaging,Paid,,976,442
+CLM-00459,2026-02-19,West Clinic,Payer C,Lab services,Paid,,1194,884
+CLM-00463,2026-02-19,North Clinic,Payer C,Imaging,Denied,Timely filing,1160,0
+CLM-00242,2026-02-20,North Clinic,Payer B,Imaging,Paid,,897,526
+CLM-00364,2026-02-20,West Clinic,Payer C,Specialty care,Paid,,398,262
+CLM-00380,2026-02-20,Central Clinic,Payer B,Primary care,Paid,,1141,590
+CLM-00402,2026-02-20,Central Clinic,Payer C,Primary care,Paid,,1147,831
+CLM-00441,2026-02-20,Central Clinic,Payer B,Primary care,Paid,,1056,692
+CLM-00442,2026-02-20,West Clinic,Payer B,Lab services,Paid,,425,270
+CLM-00453,2026-02-20,Central Clinic,Payer B,Lab services,Paid,,295,137
+CLM-00267,2026-02-21,Central Clinic,Payer A,Lab services,Paid,,544,299
+CLM-00281,2026-02-21,North Clinic,Payer A,Lab services,Paid,,1434,961
+CLM-00316,2026-02-21,North Clinic,Payer C,Specialty care,Paid,,1358,802
+CLM-00387,2026-02-21,West Clinic,Payer A,Specialty care,Paid,,1486,970
+CLM-00391,2026-02-21,Central Clinic,Payer B,Imaging,Paid,,582,445
+CLM-00450,2026-02-21,North Clinic,Payer C,Specialty care,Paid,,1378,712
+CLM-00470,2026-02-21,West Clinic,Payer C,Imaging,Denied,Eligibility,1329,0
+CLM-00477,2026-02-21,North Clinic,Payer C,Primary care,Paid,,1097,726
+CLM-00300,2026-02-22,North Clinic,Payer C,Primary care,Denied,Timely filing,1127,0
+CLM-00338,2026-02-22,Central Clinic,Payer C,Specialty care,Paid,,802,605
+CLM-00350,2026-02-22,Central Clinic,Payer A,Lab services,Paid,,876,527
+CLM-00471,2026-02-22,West Clinic,Payer A,Primary care,Paid,,549,304
+CLM-00241,2026-02-23,West Clinic,Payer B,Primary care,Paid,,1198,805
+CLM-00243,2026-02-23,Central Clinic,Payer A,Imaging,Paid,,1508,766
+CLM-00292,2026-02-23,West Clinic,Payer A,Primary care,Paid,,358,269
+CLM-00346,2026-02-23,West Clinic,Payer A,Imaging,Paid,,669,332
+CLM-00366,2026-02-23,Central Clinic,Payer C,Lab services,Paid,,1255,726
+CLM-00371,2026-02-23,West Clinic,Payer C,Primary care,Denied,Authorization,691,0
+CLM-00388,2026-02-23,North Clinic,Payer A,Primary care,Denied,Eligibility,756,0
+CLM-00426,2026-02-23,Central Clinic,Payer B,Primary care,Paid,,1512,1033
+CLM-00440,2026-02-23,North Clinic,Payer A,Specialty care,Paid,,598,275
+CLM-00449,2026-02-23,West Clinic,Payer C,Specialty care,Pending,,1142,0
+CLM-00460,2026-02-23,Central Clinic,Payer B,Imaging,Paid,,212,152
+CLM-00475,2026-02-23,North Clinic,Payer A,Primary care,Paid,,189,120
+CLM-00283,2026-02-24,Central Clinic,Payer A,Primary care,Paid,,1221,843
+CLM-00286,2026-02-24,West Clinic,Payer B,Imaging,Paid,,176,128
+CLM-00288,2026-02-24,North Clinic,Payer B,Specialty care,Pending,,798,0
+CLM-00306,2026-02-24,Central Clinic,Payer A,Specialty care,Denied,Timely filing,661,0
+CLM-00325,2026-02-24,Central Clinic,Payer C,Primary care,Paid,,238,157
+CLM-00329,2026-02-24,West Clinic,Payer B,Specialty care,Paid,,1003,492
+CLM-00342,2026-02-24,Central Clinic,Payer C,Imaging,Paid,,457,342
+CLM-00343,2026-02-24,Central Clinic,Payer B,Lab services,Paid,,1494,836
+CLM-00347,2026-02-24,North Clinic,Payer A,Primary care,Paid,,517,319
+CLM-00375,2026-02-24,Central Clinic,Payer C,Imaging,Denied,Authorization,762,0
+CLM-00444,2026-02-24,West Clinic,Payer A,Lab services,Paid,,1190,729
+CLM-00464,2026-02-24,Central Clinic,Payer A,Lab services,Paid,,377,289
+CLM-00265,2026-02-25,West Clinic,Payer B,Lab services,Paid,,1016,543
+CLM-00268,2026-02-25,North Clinic,Payer A,Lab services,Paid,,1090,661
+CLM-00273,2026-02-25,West Clinic,Payer C,Specialty care,Denied,Timely filing,409,0
+CLM-00291,2026-02-25,North Clinic,Payer A,Specialty care,Paid,,1217,617
+CLM-00369,2026-02-25,West Clinic,Payer B,Lab services,Paid,,961,604
+CLM-00384,2026-02-25,North Clinic,Payer C,Primary care,Paid,,1222,867
+CLM-00411,2026-02-25,Central Clinic,Payer B,Lab services,Paid,,449,335
+CLM-00431,2026-02-25,Central Clinic,Payer B,Primary care,Paid,,479,252
+CLM-00437,2026-02-25,North Clinic,Payer A,Lab services,Paid,,217,134
+CLM-00476,2026-02-25,North Clinic,Payer B,Imaging,Paid,,1142,800
+CLM-00261,2026-02-26,West Clinic,Payer A,Specialty care,Paid,,194,135
+CLM-00278,2026-02-26,Central Clinic,Payer C,Lab services,Paid,,712,414
+CLM-00294,2026-02-26,West Clinic,Payer C,Specialty care,Paid,,291,179
+CLM-00302,2026-02-26,North Clinic,Payer C,Primary care,Denied,Authorization,421,0
+CLM-00311,2026-02-26,Central Clinic,Payer C,Primary care,Paid,,1382,705
+CLM-00320,2026-02-26,Central Clinic,Payer C,Imaging,Pending,,654,0
+CLM-00333,2026-02-26,North Clinic,Payer C,Lab services,Pending,,1401,0
+CLM-00355,2026-02-26,Central Clinic,Payer A,Imaging,Paid,,192,116
+CLM-00396,2026-02-26,North Clinic,Payer C,Primary care,Pending,,836,0
+CLM-00413,2026-02-26,North Clinic,Payer B,Lab services,Paid,,1110,797
+CLM-00435,2026-02-26,North Clinic,Payer B,Lab services,Pending,,1431,0
+CLM-00469,2026-02-26,North Clinic,Payer A,Imaging,Paid,,227,144
+CLM-00269,2026-02-27,West Clinic,Payer C,Primary care,Denied,Timely filing,692,0
+CLM-00275,2026-02-27,North Clinic,Payer A,Imaging,Denied,Coding mismatch,598,0
+CLM-00332,2026-02-27,Central Clinic,Payer C,Specialty care,Paid,,1394,796
+CLM-00433,2026-02-27,Central Clinic,Payer C,Specialty care,Paid,,406,304
+CLM-00446,2026-02-27,North Clinic,Payer C,Specialty care,Paid,,696,495
+CLM-00245,2026-02-28,West Clinic,Payer B,Primary care,Paid,,1161,688
+CLM-00270,2026-02-28,Central Clinic,Payer A,Primary care,Paid,,567,404
+CLM-00313,2026-02-28,North Clinic,Payer B,Primary care,Paid,,1237,635
+CLM-00321,2026-02-28,West Clinic,Payer A,Lab services,Paid,,1012,579
+CLM-00373,2026-02-28,West Clinic,Payer A,Lab services,Denied,Authorization,1282,0
+CLM-00438,2026-02-28,West Clinic,Payer C,Imaging,Denied,Eligibility,1075,0
+CLM-00445,2026-02-28,Central Clinic,Payer C,Lab services,Paid,,359,236
+CLM-00480,2026-02-28,Central Clinic,Payer C,Specialty care,Paid,,1234,633
+CLM-00498,2026-03-01,Central Clinic,Payer A,Imaging,Paid,,579,293
+CLM-00535,2026-03-01,Central Clinic,Payer C,Primary care,Pending,,237,0
+CLM-00541,2026-03-01,West Clinic,Payer A,Lab services,Paid,,1009,676
+CLM-00552,2026-03-01,Central Clinic,Payer C,Primary care,Paid,,1558,847
+CLM-00571,2026-03-01,West Clinic,Payer C,Imaging,Denied,Authorization,1432,0
+CLM-00607,2026-03-01,North Clinic,Payer C,Lab services,Paid,,478,336
+CLM-00638,2026-03-01,North Clinic,Payer C,Imaging,Paid,,1504,704
+CLM-00648,2026-03-01,West Clinic,Payer A,Primary care,Pending,,882,0
+CLM-00668,2026-03-01,North Clinic,Payer C,Lab services,Paid,,1346,951
+CLM-00691,2026-03-01,North Clinic,Payer C,Specialty care,Denied,Coding mismatch,1261,0
+CLM-00486,2026-03-02,North Clinic,Payer C,Lab services,Paid,,1505,841
+CLM-00497,2026-03-02,West Clinic,Payer B,Specialty care,Denied,Authorization,1159,0
+CLM-00534,2026-03-02,West Clinic,Payer C,Specialty care,Paid,,582,436
+CLM-00587,2026-03-02,Central Clinic,Payer A,Primary care,Paid,,1462,977
+CLM-00600,2026-03-02,Central Clinic,Payer A,Specialty care,Paid,,871,421
+CLM-00636,2026-03-02,Central Clinic,Payer B,Imaging,Paid,,974,639
+CLM-00678,2026-03-02,Central Clinic,Payer B,Primary care,Paid,,1353,1018
+CLM-00697,2026-03-02,Central Clinic,Payer C,Primary care,Denied,Eligibility,1225,0
+CLM-00718,2026-03-02,North Clinic,Payer C,Specialty care,Denied,Authorization,1245,0
+CLM-00569,2026-03-03,West Clinic,Payer C,Imaging,Paid,,1344,658
+CLM-00579,2026-03-03,Central Clinic,Payer B,Imaging,Paid,,1444,1084
+CLM-00595,2026-03-03,Central Clinic,Payer B,Specialty care,Pending,,367,0
+CLM-00664,2026-03-03,North Clinic,Payer A,Specialty care,Paid,,797,434
+CLM-00665,2026-03-03,West Clinic,Payer B,Primary care,Paid,,1537,793
+CLM-00685,2026-03-03,North Clinic,Payer C,Specialty care,Paid,,1476,829
+CLM-00701,2026-03-03,West Clinic,Payer C,Primary care,Paid,,1553,1064
+CLM-00714,2026-03-03,West Clinic,Payer C,Specialty care,Denied,Timely filing,1310,0
+CLM-00484,2026-03-04,Central Clinic,Payer A,Lab services,Paid,,741,531
+CLM-00489,2026-03-04,Central Clinic,Payer B,Imaging,Denied,Coding mismatch,407,0
+CLM-00536,2026-03-04,Central Clinic,Payer A,Specialty care,Paid,,1120,771
+CLM-00560,2026-03-04,West Clinic,Payer A,Specialty care,Paid,,258,183
+CLM-00601,2026-03-04,North Clinic,Payer A,Lab services,Paid,,378,226
+CLM-00604,2026-03-04,Central Clinic,Payer C,Imaging,Denied,Authorization,1308,0
+CLM-00716,2026-03-04,West Clinic,Payer C,Imaging,Paid,,443,291
+CLM-00503,2026-03-05,West Clinic,Payer C,Lab services,Paid,,317,232
+CLM-00511,2026-03-05,West Clinic,Payer A,Specialty care,Paid,,1075,610
+CLM-00546,2026-03-05,North Clinic,Payer B,Imaging,Paid,,718,419
+CLM-00557,2026-03-05,Central Clinic,Payer A,Imaging,Paid,,705,532
+CLM-00611,2026-03-05,West Clinic,Payer A,Specialty care,Paid,,1003,686
+CLM-00630,2026-03-05,North Clinic,Payer B,Primary care,Paid,,1210,740
+CLM-00642,2026-03-05,Central Clinic,Payer A,Specialty care,Paid,,800,512
+CLM-00656,2026-03-05,West Clinic,Payer B,Imaging,Paid,,1385,970
+CLM-00509,2026-03-06,West Clinic,Payer B,Specialty care,Paid,,776,438
+CLM-00517,2026-03-06,West Clinic,Payer A,Lab services,Paid,,1190,778
+CLM-00533,2026-03-06,Central Clinic,Payer C,Lab services,Denied,Authorization,283,0
+CLM-00544,2026-03-06,North Clinic,Payer C,Specialty care,Paid,,596,295
+CLM-00578,2026-03-06,Central Clinic,Payer B,Imaging,Denied,Timely filing,462,0
+CLM-00667,2026-03-06,Central Clinic,Payer A,Imaging,Paid,,1148,776
+CLM-00683,2026-03-06,North Clinic,Payer A,Imaging,Paid,,1318,817
+CLM-00699,2026-03-06,Central Clinic,Payer B,Primary care,Paid,,468,294
+CLM-00542,2026-03-07,North Clinic,Payer B,Specialty care,Paid,,441,302
+CLM-00622,2026-03-07,Central Clinic,Payer B,Imaging,Denied,Authorization,999,0
+CLM-00628,2026-03-07,North Clinic,Payer B,Specialty care,Paid,,175,85
+CLM-00669,2026-03-07,Central Clinic,Payer C,Specialty care,Paid,,1190,626
+CLM-00671,2026-03-07,Central Clinic,Payer A,Primary care,Paid,,314,193
+CLM-00709,2026-03-07,North Clinic,Payer A,Primary care,Paid,,600,428
+CLM-00495,2026-03-08,West Clinic,Payer C,Primary care,Paid,,1485,1024
+CLM-00502,2026-03-08,West Clinic,Payer B,Imaging,Pending,,364,0
+CLM-00577,2026-03-08,Central Clinic,Payer C,Primary care,Paid,,1504,720
+CLM-00585,2026-03-08,Central Clinic,Payer A,Primary care,Paid,,323,183
+CLM-00589,2026-03-08,West Clinic,Payer B,Imaging,Paid,,376,265
+CLM-00621,2026-03-08,West Clinic,Payer A,Imaging,Paid,,565,304
+CLM-00623,2026-03-08,North Clinic,Payer B,Lab services,Pending,,317,0
+CLM-00659,2026-03-08,West Clinic,Payer A,Imaging,Paid,,830,387
+CLM-00696,2026-03-08,Central Clinic,Payer A,Specialty care,Paid,,638,480
+CLM-00494,2026-03-09,West Clinic,Payer C,Specialty care,Paid,,509,313
+CLM-00501,2026-03-09,West Clinic,Payer C,Primary care,Pending,,155,0
+CLM-00520,2026-03-09,North Clinic,Payer A,Specialty care,Paid,,925,571
+CLM-00575,2026-03-09,Central Clinic,Payer A,Specialty care,Paid,,779,504
+CLM-00612,2026-03-09,North Clinic,Payer C,Lab services,Pending,,571,0
+CLM-00680,2026-03-09,West Clinic,Payer C,Lab services,Paid,,1312,893
+CLM-00705,2026-03-09,Central Clinic,Payer C,Primary care,Paid,,364,179
+CLM-00488,2026-03-10,West Clinic,Payer B,Primary care,Paid,,1323,784
+CLM-00507,2026-03-10,Central Clinic,Payer C,Imaging,Denied,Authorization,125,0
+CLM-00510,2026-03-10,West Clinic,Payer B,Primary care,Paid,,941,580
+CLM-00515,2026-03-10,West Clinic,Payer A,Specialty care,Paid,,1384,899
+CLM-00627,2026-03-10,Central Clinic,Payer C,Primary care,Paid,,127,73
+CLM-00672,2026-03-10,North Clinic,Payer A,Specialty care,Paid,,859,566
+CLM-00679,2026-03-10,Central Clinic,Payer B,Lab services,Paid,,547,371
+CLM-00689,2026-03-10,Central Clinic,Payer B,Lab services,Paid,,744,566
+CLM-00500,2026-03-11,North Clinic,Payer C,Primary care,Pending,,572,0
+CLM-00550,2026-03-11,North Clinic,Payer C,Imaging,Paid,,885,518
+CLM-00566,2026-03-11,Central Clinic,Payer C,Imaging,Paid,,1218,754
+CLM-00625,2026-03-11,Central Clinic,Payer A,Lab services,Paid,,1567,832
+CLM-00676,2026-03-11,North Clinic,Payer C,Specialty care,Paid,,1449,1112
+CLM-00695,2026-03-11,Central Clinic,Payer A,Lab services,Paid,,330,151
+CLM-00702,2026-03-11,North Clinic,Payer B,Lab services,Paid,,1241,572
+CLM-00528,2026-03-12,West Clinic,Payer A,Primary care,Paid,,591,341
+CLM-00538,2026-03-12,North Clinic,Payer B,Imaging,Paid,,810,474
+CLM-00561,2026-03-12,West Clinic,Payer C,Imaging,Paid,,1111,553
+CLM-00564,2026-03-12,Central Clinic,Payer B,Primary care,Paid,,852,418
+CLM-00573,2026-03-12,Central Clinic,Payer C,Specialty care,Paid,,1126,856
+CLM-00574,2026-03-12,North Clinic,Payer A,Imaging,Paid,,1023,574
+CLM-00576,2026-03-12,West Clinic,Payer C,Imaging,Paid,,718,490
+CLM-00582,2026-03-12,Central Clinic,Payer C,Imaging,Paid,,1437,720
+CLM-00620,2026-03-12,West Clinic,Payer B,Imaging,Paid,,1432,730
+CLM-00624,2026-03-12,Central Clinic,Payer C,Specialty care,Paid,,1386,1011
+CLM-00644,2026-03-12,North Clinic,Payer B,Imaging,Paid,,454,275
+CLM-00662,2026-03-12,West Clinic,Payer B,Imaging,Paid,,973,682
+CLM-00674,2026-03-12,Central Clinic,Payer B,Primary care,Paid,,149,79
+CLM-00506,2026-03-13,West Clinic,Payer C,Lab services,Denied,Timely filing,1410,0
+CLM-00518,2026-03-13,West Clinic,Payer C,Imaging,Paid,,1423,842
+CLM-00529,2026-03-13,Central Clinic,Payer B,Primary care,Paid,,467,275
+CLM-00562,2026-03-13,Central Clinic,Payer B,Specialty care,Pending,,519,0
+CLM-00583,2026-03-13,West Clinic,Payer B,Imaging,Paid,,772,412
+CLM-00586,2026-03-13,Central Clinic,Payer B,Lab services,Paid,,740,347
+CLM-00594,2026-03-13,North Clinic,Payer C,Primary care,Paid,,445,204
+CLM-00598,2026-03-13,West Clinic,Payer C,Imaging,Paid,,1131,848
+CLM-00615,2026-03-13,Central Clinic,Payer A,Lab services,Paid,,1528,996
+CLM-00641,2026-03-13,West Clinic,Payer A,Primary care,Paid,,628,321
+CLM-00660,2026-03-13,Central Clinic,Payer B,Specialty care,Paid,,1257,883
+CLM-00514,2026-03-14,North Clinic,Payer B,Imaging,Paid,,953,674
+CLM-00539,2026-03-14,Central Clinic,Payer A,Imaging,Paid,,209,138
+CLM-00605,2026-03-14,Central Clinic,Payer B,Specialty care,Paid,,367,185
+CLM-00617,2026-03-14,North Clinic,Payer B,Specialty care,Paid,,867,421
+CLM-00631,2026-03-14,North Clinic,Payer A,Imaging,Paid,,825,444
+CLM-00639,2026-03-14,West Clinic,Payer A,Specialty care,Paid,,1281,754
+CLM-00673,2026-03-14,Central Clinic,Payer C,Lab services,Pending,,994,0
+CLM-00687,2026-03-14,Central Clinic,Payer A,Lab services,Denied,Timely filing,762,0
+CLM-00545,2026-03-15,West Clinic,Payer A,Specialty care,Paid,,1516,1144
+CLM-00563,2026-03-15,West Clinic,Payer C,Specialty care,Paid,,388,183
+CLM-00570,2026-03-15,North Clinic,Payer C,Lab services,Paid,,209,158
+CLM-00581,2026-03-15,Central Clinic,Payer A,Imaging,Paid,,1485,886
+CLM-00596,2026-03-15,Central Clinic,Payer B,Primary care,Pending,,1095,0
+CLM-00613,2026-03-15,Central Clinic,Payer A,Lab services,Paid,,629,416
+CLM-00616,2026-03-15,West Clinic,Payer A,Imaging,Paid,,239,120
+CLM-00634,2026-03-15,North Clinic,Payer A,Imaging,Denied,Authorization,1271,0
+CLM-00647,2026-03-15,North Clinic,Payer B,Lab services,Paid,,512,321
+CLM-00682,2026-03-15,North Clinic,Payer C,Specialty care,Paid,,1154,828
+CLM-00710,2026-03-15,North Clinic,Payer C,Imaging,Paid,,255,134
+CLM-00711,2026-03-15,Central Clinic,Payer C,Imaging,Paid,,1347,703
+CLM-00719,2026-03-15,West Clinic,Payer C,Primary care,Paid,,949,671
+CLM-00519,2026-03-16,Central Clinic,Payer A,Imaging,Paid,,319,179
+CLM-00559,2026-03-16,West Clinic,Payer B,Lab services,Paid,,257,144
+CLM-00565,2026-03-16,West Clinic,Payer A,Lab services,Paid,,1196,632
+CLM-00608,2026-03-16,North Clinic,Payer C,Primary care,Paid,,784,515
+CLM-00684,2026-03-16,West Clinic,Payer A,Specialty care,Paid,,159,77
+CLM-00525,2026-03-17,Central Clinic,Payer A,Lab services,Paid,,627,399
+CLM-00549,2026-03-17,North Clinic,Payer B,Specialty care,Paid,,949,538
+CLM-00551,2026-03-17,West Clinic,Payer A,Primary care,Paid,,937,487
+CLM-00590,2026-03-17,North Clinic,Payer C,Lab services,Denied,Authorization,754,0
+CLM-00640,2026-03-17,West Clinic,Payer A,Primary care,Paid,,1209,666
+CLM-00652,2026-03-17,West Clinic,Payer C,Primary care,Pending,,234,0
+CLM-00654,2026-03-17,North Clinic,Payer A,Specialty care,Paid,,1332,771
+CLM-00675,2026-03-17,West Clinic,Payer C,Primary care,Paid,,133,66
+CLM-00706,2026-03-17,Central Clinic,Payer A,Imaging,Paid,,546,300
+CLM-00715,2026-03-17,West Clinic,Payer C,Lab services,Denied,Authorization,642,0
+CLM-00526,2026-03-18,West Clinic,Payer A,Primary care,Paid,,1406,863
+CLM-00532,2026-03-18,West Clinic,Payer C,Imaging,Paid,,281,173
+CLM-00548,2026-03-18,North Clinic,Payer B,Imaging,Paid,,247,175
+CLM-00619,2026-03-18,North Clinic,Payer A,Lab services,Paid,,1470,809
+CLM-00496,2026-03-19,Central Clinic,Payer B,Specialty care,Paid,,595,451
+CLM-00499,2026-03-19,North Clinic,Payer A,Specialty care,Paid,,477,259
+CLM-00521,2026-03-19,North Clinic,Payer A,Specialty care,Paid,,432,325
+CLM-00556,2026-03-19,Central Clinic,Payer C,Primary care,Paid,,524,301
+CLM-00568,2026-03-19,Central Clinic,Payer A,Imaging,Paid,,1521,883
+CLM-00597,2026-03-19,Central Clinic,Payer B,Lab services,Paid,,1115,740
+CLM-00606,2026-03-19,West Clinic,Payer A,Specialty care,Paid,,1085,714
+CLM-00643,2026-03-19,North Clinic,Payer A,Specialty care,Pending,,417,0
+CLM-00661,2026-03-19,West Clinic,Payer A,Imaging,Paid,,270,162
+CLM-00688,2026-03-19,North Clinic,Payer B,Lab services,Paid,,1517,1057
+CLM-00703,2026-03-19,North Clinic,Payer C,Primary care,Paid,,1358,1019
+CLM-00717,2026-03-19,West Clinic,Payer A,Specialty care,Denied,Authorization,886,0
+CLM-00481,2026-03-20,West Clinic,Payer C,Lab services,Paid,,545,411
+CLM-00491,2026-03-20,West Clinic,Payer A,Specialty care,Paid,,502,306
+CLM-00580,2026-03-20,West Clinic,Payer A,Lab services,Paid,,744,376
+CLM-00591,2026-03-20,Central Clinic,Payer B,Specialty care,Paid,,837,477
+CLM-00609,2026-03-20,North Clinic,Payer C,Specialty care,Paid,,1086,775
+CLM-00610,2026-03-20,North Clinic,Payer B,Imaging,Denied,Coding mismatch,985,0
+CLM-00632,2026-03-20,West Clinic,Payer C,Lab services,Paid,,665,355
+CLM-00645,2026-03-20,North Clinic,Payer C,Imaging,Paid,,1265,934
+CLM-00693,2026-03-20,Central Clinic,Payer A,Lab services,Pending,,186,0
+CLM-00493,2026-03-21,North Clinic,Payer C,Specialty care,Paid,,450,337
+CLM-00505,2026-03-21,West Clinic,Payer C,Specialty care,Paid,,919,441
+CLM-00527,2026-03-21,West Clinic,Payer A,Primary care,Paid,,871,574
+CLM-00558,2026-03-21,West Clinic,Payer A,Imaging,Paid,,1464,742
+CLM-00588,2026-03-21,West Clinic,Payer C,Lab services,Paid,,463,319
+CLM-00592,2026-03-21,West Clinic,Payer C,Lab services,Paid,,166,105
+CLM-00602,2026-03-21,West Clinic,Payer C,Specialty care,Denied,Authorization,1334,0
+CLM-00649,2026-03-21,North Clinic,Payer A,Imaging,Denied,Timely filing,941,0
+CLM-00651,2026-03-21,North Clinic,Payer C,Specialty care,Paid,,1009,656
+CLM-00666,2026-03-21,North Clinic,Payer C,Lab services,Paid,,419,262
+CLM-00677,2026-03-21,West Clinic,Payer B,Specialty care,Paid,,1199,625
+CLM-00681,2026-03-21,West Clinic,Payer B,Imaging,Paid,,953,694
+CLM-00698,2026-03-21,North Clinic,Payer A,Primary care,Paid,,703,450
+CLM-00704,2026-03-21,West Clinic,Payer C,Specialty care,Paid,,826,600
+CLM-00485,2026-03-22,North Clinic,Payer B,Primary care,Paid,,273,157
+CLM-00531,2026-03-22,Central Clinic,Payer A,Lab services,Paid,,482,303
+CLM-00537,2026-03-22,West Clinic,Payer C,Lab services,Denied,Coding mismatch,827,0
+CLM-00599,2026-03-22,West Clinic,Payer C,Specialty care,Paid,,589,388
+CLM-00626,2026-03-22,West Clinic,Payer B,Lab services,Paid,,1087,708
+CLM-00712,2026-03-22,West Clinic,Payer A,Specialty care,Pending,,824,0
+CLM-00584,2026-03-23,North Clinic,Payer B,Lab services,Paid,,1111,559
+CLM-00637,2026-03-23,North Clinic,Payer B,Specialty care,Paid,,643,464
+CLM-00653,2026-03-23,West Clinic,Payer C,Imaging,Denied,Authorization,750,0
+CLM-00655,2026-03-23,Central Clinic,Payer C,Lab services,Paid,,695,477
+CLM-00657,2026-03-23,West Clinic,Payer A,Primary care,Paid,,210,95
+CLM-00690,2026-03-23,North Clinic,Payer C,Lab services,Paid,,638,463
+CLM-00700,2026-03-23,Central Clinic,Payer C,Imaging,Paid,,1532,1008
+CLM-00707,2026-03-23,West Clinic,Payer B,Imaging,Paid,,1218,587
+CLM-00483,2026-03-24,Central Clinic,Payer A,Primary care,Denied,Eligibility,727,0
+CLM-00504,2026-03-24,Central Clinic,Payer C,Primary care,Paid,,431,209
+CLM-00508,2026-03-24,Central Clinic,Payer B,Specialty care,Paid,,211,160
+CLM-00512,2026-03-24,North Clinic,Payer B,Primary care,Paid,,1441,1004
+CLM-00530,2026-03-24,West Clinic,Payer C,Imaging,Pending,,1103,0
+CLM-00543,2026-03-24,North Clinic,Payer A,Imaging,Paid,,1435,985
+CLM-00572,2026-03-24,West Clinic,Payer C,Primary care,Denied,Authorization,784,0
+CLM-00614,2026-03-24,North Clinic,Payer C,Lab services,Paid,,1008,485
+CLM-00618,2026-03-24,West Clinic,Payer B,Lab services,Paid,,1401,860
+CLM-00658,2026-03-24,West Clinic,Payer A,Specialty care,Paid,,1530,697
+CLM-00547,2026-03-25,North Clinic,Payer A,Imaging,Denied,Authorization,598,0
+CLM-00555,2026-03-25,Central Clinic,Payer B,Lab services,Paid,,454,209
+CLM-00593,2026-03-25,North Clinic,Payer A,Specialty care,Pending,,739,0
+CLM-00663,2026-03-25,West Clinic,Payer B,Lab services,Paid,,1179,907
+CLM-00686,2026-03-25,North Clinic,Payer C,Specialty care,Paid,,658,377
+CLM-00713,2026-03-25,Central Clinic,Payer C,Lab services,Paid,,823,601
+CLM-00482,2026-03-26,West Clinic,Payer C,Imaging,Denied,Authorization,1535,0
+CLM-00490,2026-03-26,North Clinic,Payer A,Imaging,Paid,,665,393
+CLM-00492,2026-03-26,Central Clinic,Payer C,Imaging,Paid,,1439,815
+CLM-00554,2026-03-26,North Clinic,Payer A,Primary care,Pending,,1148,0
+CLM-00670,2026-03-26,Central Clinic,Payer A,Primary care,Paid,,1294,932
+CLM-00523,2026-03-27,West Clinic,Payer A,Specialty care,Denied,Authorization,282,0
+CLM-00567,2026-03-27,West Clinic,Payer C,Lab services,Denied,Eligibility,1331,0
+CLM-00629,2026-03-27,Central Clinic,Payer C,Imaging,Paid,,586,409
+CLM-00633,2026-03-27,North Clinic,Payer B,Imaging,Paid,,686,452
+CLM-00646,2026-03-27,West Clinic,Payer B,Primary care,Paid,,1234,799
+CLM-00650,2026-03-27,Central Clinic,Payer B,Lab services,Paid,,660,493
+CLM-00487,2026-03-28,West Clinic,Payer B,Lab services,Paid,,747,399
+CLM-00513,2026-03-28,North Clinic,Payer A,Primary care,Paid,,495,284
+CLM-00516,2026-03-28,West Clinic,Payer B,Imaging,Paid,,514,371
+CLM-00522,2026-03-28,West Clinic,Payer A,Imaging,Paid,,255,165
+CLM-00524,2026-03-28,North Clinic,Payer B,Primary care,Paid,,946,538
+CLM-00540,2026-03-28,West Clinic,Payer C,Primary care,Paid,,1041,585
+CLM-00553,2026-03-28,West Clinic,Payer A,Imaging,Paid,,135,68
+CLM-00603,2026-03-28,North Clinic,Payer B,Imaging,Paid,,494,377
+CLM-00635,2026-03-28,Central Clinic,Payer B,Imaging,Denied,Eligibility,252,0
+CLM-00692,2026-03-28,Central Clinic,Payer C,Imaging,Denied,Timely filing,157,0
+CLM-00694,2026-03-28,North Clinic,Payer C,Specialty care,Paid,,1139,518
+CLM-00708,2026-03-28,West Clinic,Payer C,Lab services,Paid,,1529,910
+CLM-00720,2026-03-28,West Clinic,Payer B,Specialty care,Denied,Timely filing,1394,0
+CLM-00751,2026-04-01,North Clinic,Payer B,Lab services,Paid,,1569,730
+CLM-00763,2026-04-01,West Clinic,Payer C,Primary care,Paid,,919,509
+CLM-00793,2026-04-01,North Clinic,Payer C,Primary care,Denied,Coding mismatch,1282,0
+CLM-00840,2026-04-01,West Clinic,Payer A,Lab services,Paid,,924,710
+CLM-00882,2026-04-01,West Clinic,Payer A,Lab services,Denied,Timely filing,1031,0
+CLM-00928,2026-04-01,Central Clinic,Payer C,Lab services,Denied,Authorization,1101,0
+CLM-00930,2026-04-01,West Clinic,Payer A,Specialty care,Paid,,361,263
+CLM-00933,2026-04-01,West Clinic,Payer C,Imaging,Paid,,1493,980
+CLM-00936,2026-04-01,North Clinic,Payer A,Specialty care,Paid,,251,155
+CLM-00940,2026-04-01,West Clinic,Payer B,Specialty care,Paid,,1245,637
+CLM-00799,2026-04-02,North Clinic,Payer B,Primary care,Paid,,220,160
+CLM-00876,2026-04-02,West Clinic,Payer C,Specialty care,Paid,,946,675
+CLM-00946,2026-04-02,Central Clinic,Payer A,Primary care,Paid,,1319,826
+CLM-00723,2026-04-03,Central Clinic,Payer B,Primary care,Denied,Eligibility,674,0
+CLM-00726,2026-04-03,North Clinic,Payer A,Primary care,Paid,,609,422
+CLM-00772,2026-04-03,Central Clinic,Payer B,Primary care,Paid,,481,287
+CLM-00794,2026-04-03,North Clinic,Payer A,Imaging,Paid,,1452,759
+CLM-00796,2026-04-03,Central Clinic,Payer C,Lab services,Pending,,1277,0
+CLM-00855,2026-04-03,West Clinic,Payer A,Imaging,Paid,,1267,971
+CLM-00938,2026-04-03,Central Clinic,Payer C,Lab services,Paid,,567,330
+CLM-00956,2026-04-03,West Clinic,Payer C,Primary care,Denied,Authorization,915,0
+CLM-00771,2026-04-04,Central Clinic,Payer B,Lab services,Paid,,1396,957
+CLM-00776,2026-04-04,Central Clinic,Payer C,Specialty care,Denied,Timely filing,1116,0
+CLM-00788,2026-04-04,Central Clinic,Payer C,Lab services,Paid,,1553,1046
+CLM-00817,2026-04-04,Central Clinic,Payer A,Lab services,Paid,,525,327
+CLM-00829,2026-04-04,West Clinic,Payer B,Lab services,Paid,,764,510
+CLM-00833,2026-04-04,West Clinic,Payer A,Specialty care,Denied,Eligibility,1167,0
+CLM-00851,2026-04-04,Central Clinic,Payer B,Imaging,Paid,,1425,818
+CLM-00732,2026-04-05,West Clinic,Payer A,Imaging,Paid,,375,182
+CLM-00735,2026-04-05,West Clinic,Payer A,Lab services,Denied,Authorization,411,0
+CLM-00760,2026-04-05,Central Clinic,Payer A,Imaging,Denied,Coding mismatch,954,0
+CLM-00775,2026-04-05,West Clinic,Payer A,Imaging,Paid,,672,429
+CLM-00806,2026-04-05,North Clinic,Payer B,Imaging,Paid,,1029,791
+CLM-00906,2026-04-05,West Clinic,Payer C,Imaging,Denied,Authorization,1447,0
+CLM-00951,2026-04-05,Central Clinic,Payer B,Specialty care,Paid,,884,541
+CLM-00952,2026-04-05,North Clinic,Payer C,Primary care,Paid,,1220,807
+CLM-00722,2026-04-06,West Clinic,Payer C,Imaging,Paid,,1106,801
+CLM-00729,2026-04-06,North Clinic,Payer B,Specialty care,Paid,,135,102
+CLM-00778,2026-04-06,West Clinic,Payer C,Specialty care,Paid,,428,277
+CLM-00824,2026-04-06,Central Clinic,Payer A,Imaging,Paid,,441,272
+CLM-00832,2026-04-06,North Clinic,Payer B,Lab services,Paid,,866,532
+CLM-00874,2026-04-06,North Clinic,Payer A,Specialty care,Paid,,810,553
+CLM-00898,2026-04-06,West Clinic,Payer A,Specialty care,Pending,,309,0
+CLM-00792,2026-04-07,North Clinic,Payer C,Imaging,Paid,,423,275
+CLM-00810,2026-04-07,North Clinic,Payer C,Lab services,Paid,,278,183
+CLM-00815,2026-04-07,Central Clinic,Payer C,Primary care,Paid,,918,455
+CLM-00848,2026-04-07,Central Clinic,Payer B,Specialty care,Denied,Timely filing,1534,0
+CLM-00861,2026-04-07,West Clinic,Payer A,Primary care,Pending,,491,0
+CLM-00891,2026-04-07,Central Clinic,Payer C,Specialty care,Paid,,883,569
+CLM-00892,2026-04-07,West Clinic,Payer B,Imaging,Paid,,933,630
+CLM-00918,2026-04-07,Central Clinic,Payer C,Lab services,Denied,Authorization,458,0
+CLM-00932,2026-04-07,West Clinic,Payer B,Specialty care,Denied,Coding mismatch,887,0
+CLM-00727,2026-04-08,Central Clinic,Payer B,Imaging,Paid,,701,466
+CLM-00731,2026-04-08,Central Clinic,Payer A,Lab services,Paid,,1395,993
+CLM-00870,2026-04-08,Central Clinic,Payer B,Primary care,Paid,,1443,759
+CLM-00879,2026-04-08,North Clinic,Payer B,Primary care,Paid,,656,483
+CLM-00907,2026-04-08,West Clinic,Payer B,Lab services,Denied,Eligibility,1152,0
+CLM-00939,2026-04-08,West Clinic,Payer C,Imaging,Paid,,1162,888
+CLM-00949,2026-04-08,North Clinic,Payer C,Primary care,Paid,,463,314
+CLM-00955,2026-04-08,West Clinic,Payer C,Primary care,Pending,,1443,0
+CLM-00730,2026-04-09,North Clinic,Payer A,Primary care,Paid,,1440,859
+CLM-00753,2026-04-09,Central Clinic,Payer C,Lab services,Paid,,332,158
+CLM-00755,2026-04-09,Central Clinic,Payer C,Imaging,Paid,,1455,907
+CLM-00781,2026-04-09,North Clinic,Payer C,Imaging,Denied,Timely filing,1428,0
+CLM-00789,2026-04-09,Central Clinic,Payer A,Primary care,Paid,,1090,557
+CLM-00836,2026-04-09,West Clinic,Payer A,Imaging,Paid,,518,299
+CLM-00843,2026-04-09,Central Clinic,Payer A,Primary care,Paid,,956,672
+CLM-00856,2026-04-09,Central Clinic,Payer A,Lab services,Pending,,1274,0
+CLM-00858,2026-04-09,North Clinic,Payer A,Lab services,Paid,,1143,563
+CLM-00886,2026-04-09,North Clinic,Payer B,Specialty care,Paid,,1545,1081
+CLM-00894,2026-04-09,Central Clinic,Payer C,Lab services,Paid,,1524,695
+CLM-00924,2026-04-09,West Clinic,Payer B,Imaging,Paid,,1159,620
+CLM-00954,2026-04-09,Central Clinic,Payer C,Primary care,Paid,,1314,965
+CLM-00734,2026-04-10,West Clinic,Payer B,Imaging,Paid,,1145,559
+CLM-00739,2026-04-10,Central Clinic,Payer C,Lab services,Paid,,345,172
+CLM-00805,2026-04-10,West Clinic,Payer C,Imaging,Paid,,1216,794
+CLM-00807,2026-04-10,North Clinic,Payer B,Specialty care,Denied,Eligibility,1469,0
+CLM-00811,2026-04-10,Central Clinic,Payer C,Specialty care,Paid,,1456,1078
+CLM-00813,2026-04-10,Central Clinic,Payer B,Lab services,Paid,,424,302
+CLM-00819,2026-04-10,North Clinic,Payer B,Specialty care,Denied,Coding mismatch,440,0
+CLM-00902,2026-04-10,West Clinic,Payer A,Lab services,Paid,,1193,544
+CLM-00754,2026-04-11,West Clinic,Payer A,Primary care,Pending,,394,0
+CLM-00756,2026-04-11,Central Clinic,Payer C,Imaging,Paid,,124,91
+CLM-00828,2026-04-11,West Clinic,Payer B,Imaging,Paid,,1110,823
+CLM-00909,2026-04-11,Central Clinic,Payer B,Imaging,Paid,,787,466
+CLM-00929,2026-04-11,Central Clinic,Payer C,Primary care,Denied,Timely filing,1051,0
+CLM-00742,2026-04-12,Central Clinic,Payer A,Lab services,Paid,,315,214
+CLM-00750,2026-04-12,Central Clinic,Payer A,Lab services,Paid,,933,706
+CLM-00757,2026-04-12,North Clinic,Payer B,Primary care,Paid,,1507,1112
+CLM-00758,2026-04-12,North Clinic,Payer A,Lab services,Pending,,910,0
+CLM-00768,2026-04-12,Central Clinic,Payer B,Imaging,Paid,,230,177
+CLM-00816,2026-04-12,Central Clinic,Payer B,Specialty care,Paid,,1467,1089
+CLM-00821,2026-04-12,North Clinic,Payer A,Imaging,Paid,,665,383
+CLM-00841,2026-04-12,North Clinic,Payer B,Imaging,Paid,,875,615
+CLM-00865,2026-04-12,Central Clinic,Payer A,Primary care,Paid,,205,122
+CLM-00866,2026-04-12,West Clinic,Payer B,Imaging,Paid,,1257,742
+CLM-00737,2026-04-13,Central Clinic,Payer B,Specialty care,Paid,,351,238
+CLM-00759,2026-04-13,West Clinic,Payer B,Imaging,Paid,,345,233
+CLM-00831,2026-04-13,West Clinic,Payer A,Lab services,Paid,,994,693
+CLM-00839,2026-04-13,North Clinic,Payer A,Primary care,Paid,,1478,989
+CLM-00845,2026-04-13,North Clinic,Payer C,Imaging,Paid,,165,75
+CLM-00860,2026-04-13,North Clinic,Payer B,Lab services,Paid,,736,506
+CLM-00945,2026-04-13,North Clinic,Payer A,Lab services,Paid,,811,487
+CLM-00740,2026-04-14,Central Clinic,Payer A,Primary care,Paid,,1494,978
+CLM-00764,2026-04-14,West Clinic,Payer A,Primary care,Pending,,1373,0
+CLM-00822,2026-04-14,North Clinic,Payer B,Specialty care,Paid,,920,498
+CLM-00838,2026-04-14,Central Clinic,Payer C,Lab services,Pending,,1081,0
+CLM-00847,2026-04-14,West Clinic,Payer C,Specialty care,Paid,,371,179
+CLM-00863,2026-04-14,North Clinic,Payer C,Specialty care,Denied,Authorization,1247,0
+CLM-00872,2026-04-14,Central Clinic,Payer B,Primary care,Paid,,394,226
+CLM-00880,2026-04-14,West Clinic,Payer B,Specialty care,Paid,,458,214
+CLM-00895,2026-04-14,North Clinic,Payer C,Specialty care,Paid,,657,388
+CLM-00913,2026-04-14,West Clinic,Payer C,Specialty care,Denied,Authorization,395,0
+CLM-00943,2026-04-14,Central Clinic,Payer A,Specialty care,Paid,,463,296
+CLM-00950,2026-04-14,North Clinic,Payer A,Lab services,Paid,,611,403
+CLM-00957,2026-04-14,Central Clinic,Payer C,Specialty care,Paid,,725,356
+CLM-00959,2026-04-14,West Clinic,Payer C,Primary care,Paid,,1004,627
+CLM-00728,2026-04-15,North Clinic,Payer A,Imaging,Paid,,708,472
+CLM-00762,2026-04-15,Central Clinic,Payer B,Specialty care,Pending,,969,0
+CLM-00798,2026-04-15,West Clinic,Payer B,Specialty care,Paid,,1377,702
+CLM-00808,2026-04-15,North Clinic,Payer A,Specialty care,Paid,,1247,889
+CLM-00864,2026-04-15,West Clinic,Payer A,Lab services,Paid,,898,485
+CLM-00877,2026-04-15,North Clinic,Payer A,Primary care,Paid,,1195,745
+CLM-00883,2026-04-15,North Clinic,Payer C,Primary care,Paid,,575,441
+CLM-00899,2026-04-15,North Clinic,Payer C,Lab services,Pending,,954,0
+CLM-00903,2026-04-15,Central Clinic,Payer B,Lab services,Paid,,987,641
+CLM-00920,2026-04-15,Central Clinic,Payer C,Lab services,Denied,Authorization,1327,0
+CLM-00944,2026-04-15,West Clinic,Payer B,Lab services,Paid,,1082,774
+CLM-00958,2026-04-15,West Clinic,Payer B,Specialty care,Paid,,689,515
+CLM-00747,2026-04-16,West Clinic,Payer B,Lab services,Paid,,835,390
+CLM-00774,2026-04-16,North Clinic,Payer A,Imaging,Paid,,1122,533
+CLM-00785,2026-04-16,Central Clinic,Payer A,Lab services,Paid,,1005,459
+CLM-00795,2026-04-16,North Clinic,Payer B,Specialty care,Paid,,1436,976
+CLM-00825,2026-04-16,Central Clinic,Payer C,Lab services,Paid,,1343,1003
+CLM-00852,2026-04-16,North Clinic,Payer C,Lab services,Pending,,1004,0
+CLM-00857,2026-04-16,North Clinic,Payer B,Imaging,Denied,Eligibility,918,0
+CLM-00881,2026-04-16,West Clinic,Payer B,Imaging,Pending,,834,0
+CLM-00931,2026-04-16,Central Clinic,Payer B,Lab services,Paid,,535,364
+CLM-00948,2026-04-16,Central Clinic,Payer B,Primary care,Paid,,802,372
+CLM-00752,2026-04-17,North Clinic,Payer A,Specialty care,Paid,,1335,653
+CLM-00767,2026-04-17,West Clinic,Payer A,Lab services,Paid,,222,137
+CLM-00782,2026-04-17,Central Clinic,Payer C,Specialty care,Paid,,1373,929
+CLM-00801,2026-04-17,Central Clinic,Payer C,Imaging,Paid,,1126,726
+CLM-00818,2026-04-17,West Clinic,Payer C,Imaging,Paid,,489,278
+CLM-00820,2026-04-17,West Clinic,Payer A,Imaging,Paid,,891,624
+CLM-00827,2026-04-17,North Clinic,Payer C,Imaging,Paid,,950,475
+CLM-00850,2026-04-17,North Clinic,Payer C,Specialty care,Pending,,617,0
+CLM-00862,2026-04-17,Central Clinic,Payer C,Specialty care,Paid,,1215,810
+CLM-00911,2026-04-17,Central Clinic,Payer B,Specialty care,Paid,,386,213
+CLM-00934,2026-04-17,North Clinic,Payer C,Primary care,Pending,,405,0
+CLM-00947,2026-04-17,Central Clinic,Payer A,Primary care,Paid,,348,250
+CLM-00765,2026-04-18,Central Clinic,Payer C,Lab services,Denied,Authorization,1221,0
+CLM-00769,2026-04-18,Central Clinic,Payer A,Imaging,Pending,,623,0
+CLM-00835,2026-04-18,West Clinic,Payer B,Imaging,Paid,,913,480
+CLM-00893,2026-04-18,West Clinic,Payer C,Imaging,Paid,,446,212
+CLM-00741,2026-04-19,North Clinic,Payer B,Imaging,Paid,,1132,553
+CLM-00744,2026-04-19,North Clinic,Payer C,Lab services,Paid,,647,454
+CLM-00746,2026-04-19,North Clinic,Payer B,Lab services,Paid,,239,144
+CLM-00749,2026-04-19,West Clinic,Payer B,Imaging,Paid,,739,553
+CLM-00802,2026-04-19,Central Clinic,Payer A,Specialty care,Denied,Eligibility,1067,0
+CLM-00804,2026-04-19,West Clinic,Payer C,Imaging,Denied,Timely filing,628,0
+CLM-00823,2026-04-19,Central Clinic,Payer B,Imaging,Paid,,642,401
+CLM-00844,2026-04-19,Central Clinic,Payer B,Primary care,Paid,,477,254
+CLM-00875,2026-04-19,North Clinic,Payer B,Primary care,Paid,,1124,767
+CLM-00900,2026-04-19,North Clinic,Payer A,Lab services,Paid,,554,371
+CLM-00941,2026-04-19,West Clinic,Payer A,Lab services,Paid,,199,99
+CLM-00770,2026-04-20,North Clinic,Payer A,Primary care,Pending,,1340,0
+CLM-00777,2026-04-20,West Clinic,Payer A,Specialty care,Paid,,1524,787
+CLM-00812,2026-04-20,Central Clinic,Payer A,Specialty care,Paid,,120,74
+CLM-00814,2026-04-20,West Clinic,Payer A,Lab services,Paid,,766,554
+CLM-00871,2026-04-20,North Clinic,Payer C,Imaging,Paid,,1149,661
+CLM-00890,2026-04-20,West Clinic,Payer B,Imaging,Pending,,1300,0
+CLM-00896,2026-04-20,West Clinic,Payer A,Lab services,Paid,,408,234
+CLM-00901,2026-04-20,West Clinic,Payer A,Primary care,Paid,,998,626
+CLM-00910,2026-04-20,West Clinic,Payer A,Lab services,Paid,,323,241
+CLM-00917,2026-04-20,West Clinic,Payer B,Imaging,Paid,,635,470
+CLM-00927,2026-04-20,West Clinic,Payer B,Lab services,Denied,Coding mismatch,1275,0
+CLM-00766,2026-04-21,West Clinic,Payer A,Primary care,Paid,,1082,731
+CLM-00773,2026-04-21,Central Clinic,Payer A,Primary care,Paid,,963,712
+CLM-00790,2026-04-21,Central Clinic,Payer B,Lab services,Paid,,1200,685
+CLM-00826,2026-04-21,West Clinic,Payer C,Specialty care,Paid,,454,213
+CLM-00834,2026-04-21,Central Clinic,Payer A,Specialty care,Paid,,511,352
+CLM-00837,2026-04-21,West Clinic,Payer A,Primary care,Paid,,892,513
+CLM-00842,2026-04-21,North Clinic,Payer B,Specialty care,Paid,,1355,638
+CLM-00904,2026-04-21,West Clinic,Payer B,Specialty care,Pending,,1216,0
+CLM-00914,2026-04-21,North Clinic,Payer B,Primary care,Denied,Authorization,284,0
+CLM-00960,2026-04-21,Central Clinic,Payer B,Imaging,Paid,,234,159
+CLM-00733,2026-04-22,Central Clinic,Payer C,Primary care,Paid,,299,197
+CLM-00780,2026-04-22,West Clinic,Payer B,Lab services,Paid,,302,199
+CLM-00797,2026-04-22,West Clinic,Payer C,Primary care,Paid,,864,414
+CLM-00905,2026-04-22,West Clinic,Payer A,Primary care,Paid,,619,340
+CLM-00942,2026-04-22,West Clinic,Payer B,Primary care,Paid,,756,563
+CLM-00743,2026-04-23,North Clinic,Payer C,Imaging,Denied,Authorization,1381,0
+CLM-00791,2026-04-23,West Clinic,Payer B,Primary care,Paid,,573,373
+CLM-00868,2026-04-23,North Clinic,Payer B,Lab services,Paid,,195,116
+CLM-00908,2026-04-23,Central Clinic,Payer B,Lab services,Paid,,1219,928
+CLM-00923,2026-04-23,North Clinic,Payer C,Primary care,Paid,,357,271
+CLM-00725,2026-04-24,North Clinic,Payer B,Specialty care,Denied,Coding mismatch,1074,0
+CLM-00738,2026-04-24,North Clinic,Payer B,Imaging,Paid,,242,109
+CLM-00748,2026-04-24,West Clinic,Payer A,Lab services,Paid,,1567,823
+CLM-00784,2026-04-24,Central Clinic,Payer C,Primary care,Paid,,1312,973
+CLM-00800,2026-04-24,West Clinic,Payer A,Imaging,Paid,,1315,833
+CLM-00889,2026-04-24,West Clinic,Payer C,Lab services,Denied,Authorization,866,0
+CLM-00921,2026-04-24,Central Clinic,Payer B,Imaging,Paid,,733,474
+CLM-00937,2026-04-24,Central Clinic,Payer B,Primary care,Pending,,1471,0
+CLM-00761,2026-04-25,West Clinic,Payer B,Lab services,Denied,Timely filing,865,0
+CLM-00809,2026-04-25,West Clinic,Payer A,Lab services,Denied,Authorization,849,0
+CLM-00849,2026-04-25,West Clinic,Payer B,Imaging,Paid,,258,160
+CLM-00854,2026-04-25,North Clinic,Payer B,Primary care,Paid,,1337,771
+CLM-00884,2026-04-25,Central Clinic,Payer B,Primary care,Paid,,964,606
+CLM-00887,2026-04-25,West Clinic,Payer A,Specialty care,Paid,,619,307
+CLM-00897,2026-04-25,North Clinic,Payer A,Specialty care,Paid,,806,537
+CLM-00912,2026-04-25,North Clinic,Payer C,Imaging,Paid,,1554,815
+CLM-00922,2026-04-25,West Clinic,Payer C,Lab services,Paid,,269,189
+CLM-00925,2026-04-25,North Clinic,Payer C,Primary care,Paid,,457,242
+CLM-00721,2026-04-26,North Clinic,Payer A,Primary care,Paid,,383,215
+CLM-00736,2026-04-26,West Clinic,Payer A,Lab services,Paid,,553,405
+CLM-00783,2026-04-26,West Clinic,Payer B,Imaging,Paid,,664,397
+CLM-00786,2026-04-26,Central Clinic,Payer C,Specialty care,Paid,,934,537
+CLM-00787,2026-04-26,Central Clinic,Payer C,Imaging,Paid,,769,421
+CLM-00803,2026-04-26,North Clinic,Payer B,Primary care,Paid,,1126,525
+CLM-00846,2026-04-26,Central Clinic,Payer C,Lab services,Paid,,1095,570
+CLM-00859,2026-04-26,Central Clinic,Payer B,Imaging,Paid,,1295,686
+CLM-00867,2026-04-26,North Clinic,Payer A,Lab services,Paid,,1091,519
+CLM-00935,2026-04-26,Central Clinic,Payer A,Specialty care,Paid,,1332,603
+CLM-00724,2026-04-27,North Clinic,Payer C,Specialty care,Paid,,1030,703
+CLM-00830,2026-04-27,Central Clinic,Payer C,Lab services,Paid,,1057,514
+CLM-00853,2026-04-27,Central Clinic,Payer A,Specialty care,Paid,,342,155
+CLM-00878,2026-04-27,Central Clinic,Payer C,Imaging,Denied,Authorization,494,0
+CLM-00885,2026-04-27,North Clinic,Payer A,Specialty care,Paid,,652,434
+CLM-00888,2026-04-27,Central Clinic,Payer A,Lab services,Paid,,663,340
+CLM-00915,2026-04-27,Central Clinic,Payer C,Primary care,Denied,Eligibility,155,0
+CLM-00916,2026-04-27,West Clinic,Payer C,Specialty care,Paid,,219,120
+CLM-00919,2026-04-27,West Clinic,Payer B,Imaging,Denied,Timely filing,1288,0
+CLM-00926,2026-04-27,North Clinic,Payer B,Primary care,Paid,,638,334
+CLM-00745,2026-04-28,West Clinic,Payer B,Lab services,Denied,Timely filing,178,0
+CLM-00779,2026-04-28,North Clinic,Payer A,Specialty care,Paid,,1491,942
+CLM-00869,2026-04-28,West Clinic,Payer A,Specialty care,Paid,,1339,858
+CLM-00873,2026-04-28,North Clinic,Payer A,Imaging,Pending,,251,0
+CLM-00953,2026-04-28,Central Clinic,Payer C,Primary care,Denied,Authorization,1373,0
+CLM-00964,2026-05-01,North Clinic,Payer A,Lab services,Paid,,993,735
+CLM-00978,2026-05-01,West Clinic,Payer B,Imaging,Paid,,519,328
+CLM-00983,2026-05-01,West Clinic,Payer A,Lab services,Pending,,1377,0
+CLM-00992,2026-05-01,North Clinic,Payer C,Lab services,Paid,,158,106
+CLM-01056,2026-05-01,West Clinic,Payer A,Imaging,Paid,,1030,507
+CLM-01091,2026-05-01,Central Clinic,Payer B,Primary care,Paid,,730,354
+CLM-01139,2026-05-01,Central Clinic,Payer C,Lab services,Paid,,603,309
+CLM-01165,2026-05-01,North Clinic,Payer B,Lab services,Paid,,1000,614
+CLM-01167,2026-05-01,North Clinic,Payer B,Primary care,Paid,,1358,761
+CLM-00966,2026-05-02,West Clinic,Payer B,Primary care,Paid,,1461,903
+CLM-01080,2026-05-02,West Clinic,Payer C,Specialty care,Paid,,1198,589
+CLM-01087,2026-05-02,North Clinic,Payer C,Lab services,Paid,,705,438
+CLM-01119,2026-05-02,West Clinic,Payer C,Lab services,Pending,,1002,0
+CLM-01131,2026-05-02,Central Clinic,Payer C,Specialty care,Paid,,1092,743
+CLM-01145,2026-05-02,North Clinic,Payer C,Specialty care,Pending,,1131,0
+CLM-01152,2026-05-02,West Clinic,Payer B,Specialty care,Paid,,841,406
+CLM-01162,2026-05-02,West Clinic,Payer B,Lab services,Paid,,1363,898
+CLM-01045,2026-05-03,North Clinic,Payer B,Primary care,Paid,,658,297
+CLM-01097,2026-05-03,Central Clinic,Payer C,Primary care,Paid,,612,426
+CLM-01102,2026-05-03,Central Clinic,Payer C,Specialty care,Denied,Eligibility,1366,0
+CLM-01134,2026-05-03,Central Clinic,Payer B,Specialty care,Pending,,1280,0
+CLM-01155,2026-05-03,North Clinic,Payer A,Lab services,Paid,,820,606
+CLM-00986,2026-05-04,North Clinic,Payer A,Specialty care,Paid,,1319,891
+CLM-01054,2026-05-04,West Clinic,Payer B,Specialty care,Paid,,1370,963
+CLM-01073,2026-05-04,West Clinic,Payer A,Imaging,Denied,Authorization,291,0
+CLM-01096,2026-05-04,Central Clinic,Payer C,Lab services,Paid,,1477,1120
+CLM-01117,2026-05-04,Central Clinic,Payer B,Primary care,Paid,,345,223
+CLM-01138,2026-05-04,Central Clinic,Payer A,Imaging,Paid,,1424,810
+CLM-01156,2026-05-04,West Clinic,Payer A,Primary care,Paid,,324,211
+CLM-01169,2026-05-04,North Clinic,Payer B,Imaging,Paid,,260,123
+CLM-01175,2026-05-04,North Clinic,Payer C,Specialty care,Paid,,747,340
+CLM-00985,2026-05-05,North Clinic,Payer A,Lab services,Pending,,349,0
+CLM-01022,2026-05-05,North Clinic,Payer B,Lab services,Paid,,150,92
+CLM-01050,2026-05-05,West Clinic,Payer C,Specialty care,Pending,,1169,0
+CLM-01082,2026-05-05,Central Clinic,Payer C,Primary care,Pending,,1164,0
+CLM-01090,2026-05-05,North Clinic,Payer A,Primary care,Paid,,1513,860
+CLM-01105,2026-05-05,Central Clinic,Payer B,Imaging,Paid,,148,109
+CLM-01120,2026-05-05,West Clinic,Payer C,Specialty care,Paid,,889,584
+CLM-00994,2026-05-06,Central Clinic,Payer B,Imaging,Paid,,1425,990
+CLM-00996,2026-05-06,West Clinic,Payer B,Primary care,Paid,,1110,698
+CLM-01000,2026-05-06,West Clinic,Payer C,Primary care,Paid,,123,74
+CLM-01037,2026-05-06,North Clinic,Payer B,Lab services,Paid,,853,386
+CLM-01039,2026-05-06,West Clinic,Payer C,Primary care,Paid,,462,290
+CLM-01115,2026-05-06,Central Clinic,Payer A,Imaging,Paid,,611,299
+CLM-01127,2026-05-06,West Clinic,Payer B,Lab services,Paid,,1121,858
+CLM-01136,2026-05-06,West Clinic,Payer B,Primary care,Paid,,1173,610
+CLM-00972,2026-05-07,West Clinic,Payer B,Specialty care,Paid,,962,464
+CLM-00984,2026-05-07,West Clinic,Payer B,Specialty care,Paid,,985,562
+CLM-01018,2026-05-07,North Clinic,Payer A,Primary care,Paid,,354,212
+CLM-01038,2026-05-07,West Clinic,Payer B,Imaging,Paid,,1313,869
+CLM-01047,2026-05-07,West Clinic,Payer A,Imaging,Paid,,718,347
+CLM-01093,2026-05-07,Central Clinic,Payer C,Primary care,Paid,,1243,759
+CLM-01164,2026-05-07,West Clinic,Payer B,Imaging,Paid,,1360,844
+CLM-01174,2026-05-07,North Clinic,Payer B,Imaging,Denied,Timely filing,955,0
+CLM-01178,2026-05-07,Central Clinic,Payer C,Lab services,Denied,Authorization,925,0
+CLM-00979,2026-05-08,Central Clinic,Payer C,Primary care,Pending,,975,0
+CLM-01007,2026-05-08,West Clinic,Payer C,Imaging,Paid,,404,239
+CLM-01016,2026-05-08,North Clinic,Payer B,Primary care,Paid,,1063,712
+CLM-01025,2026-05-08,Central Clinic,Payer A,Imaging,Paid,,274,139
+CLM-01028,2026-05-08,Central Clinic,Payer C,Primary care,Pending,,307,0
+CLM-01092,2026-05-08,Central Clinic,Payer A,Specialty care,Paid,,185,130
+CLM-01126,2026-05-08,Central Clinic,Payer C,Lab services,Denied,Authorization,1003,0
+CLM-01130,2026-05-08,North Clinic,Payer C,Specialty care,Paid,,166,76
+CLM-01133,2026-05-08,Central Clinic,Payer B,Primary care,Paid,,1114,717
+CLM-01171,2026-05-08,Central Clinic,Payer C,Imaging,Denied,Authorization,129,0
+CLM-00967,2026-05-09,Central Clinic,Payer B,Lab services,Paid,,1384,887
+CLM-00969,2026-05-09,Central Clinic,Payer C,Lab services,Denied,Authorization,888,0
+CLM-01009,2026-05-09,North Clinic,Payer A,Imaging,Paid,,1374,754
+CLM-01070,2026-05-09,West Clinic,Payer C,Imaging,Paid,,1548,1144
+CLM-01081,2026-05-09,West Clinic,Payer A,Lab services,Denied,Timely filing,1076,0
+CLM-01095,2026-05-09,North Clinic,Payer C,Lab services,Paid,,166,113
+CLM-01099,2026-05-09,West Clinic,Payer C,Lab services,Paid,,1483,1066
+CLM-01108,2026-05-09,Central Clinic,Payer B,Lab services,Paid,,1059,645
+CLM-01110,2026-05-09,Central Clinic,Payer A,Lab services,Pending,,546,0
+CLM-01125,2026-05-09,West Clinic,Payer C,Specialty care,Paid,,733,537
+CLM-01141,2026-05-09,West Clinic,Payer A,Lab services,Paid,,955,689
+CLM-01153,2026-05-09,West Clinic,Payer B,Imaging,Paid,,952,587
+CLM-01158,2026-05-09,West Clinic,Payer C,Specialty care,Paid,,1297,967
+CLM-01193,2026-05-09,Central Clinic,Payer B,Lab services,Paid,,685,324
+CLM-01199,2026-05-09,North Clinic,Payer B,Lab services,Pending,,1279,0
+CLM-01024,2026-05-10,West Clinic,Payer C,Primary care,Paid,,569,417
+CLM-01046,2026-05-10,West Clinic,Payer A,Lab services,Pending,,678,0
+CLM-01063,2026-05-10,Central Clinic,Payer A,Imaging,Paid,,1566,1195
+CLM-01066,2026-05-10,West Clinic,Payer A,Imaging,Paid,,933,607
+CLM-01076,2026-05-10,North Clinic,Payer B,Lab services,Paid,,1073,493
+CLM-01078,2026-05-10,Central Clinic,Payer A,Specialty care,Pending,,264,0
+CLM-01123,2026-05-10,West Clinic,Payer C,Primary care,Denied,Authorization,188,0
+CLM-01151,2026-05-10,Central Clinic,Payer A,Imaging,Pending,,1382,0
+CLM-01154,2026-05-10,West Clinic,Payer B,Specialty care,Paid,,1472,1087
+CLM-01161,2026-05-10,Central Clinic,Payer A,Imaging,Paid,,797,458
+CLM-00971,2026-05-11,Central Clinic,Payer B,Imaging,Pending,,823,0
+CLM-00982,2026-05-11,West Clinic,Payer A,Specialty care,Paid,,1362,899
+CLM-01030,2026-05-11,West Clinic,Payer B,Lab services,Paid,,1461,791
+CLM-01034,2026-05-11,West Clinic,Payer A,Specialty care,Paid,,602,292
+CLM-01048,2026-05-11,West Clinic,Payer A,Lab services,Paid,,977,600
+CLM-01075,2026-05-11,North Clinic,Payer B,Imaging,Paid,,1221,565
+CLM-01116,2026-05-11,Central Clinic,Payer B,Lab services,Pending,,879,0
+CLM-01118,2026-05-11,North Clinic,Payer B,Primary care,Paid,,686,424
+CLM-01190,2026-05-11,Central Clinic,Payer A,Specialty care,Paid,,1080,502
+CLM-01001,2026-05-12,North Clinic,Payer C,Lab services,Denied,Authorization,542,0
+CLM-01021,2026-05-12,Central Clinic,Payer C,Specialty care,Paid,,587,350
+CLM-01051,2026-05-12,North Clinic,Payer C,Imaging,Denied,Coding mismatch,1095,0
+CLM-01058,2026-05-12,North Clinic,Payer A,Lab services,Paid,,1366,790
+CLM-01065,2026-05-12,West Clinic,Payer A,Imaging,Paid,,924,578
+CLM-01140,2026-05-12,North Clinic,Payer C,Primary care,Paid,,771,384
+CLM-01144,2026-05-12,Central Clinic,Payer C,Lab services,Paid,,730,427
+CLM-01148,2026-05-12,Central Clinic,Payer B,Imaging,Paid,,1199,810
+CLM-01150,2026-05-12,West Clinic,Payer C,Lab services,Paid,,1515,1096
+CLM-00981,2026-05-13,North Clinic,Payer A,Specialty care,Paid,,811,378
+CLM-00987,2026-05-13,Central Clinic,Payer A,Imaging,Paid,,975,695
+CLM-01057,2026-05-13,West Clinic,Payer B,Primary care,Paid,,1059,619
+CLM-01059,2026-05-13,Central Clinic,Payer A,Lab services,Paid,,1054,596
+CLM-01067,2026-05-13,North Clinic,Payer A,Primary care,Paid,,689,399
+CLM-01079,2026-05-13,West Clinic,Payer B,Lab services,Paid,,145,78
+CLM-01086,2026-05-13,West Clinic,Payer A,Specialty care,Paid,,1521,1100
+CLM-01089,2026-05-13,Central Clinic,Payer A,Imaging,Paid,,703,501
+CLM-01135,2026-05-13,West Clinic,Payer C,Primary care,Paid,,323,218
+CLM-01015,2026-05-14,Central Clinic,Payer C,Specialty care,Paid,,1352,915
+CLM-01020,2026-05-14,North Clinic,Payer A,Imaging,Paid,,222,138
+CLM-01026,2026-05-14,Central Clinic,Payer C,Imaging,Paid,,792,413
+CLM-01035,2026-05-14,Central Clinic,Payer C,Lab services,Paid,,1227,744
+CLM-01042,2026-05-14,West Clinic,Payer C,Primary care,Paid,,782,470
+CLM-01044,2026-05-14,West Clinic,Payer B,Imaging,Paid,,783,534
+CLM-01114,2026-05-14,North Clinic,Payer A,Specialty care,Paid,,1396,678
+CLM-01188,2026-05-14,Central Clinic,Payer B,Lab services,Paid,,665,372
+CLM-00961,2026-05-15,North Clinic,Payer B,Specialty care,Paid,,984,649
+CLM-00968,2026-05-15,Central Clinic,Payer A,Specialty care,Paid,,508,314
+CLM-00977,2026-05-15,Central Clinic,Payer A,Lab services,Paid,,1462,749
+CLM-01012,2026-05-15,Central Clinic,Payer A,Specialty care,Denied,Eligibility,253,0
+CLM-01064,2026-05-15,West Clinic,Payer C,Primary care,Paid,,708,509
+CLM-01074,2026-05-15,North Clinic,Payer B,Specialty care,Paid,,1098,560
+CLM-01168,2026-05-15,West Clinic,Payer C,Lab services,Paid,,1435,1040
+CLM-01198,2026-05-15,Central Clinic,Payer C,Imaging,Paid,,1360,806
+CLM-00970,2026-05-16,West Clinic,Payer B,Imaging,Paid,,230,140
+CLM-00975,2026-05-16,West Clinic,Payer A,Imaging,Paid,,1156,841
+CLM-01017,2026-05-16,Central Clinic,Payer B,Lab services,Pending,,1357,0
+CLM-01100,2026-05-16,Central Clinic,Payer A,Primary care,Paid,,1190,700
+CLM-01104,2026-05-16,West Clinic,Payer A,Specialty care,Paid,,1473,870
+CLM-01106,2026-05-16,Central Clinic,Payer B,Lab services,Paid,,1532,779
+CLM-01182,2026-05-16,North Clinic,Payer B,Specialty care,Paid,,1372,807
+CLM-01183,2026-05-16,North Clinic,Payer C,Lab services,Paid,,918,524
+CLM-01189,2026-05-16,West Clinic,Payer A,Lab services,Paid,,1503,1046
+CLM-00963,2026-05-17,North Clinic,Payer C,Primary care,Paid,,1435,1072
+CLM-00980,2026-05-17,Central Clinic,Payer B,Specialty care,Paid,,571,412
+CLM-00999,2026-05-17,North Clinic,Payer B,Imaging,Paid,,1128,757
+CLM-01023,2026-05-17,West Clinic,Payer C,Specialty care,Paid,,233,120
+CLM-01029,2026-05-17,West Clinic,Payer B,Primary care,Paid,,1447,910
+CLM-01031,2026-05-17,West Clinic,Payer B,Specialty care,Paid,,1240,757
+CLM-01137,2026-05-17,Central Clinic,Payer C,Lab services,Paid,,1154,551
+CLM-01147,2026-05-17,Central Clinic,Payer A,Specialty care,Paid,,1360,885
+CLM-01149,2026-05-17,North Clinic,Payer C,Imaging,Paid,,1568,1004
+CLM-01160,2026-05-17,West Clinic,Payer A,Primary care,Paid,,259,133
+CLM-01176,2026-05-17,North Clinic,Payer B,Specialty care,Paid,,193,131
+CLM-01177,2026-05-17,North Clinic,Payer A,Specialty care,Paid,,166,117
+CLM-00962,2026-05-18,Central Clinic,Payer A,Lab services,Paid,,1101,696
+CLM-01052,2026-05-18,Central Clinic,Payer C,Lab services,Paid,,1349,925
+CLM-01053,2026-05-18,North Clinic,Payer A,Primary care,Paid,,753,539
+CLM-01094,2026-05-18,West Clinic,Payer A,Lab services,Paid,,1297,720
+CLM-01101,2026-05-18,North Clinic,Payer A,Lab services,Denied,Eligibility,1204,0
+CLM-01111,2026-05-18,West Clinic,Payer A,Imaging,Paid,,830,577
+CLM-01113,2026-05-18,West Clinic,Payer A,Primary care,Paid,,539,315
+CLM-01121,2026-05-18,North Clinic,Payer B,Lab services,Pending,,1199,0
+CLM-01159,2026-05-18,West Clinic,Payer B,Lab services,Paid,,733,520
+CLM-01166,2026-05-18,Central Clinic,Payer A,Primary care,Paid,,488,321
+CLM-01179,2026-05-18,North Clinic,Payer B,Primary care,Paid,,232,148
+CLM-01184,2026-05-18,North Clinic,Payer B,Specialty care,Paid,,791,542
+CLM-01196,2026-05-18,West Clinic,Payer B,Primary care,Paid,,920,657
+CLM-01011,2026-05-19,North Clinic,Payer A,Imaging,Paid,,1141,843
+CLM-01032,2026-05-19,West Clinic,Payer C,Imaging,Paid,,1331,974
+CLM-00991,2026-05-20,Central Clinic,Payer C,Specialty care,Paid,,1136,548
+CLM-00995,2026-05-20,North Clinic,Payer C,Lab services,Paid,,155,79
+CLM-00997,2026-05-20,Central Clinic,Payer A,Imaging,Paid,,318,176
+CLM-01027,2026-05-20,North Clinic,Payer C,Imaging,Paid,,305,159
+CLM-01043,2026-05-20,West Clinic,Payer B,Lab services,Paid,,540,296
+CLM-01060,2026-05-20,North Clinic,Payer C,Primary care,Paid,,1025,721
+CLM-01103,2026-05-20,West Clinic,Payer C,Primary care,Paid,,185,85
+CLM-01129,2026-05-20,Central Clinic,Payer C,Imaging,Denied,Authorization,640,0
+CLM-01143,2026-05-20,West Clinic,Payer B,Primary care,Paid,,988,664
+CLM-01146,2026-05-20,West Clinic,Payer B,Imaging,Paid,,1188,712
+CLM-01172,2026-05-20,West Clinic,Payer A,Lab services,Paid,,282,144
+CLM-01192,2026-05-20,North Clinic,Payer C,Imaging,Paid,,1243,747
+CLM-00998,2026-05-21,Central Clinic,Payer C,Imaging,Paid,,341,177
+CLM-01002,2026-05-21,West Clinic,Payer B,Imaging,Denied,Authorization,166,0
+CLM-01006,2026-05-21,Central Clinic,Payer C,Specialty care,Pending,,1285,0
+CLM-01040,2026-05-21,North Clinic,Payer B,Imaging,Paid,,872,489
+CLM-01062,2026-05-21,West Clinic,Payer C,Lab services,Paid,,1315,856
+CLM-01112,2026-05-21,Central Clinic,Payer C,Imaging,Pending,,1267,0
+CLM-01191,2026-05-21,North Clinic,Payer B,Lab services,Paid,,1131,802
+CLM-01197,2026-05-21,Central Clinic,Payer C,Primary care,Paid,,1206,910
+CLM-01041,2026-05-22,Central Clinic,Payer A,Imaging,Paid,,849,606
+CLM-01085,2026-05-22,North Clinic,Payer B,Lab services,Paid,,1274,708
+CLM-01170,2026-05-22,Central Clinic,Payer B,Specialty care,Paid,,912,453
+CLM-01173,2026-05-22,Central Clinic,Payer A,Imaging,Pending,,564,0
+CLM-01186,2026-05-22,West Clinic,Payer A,Primary care,Paid,,535,335
+CLM-01187,2026-05-22,Central Clinic,Payer C,Primary care,Paid,,139,96
+CLM-01200,2026-05-22,Central Clinic,Payer A,Imaging,Paid,,1204,822
+CLM-01005,2026-05-23,West Clinic,Payer C,Imaging,Paid,,790,602
+CLM-01008,2026-05-23,North Clinic,Payer B,Imaging,Paid,,1209,777
+CLM-01061,2026-05-23,North Clinic,Payer B,Lab services,Pending,,628,0
+CLM-01128,2026-05-23,Central Clinic,Payer B,Lab services,Paid,,1353,777
+CLM-01142,2026-05-23,Central Clinic,Payer B,Specialty care,Paid,,781,461
+CLM-01185,2026-05-23,Central Clinic,Payer C,Primary care,Denied,Authorization,728,0
+CLM-00965,2026-05-24,West Clinic,Payer B,Imaging,Paid,,395,267
+CLM-00989,2026-05-24,Central Clinic,Payer B,Primary care,Paid,,423,303
+CLM-01033,2026-05-24,West Clinic,Payer B,Lab services,Paid,,1411,950
+CLM-01068,2026-05-24,North Clinic,Payer A,Specialty care,Paid,,1541,1002
+CLM-01069,2026-05-24,West Clinic,Payer C,Primary care,Paid,,846,522
+CLM-01083,2026-05-24,West Clinic,Payer C,Specialty care,Pending,,210,0
+CLM-01124,2026-05-24,North Clinic,Payer A,Lab services,Paid,,566,330
+CLM-01132,2026-05-24,North Clinic,Payer C,Specialty care,Pending,,659,0
+CLM-01157,2026-05-24,West Clinic,Payer A,Imaging,Pending,,852,0
+CLM-01163,2026-05-24,West Clinic,Payer C,Primary care,Paid,,1275,779
+CLM-01195,2026-05-24,North Clinic,Payer C,Specialty care,Paid,,1054,563
+CLM-00993,2026-05-25,Central Clinic,Payer B,Lab services,Denied,Eligibility,1505,0
+CLM-01004,2026-05-25,Central Clinic,Payer B,Specialty care,Paid,,1320,659
+CLM-01013,2026-05-25,West Clinic,Payer B,Lab services,Paid,,1022,753
+CLM-01014,2026-05-25,Central Clinic,Payer B,Primary care,Paid,,1021,697
+CLM-01019,2026-05-25,Central Clinic,Payer A,Lab services,Paid,,815,453
+CLM-01036,2026-05-25,North Clinic,Payer A,Lab services,Paid,,1018,639
+CLM-01049,2026-05-25,North Clinic,Payer A,Lab services,Paid,,1508,903
+CLM-01084,2026-05-25,West Clinic,Payer C,Primary care,Paid,,289,194
+CLM-01098,2026-05-25,Central Clinic,Payer C,Primary care,Paid,,1059,617
+CLM-01109,2026-05-25,West Clinic,Payer A,Lab services,Paid,,1106,843
+CLM-00974,2026-05-26,North Clinic,Payer B,Lab services,Paid,,1015,758
+CLM-00988,2026-05-26,West Clinic,Payer C,Primary care,Paid,,1398,654
+CLM-00990,2026-05-26,West Clinic,Payer A,Imaging,Paid,,801,602
+CLM-01010,2026-05-26,North Clinic,Payer A,Primary care,Paid,,853,601
+CLM-01072,2026-05-26,West Clinic,Payer A,Lab services,Paid,,1402,687
+CLM-01107,2026-05-26,North Clinic,Payer C,Primary care,Paid,,1439,938
+CLM-01180,2026-05-26,Central Clinic,Payer C,Lab services,Denied,Coding mismatch,509,0
+CLM-00973,2026-05-27,West Clinic,Payer B,Imaging,Pending,,1535,0
+CLM-00976,2026-05-27,North Clinic,Payer C,Specialty care,Paid,,950,477
+CLM-01077,2026-05-27,West Clinic,Payer B,Imaging,Paid,,757,488
+CLM-01181,2026-05-27,Central Clinic,Payer B,Lab services,Paid,,1439,1065
+CLM-01003,2026-05-28,Central Clinic,Payer A,Imaging,Pending,,1084,0
+CLM-01055,2026-05-28,West Clinic,Payer C,Imaging,Paid,,990,544
+CLM-01071,2026-05-28,West Clinic,Payer C,Specialty care,Paid,,877,494
+CLM-01088,2026-05-28,North Clinic,Payer B,Primary care,Paid,,309,223
+CLM-01122,2026-05-28,North Clinic,Payer C,Lab services,Paid,,793,511
+CLM-01194,2026-05-28,Central Clinic,Payer C,Lab services,Paid,,1392,830
+CLM-01243,2026-06-01,West Clinic,Payer A,Specialty care,Paid,,1511,857
+CLM-01249,2026-06-01,West Clinic,Payer B,Specialty care,Paid,,1397,1007
+CLM-01258,2026-06-01,West Clinic,Payer C,Imaging,Paid,,1194,608
+CLM-01262,2026-06-01,West Clinic,Payer C,Specialty care,Paid,,1132,572
+CLM-01341,2026-06-01,North Clinic,Payer C,Imaging,Paid,,476,252
+CLM-01209,2026-06-02,North Clinic,Payer C,Specialty care,Paid,,603,454
+CLM-01254,2026-06-02,Central Clinic,Payer A,Specialty care,Paid,,1212,650
+CLM-01296,2026-06-02,West Clinic,Payer B,Lab services,Paid,,238,124
+CLM-01313,2026-06-02,Central Clinic,Payer C,Primary care,Paid,,1314,716
+CLM-01342,2026-06-02,North Clinic,Payer C,Imaging,Paid,,1191,800
+CLM-01343,2026-06-02,Central Clinic,Payer B,Specialty care,Paid,,168,125
+CLM-01357,2026-06-02,Central Clinic,Payer A,Lab services,Paid,,562,376
+CLM-01358,2026-06-02,West Clinic,Payer B,Primary care,Paid,,533,258
+CLM-01406,2026-06-02,Central Clinic,Payer B,Specialty care,Paid,,146,73
+CLM-01420,2026-06-02,West Clinic,Payer C,Specialty care,Paid,,911,444
+CLM-01429,2026-06-02,West Clinic,Payer A,Specialty care,Paid,,687,331
+CLM-01276,2026-06-03,North Clinic,Payer B,Specialty care,Paid,,902,659
+CLM-01303,2026-06-03,West Clinic,Payer C,Imaging,Denied,Coding mismatch,327,0
+CLM-01308,2026-06-03,West Clinic,Payer A,Lab services,Paid,,951,607
+CLM-01310,2026-06-03,Central Clinic,Payer C,Lab services,Denied,Eligibility,188,0
+CLM-01350,2026-06-03,North Clinic,Payer C,Imaging,Paid,,1118,556
+CLM-01351,2026-06-03,North Clinic,Payer A,Primary care,Paid,,1380,980
+CLM-01360,2026-06-03,West Clinic,Payer B,Imaging,Paid,,1515,985
+CLM-01362,2026-06-03,Central Clinic,Payer A,Lab services,Paid,,411,286
+CLM-01366,2026-06-03,North Clinic,Payer C,Primary care,Paid,,1119,828
+CLM-01415,2026-06-03,North Clinic,Payer B,Lab services,Paid,,1145,685
+CLM-01418,2026-06-03,North Clinic,Payer B,Specialty care,Pending,,1427,0
+CLM-01201,2026-06-04,Central Clinic,Payer A,Imaging,Paid,,821,406
+CLM-01222,2026-06-04,Central Clinic,Payer A,Lab services,Paid,,262,167
+CLM-01229,2026-06-04,West Clinic,Payer B,Imaging,Paid,,1370,840
+CLM-01240,2026-06-04,Central Clinic,Payer C,Primary care,Paid,,1247,922
+CLM-01273,2026-06-04,Central Clinic,Payer B,Specialty care,Paid,,932,489
+CLM-01315,2026-06-04,Central Clinic,Payer B,Primary care,Paid,,832,440
+CLM-01339,2026-06-04,Central Clinic,Payer B,Specialty care,Paid,,779,388
+CLM-01372,2026-06-04,West Clinic,Payer A,Imaging,Paid,,728,502
+CLM-01379,2026-06-04,Central Clinic,Payer C,Imaging,Paid,,425,241
+CLM-01390,2026-06-04,North Clinic,Payer C,Specialty care,Paid,,1025,571
+CLM-01427,2026-06-04,North Clinic,Payer B,Imaging,Paid,,340,250
+CLM-01202,2026-06-05,Central Clinic,Payer B,Primary care,Denied,Eligibility,1315,0
+CLM-01214,2026-06-05,West Clinic,Payer C,Specialty care,Denied,Timely filing,274,0
+CLM-01227,2026-06-05,North Clinic,Payer B,Imaging,Paid,,1288,696
+CLM-01247,2026-06-05,Central Clinic,Payer C,Specialty care,Denied,Authorization,763,0
+CLM-01281,2026-06-05,Central Clinic,Payer B,Specialty care,Paid,,863,585
+CLM-01289,2026-06-05,North Clinic,Payer B,Lab services,Paid,,909,419
+CLM-01337,2026-06-05,North Clinic,Payer C,Primary care,Paid,,591,402
+CLM-01387,2026-06-05,West Clinic,Payer B,Lab services,Paid,,1366,960
+CLM-01389,2026-06-05,West Clinic,Payer B,Specialty care,Paid,,1351,795
+CLM-01412,2026-06-05,Central Clinic,Payer B,Lab services,Paid,,990,641
+CLM-01425,2026-06-05,North Clinic,Payer A,Specialty care,Paid,,1350,634
+CLM-01215,2026-06-06,North Clinic,Payer A,Imaging,Paid,,309,151
+CLM-01238,2026-06-06,West Clinic,Payer A,Primary care,Paid,,839,626
+CLM-01248,2026-06-06,Central Clinic,Payer C,Specialty care,Paid,,1217,776
+CLM-01251,2026-06-06,North Clinic,Payer A,Imaging,Paid,,1033,700
+CLM-01260,2026-06-06,North Clinic,Payer C,Specialty care,Pending,,1164,0
+CLM-01311,2026-06-06,West Clinic,Payer A,Specialty care,Paid,,1220,592
+CLM-01367,2026-06-06,Central Clinic,Payer C,Specialty care,Paid,,686,465
+CLM-01383,2026-06-06,North Clinic,Payer B,Specialty care,Paid,,928,677
+CLM-01400,2026-06-06,North Clinic,Payer A,Primary care,Paid,,674,473
+CLM-01428,2026-06-06,North Clinic,Payer C,Specialty care,Paid,,1255,792
+CLM-01218,2026-06-07,West Clinic,Payer A,Specialty care,Paid,,1445,783
+CLM-01230,2026-06-07,West Clinic,Payer B,Specialty care,Paid,,1538,990
+CLM-01245,2026-06-07,West Clinic,Payer B,Primary care,Paid,,339,192
+CLM-01250,2026-06-07,Central Clinic,Payer B,Specialty care,Paid,,1478,956
+CLM-01323,2026-06-07,West Clinic,Payer A,Lab services,Paid,,237,122
+CLM-01333,2026-06-07,North Clinic,Payer C,Lab services,Paid,,525,342
+CLM-01338,2026-06-07,North Clinic,Payer B,Primary care,Pending,,276,0
+CLM-01345,2026-06-07,West Clinic,Payer A,Imaging,Paid,,214,100
+CLM-01354,2026-06-07,West Clinic,Payer B,Specialty care,Paid,,233,132
+CLM-01373,2026-06-07,West Clinic,Payer C,Lab services,Paid,,378,224
+CLM-01410,2026-06-07,West Clinic,Payer C,Lab services,Paid,,1288,609
+CLM-01423,2026-06-07,Central Clinic,Payer B,Primary care,Paid,,153,103
+CLM-01207,2026-06-08,West Clinic,Payer A,Lab services,Paid,,970,437
+CLM-01220,2026-06-08,North Clinic,Payer A,Specialty care,Paid,,354,243
+CLM-01284,2026-06-08,Central Clinic,Payer A,Specialty care,Paid,,1108,723
+CLM-01295,2026-06-08,Central Clinic,Payer A,Imaging,Paid,,500,307
+CLM-01319,2026-06-08,Central Clinic,Payer A,Lab services,Paid,,1537,1074
+CLM-01324,2026-06-08,Central Clinic,Payer A,Imaging,Paid,,736,489
+CLM-01329,2026-06-08,West Clinic,Payer A,Specialty care,Paid,,670,412
+CLM-01378,2026-06-08,Central Clinic,Payer A,Imaging,Paid,,1130,527
+CLM-01411,2026-06-08,West Clinic,Payer B,Lab services,Paid,,1155,560
+CLM-01419,2026-06-08,North Clinic,Payer A,Primary care,Paid,,1160,557
+CLM-01242,2026-06-09,Central Clinic,Payer A,Lab services,Denied,Eligibility,1279,0
+CLM-01331,2026-06-09,Central Clinic,Payer C,Specialty care,Paid,,303,137
+CLM-01401,2026-06-09,West Clinic,Payer B,Imaging,Paid,,392,215
+CLM-01403,2026-06-09,West Clinic,Payer A,Lab services,Paid,,1334,971
+CLM-01210,2026-06-10,West Clinic,Payer B,Lab services,Paid,,1303,728
+CLM-01285,2026-06-10,West Clinic,Payer A,Primary care,Paid,,1009,703
+CLM-01297,2026-06-10,North Clinic,Payer A,Primary care,Paid,,928,653
+CLM-01397,2026-06-10,Central Clinic,Payer C,Imaging,Denied,Authorization,1325,0
+CLM-01424,2026-06-10,North Clinic,Payer A,Primary care,Denied,Timely filing,1441,0
+CLM-01217,2026-06-11,Central Clinic,Payer A,Lab services,Denied,Eligibility,223,0
+CLM-01266,2026-06-11,Central Clinic,Payer C,Specialty care,Paid,,629,382
+CLM-01271,2026-06-11,West Clinic,Payer B,Primary care,Denied,Eligibility,661,0
+CLM-01356,2026-06-11,Central Clinic,Payer A,Primary care,Paid,,1513,964
+CLM-01364,2026-06-11,North Clinic,Payer C,Lab services,Paid,,770,428
+CLM-01381,2026-06-11,West Clinic,Payer B,Lab services,Denied,Timely filing,826,0
+CLM-01408,2026-06-11,North Clinic,Payer C,Lab services,Paid,,371,277
+CLM-01430,2026-06-11,Central Clinic,Payer C,Lab services,Paid,,900,441
+CLM-01439,2026-06-11,Central Clinic,Payer A,Lab services,Denied,Eligibility,970,0
+CLM-01261,2026-06-12,North Clinic,Payer A,Specialty care,Paid,,481,219
+CLM-01272,2026-06-12,West Clinic,Payer C,Lab services,Paid,,535,306
+CLM-01316,2026-06-12,North Clinic,Payer C,Imaging,Paid,,844,577
+CLM-01321,2026-06-12,West Clinic,Payer C,Lab services,Paid,,983,513
+CLM-01326,2026-06-12,Central Clinic,Payer A,Primary care,Paid,,603,364
+CLM-01352,2026-06-12,West Clinic,Payer C,Imaging,Denied,Authorization,1239,0
+CLM-01437,2026-06-12,North Clinic,Payer B,Imaging,Paid,,726,357
+CLM-01205,2026-06-13,West Clinic,Payer C,Imaging,Paid,,1517,800
+CLM-01233,2026-06-13,Central Clinic,Payer C,Primary care,Paid,,428,245
+CLM-01277,2026-06-13,North Clinic,Payer C,Imaging,Paid,,335,231
+CLM-01304,2026-06-13,Central Clinic,Payer A,Imaging,Paid,,134,72
+CLM-01306,2026-06-13,North Clinic,Payer C,Imaging,Paid,,1323,965
+CLM-01314,2026-06-13,Central Clinic,Payer C,Imaging,Paid,,1396,821
+CLM-01374,2026-06-13,Central Clinic,Payer A,Lab services,Paid,,390,270
+CLM-01265,2026-06-14,West Clinic,Payer A,Imaging,Denied,Timely filing,888,0
+CLM-01274,2026-06-14,Central Clinic,Payer B,Primary care,Paid,,593,322
+CLM-01279,2026-06-14,West Clinic,Payer A,Imaging,Denied,Authorization,561,0
+CLM-01286,2026-06-14,Central Clinic,Payer A,Specialty care,Paid,,428,317
+CLM-01309,2026-06-14,West Clinic,Payer C,Imaging,Paid,,131,77
+CLM-01335,2026-06-14,North Clinic,Payer C,Imaging,Paid,,176,80
+CLM-01355,2026-06-14,Central Clinic,Payer C,Primary care,Paid,,1130,634
+CLM-01376,2026-06-14,North Clinic,Payer A,Imaging,Paid,,231,124
+CLM-01377,2026-06-14,Central Clinic,Payer C,Imaging,Paid,,1122,737
+CLM-01409,2026-06-14,West Clinic,Payer B,Imaging,Paid,,670,330
+CLM-01224,2026-06-15,North Clinic,Payer A,Lab services,Paid,,286,156
+CLM-01252,2026-06-15,North Clinic,Payer C,Lab services,Denied,Authorization,1004,0
+CLM-01275,2026-06-15,Central Clinic,Payer C,Specialty care,Paid,,1512,823
+CLM-01299,2026-06-15,Central Clinic,Payer C,Specialty care,Paid,,1185,872
+CLM-01300,2026-06-15,North Clinic,Payer B,Primary care,Paid,,937,454
+CLM-01307,2026-06-15,Central Clinic,Payer C,Primary care,Denied,Authorization,862,0
+CLM-01417,2026-06-15,Central Clinic,Payer C,Primary care,Denied,Authorization,938,0
+CLM-01228,2026-06-16,West Clinic,Payer A,Specialty care,Paid,,862,497
+CLM-01246,2026-06-16,North Clinic,Payer A,Lab services,Paid,,1333,943
+CLM-01320,2026-06-16,Central Clinic,Payer B,Lab services,Paid,,1358,928
+CLM-01340,2026-06-16,Central Clinic,Payer A,Lab services,Paid,,1143,665
+CLM-01353,2026-06-16,Central Clinic,Payer A,Specialty care,Paid,,1549,1165
+CLM-01225,2026-06-17,West Clinic,Payer A,Primary care,Paid,,490,299
+CLM-01267,2026-06-17,West Clinic,Payer A,Primary care,Paid,,560,265
+CLM-01280,2026-06-17,North Clinic,Payer C,Lab services,Paid,,668,423
+CLM-01298,2026-06-17,West Clinic,Payer A,Specialty care,Paid,,1532,853
+CLM-01322,2026-06-17,West Clinic,Payer A,Primary care,Paid,,219,165
+CLM-01382,2026-06-17,Central Clinic,Payer B,Primary care,Paid,,1546,1099
+CLM-01386,2026-06-17,North Clinic,Payer B,Specialty care,Paid,,1276,750
+CLM-01402,2026-06-17,West Clinic,Payer C,Lab services,Pending,,264,0
+CLM-01405,2026-06-17,West Clinic,Payer A,Lab services,Denied,Coding mismatch,1385,0
+CLM-01422,2026-06-17,West Clinic,Payer C,Lab services,Paid,,1093,826
+CLM-01203,2026-06-18,Central Clinic,Payer A,Primary care,Paid,,321,168
+CLM-01212,2026-06-18,West Clinic,Payer C,Primary care,Paid,,451,337
+CLM-01241,2026-06-18,Central Clinic,Payer C,Specialty care,Denied,Coding mismatch,235,0
+CLM-01282,2026-06-18,Central Clinic,Payer B,Primary care,Paid,,853,622
+CLM-01305,2026-06-18,North Clinic,Payer B,Imaging,Paid,,1543,801
+CLM-01349,2026-06-18,West Clinic,Payer C,Imaging,Denied,Coding mismatch,315,0
+CLM-01368,2026-06-18,North Clinic,Payer B,Primary care,Pending,,714,0
+CLM-01385,2026-06-18,North Clinic,Payer B,Imaging,Paid,,838,580
+CLM-01388,2026-06-18,West Clinic,Payer C,Specialty care,Paid,,1011,696
+CLM-01396,2026-06-18,North Clinic,Payer C,Lab services,Paid,,1346,675
+CLM-01416,2026-06-18,West Clinic,Payer A,Lab services,Paid,,1013,708
+CLM-01421,2026-06-18,North Clinic,Payer B,Imaging,Denied,Authorization,850,0
+CLM-01433,2026-06-18,Central Clinic,Payer B,Imaging,Paid,,317,185
+CLM-01216,2026-06-19,North Clinic,Payer A,Lab services,Paid,,1385,958
+CLM-01234,2026-06-19,North Clinic,Payer A,Specialty care,Paid,,333,191
+CLM-01255,2026-06-19,North Clinic,Payer C,Lab services,Pending,,569,0
+CLM-01292,2026-06-19,West Clinic,Payer B,Lab services,Paid,,1339,691
+CLM-01347,2026-06-19,North Clinic,Payer C,Primary care,Paid,,786,540
+CLM-01359,2026-06-19,West Clinic,Payer C,Lab services,Paid,,394,296
+CLM-01363,2026-06-19,Central Clinic,Payer A,Primary care,Paid,,710,398
+CLM-01393,2026-06-19,West Clinic,Payer B,Primary care,Paid,,987,750
+CLM-01414,2026-06-19,Central Clinic,Payer B,Lab services,Paid,,189,117
+CLM-01436,2026-06-19,West Clinic,Payer C,Lab services,Paid,,1086,540
+CLM-01231,2026-06-20,Central Clinic,Payer A,Lab services,Paid,,949,500
+CLM-01236,2026-06-20,North Clinic,Payer C,Lab services,Paid,,1224,571
+CLM-01301,2026-06-20,North Clinic,Payer C,Lab services,Paid,,313,193
+CLM-01317,2026-06-20,Central Clinic,Payer B,Lab services,Paid,,1417,779
+CLM-01371,2026-06-20,North Clinic,Payer A,Lab services,Paid,,1147,700
+CLM-01399,2026-06-20,West Clinic,Payer C,Specialty care,Paid,,942,541
+CLM-01413,2026-06-20,West Clinic,Payer C,Imaging,Denied,Coding mismatch,1530,0
+CLM-01206,2026-06-21,West Clinic,Payer A,Primary care,Denied,Eligibility,1289,0
+CLM-01213,2026-06-21,Central Clinic,Payer B,Specialty care,Paid,,1313,796
+CLM-01226,2026-06-21,Central Clinic,Payer B,Specialty care,Paid,,389,293
+CLM-01259,2026-06-21,West Clinic,Payer B,Primary care,Denied,Coding mismatch,762,0
+CLM-01268,2026-06-21,North Clinic,Payer A,Specialty care,Paid,,997,511
+CLM-01288,2026-06-21,West Clinic,Payer B,Specialty care,Paid,,1394,666
+CLM-01293,2026-06-21,Central Clinic,Payer B,Imaging,Paid,,346,215
+CLM-01332,2026-06-21,Central Clinic,Payer B,Lab services,Paid,,219,107
+CLM-01369,2026-06-21,Central Clinic,Payer A,Lab services,Paid,,375,244
+CLM-01434,2026-06-21,Central Clinic,Payer A,Imaging,Denied,Coding mismatch,1343,0
+CLM-01219,2026-06-22,North Clinic,Payer A,Primary care,Denied,Eligibility,357,0
+CLM-01244,2026-06-22,Central Clinic,Payer A,Lab services,Pending,,637,0
+CLM-01256,2026-06-22,North Clinic,Payer A,Lab services,Paid,,371,197
+CLM-01270,2026-06-22,West Clinic,Payer A,Specialty care,Paid,,151,88
+CLM-01348,2026-06-22,North Clinic,Payer B,Imaging,Denied,Timely filing,1545,0
+CLM-01375,2026-06-22,North Clinic,Payer A,Lab services,Paid,,1043,791
+CLM-01384,2026-06-22,West Clinic,Payer C,Imaging,Paid,,314,186
+CLM-01426,2026-06-22,North Clinic,Payer C,Imaging,Paid,,1232,845
+CLM-01211,2026-06-23,North Clinic,Payer B,Lab services,Paid,,804,380
+CLM-01263,2026-06-23,North Clinic,Payer B,Specialty care,Pending,,512,0
+CLM-01269,2026-06-23,Central Clinic,Payer A,Primary care,Paid,,301,186
+CLM-01283,2026-06-23,West Clinic,Payer C,Primary care,Pending,,313,0
+CLM-01287,2026-06-23,Central Clinic,Payer A,Primary care,Paid,,1198,709
+CLM-01318,2026-06-23,West Clinic,Payer C,Imaging,Paid,,526,307
+CLM-01438,2026-06-23,West Clinic,Payer C,Primary care,Paid,,1334,645
+CLM-01208,2026-06-24,Central Clinic,Payer B,Lab services,Paid,,1519,698
+CLM-01221,2026-06-24,North Clinic,Payer A,Specialty care,Paid,,953,432
+CLM-01232,2026-06-24,North Clinic,Payer C,Primary care,Denied,Timely filing,519,0
+CLM-01239,2026-06-24,Central Clinic,Payer C,Lab services,Paid,,493,234
+CLM-01264,2026-06-24,Central Clinic,Payer C,Imaging,Paid,,896,581
+CLM-01278,2026-06-24,West Clinic,Payer C,Imaging,Denied,Authorization,1157,0
+CLM-01302,2026-06-24,West Clinic,Payer A,Primary care,Paid,,310,238
+CLM-01312,2026-06-24,North Clinic,Payer A,Lab services,Paid,,997,722
+CLM-01327,2026-06-24,Central Clinic,Payer C,Primary care,Paid,,422,231
+CLM-01391,2026-06-24,West Clinic,Payer A,Primary care,Paid,,1479,714
+CLM-01407,2026-06-24,Central Clinic,Payer A,Lab services,Paid,,1335,609
+CLM-01432,2026-06-24,North Clinic,Payer C,Specialty care,Paid,,956,715
+CLM-01257,2026-06-25,Central Clinic,Payer A,Imaging,Paid,,1091,608
+CLM-01344,2026-06-25,North Clinic,Payer B,Specialty care,Paid,,1434,945
+CLM-01380,2026-06-25,North Clinic,Payer A,Lab services,Paid,,704,378
+CLM-01395,2026-06-25,West Clinic,Payer A,Lab services,Paid,,254,120
+CLM-01404,2026-06-25,West Clinic,Payer A,Primary care,Paid,,919,464
+CLM-01204,2026-06-26,West Clinic,Payer B,Primary care,Paid,,1053,590
+CLM-01237,2026-06-26,Central Clinic,Payer B,Imaging,Paid,,825,409
+CLM-01291,2026-06-26,Central Clinic,Payer A,Specialty care,Denied,Authorization,723,0
+CLM-01361,2026-06-26,North Clinic,Payer B,Imaging,Paid,,1531,790
+CLM-01370,2026-06-26,North Clinic,Payer A,Specialty care,Paid,,432,225
+CLM-01440,2026-06-26,Central Clinic,Payer B,Specialty care,Paid,,1547,1157
+CLM-01223,2026-06-27,North Clinic,Payer C,Lab services,Paid,,156,102
+CLM-01235,2026-06-27,Central Clinic,Payer C,Primary care,Paid,,1382,775
+CLM-01290,2026-06-27,Central Clinic,Payer B,Specialty care,Denied,Timely filing,1311,0
+CLM-01325,2026-06-27,Central Clinic,Payer A,Primary care,Paid,,260,173
+CLM-01330,2026-06-27,West Clinic,Payer A,Specialty care,Paid,,907,629
+CLM-01334,2026-06-27,West Clinic,Payer A,Primary care,Paid,,1339,763
+CLM-01346,2026-06-27,West Clinic,Payer C,Specialty care,Paid,,289,210
+CLM-01392,2026-06-27,West Clinic,Payer B,Lab services,Paid,,603,313
+CLM-01394,2026-06-27,Central Clinic,Payer C,Specialty care,Denied,Authorization,279,0
+CLM-01398,2026-06-27,North Clinic,Payer B,Primary care,Paid,,1382,888
+CLM-01435,2026-06-27,North Clinic,Payer B,Specialty care,Pending,,984,0
+CLM-01253,2026-06-28,North Clinic,Payer B,Primary care,Paid,,718,405
+CLM-01294,2026-06-28,Central Clinic,Payer C,Specialty care,Paid,,372,236
+CLM-01328,2026-06-28,North Clinic,Payer B,Imaging,Pending,,1015,0
+CLM-01336,2026-06-28,West Clinic,Payer B,Lab services,Paid,,1414,908
+CLM-01365,2026-06-28,West Clinic,Payer A,Primary care,Paid,,869,555
+CLM-01431,2026-06-28,North Clinic,Payer A,Primary care,Paid,,405,243
